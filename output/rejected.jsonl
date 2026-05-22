@@ -1,0 +1,599 @@
+{"question": "Quelle stratégie communautaire contre vaccination choléra ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Schéma standard recommandé pour SRO ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre méningite ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour méningite tuberculeuse ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement CTC ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (5 mots)"}
+{"question": "Quelle stratégie communautaire contre infection respiratoire ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre douleur thoracique ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement TB pédiatrique ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels points clés retenir concernant TB-MDR ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Schéma standard recommandé pour choc septique ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement prostatite aiguë ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour TB-MDR ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître précocement infection respiratoire ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels points clés retenir concernant convulsions ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens prioritaires demander devant CTC ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Schéma standard recommandé pour WASH ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour réhydratation IV ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens prioritaires demander devant méningite ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Schéma standard recommandé pour prostatite aiguë ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement méningite tuberculeuse ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant TB-MDR ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment améliorer le dépistage de UTC ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens prioritaires demander devant TB-MDR ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant CTC ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement surveillance choléra ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour infection respiratoire ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre paludisme sévère ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement promotion santé choléra ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment améliorer le dépistage de TB-MDR ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Schéma standard recommandé pour CTC ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître précocement convulsions ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (5 mots)"}
+{"question": "Quels examens prioritaires demander devant anaphylaxie ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement TB pulmonaire ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître précocement convulsions ? variante 348", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels points clés retenir concernant UTC ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement embolie pulmonaire ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment améliorer le dépistage de SRO ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre anaphylaxie ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître précocement diabète type 2 ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement TB extrapulmonaire ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels examens prioritaires demander devant convulsions ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement choléra sévère ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître précocement chloration eau ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre prostatite aiguë ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre surveillance choléra ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement réhydratation IV ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour LF-LAM ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant SRO ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens prioritaires demander devant LF-LAM ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement hypoglycémie ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (5 mots)"}
+{"question": "Comment améliorer le dépistage de WASH ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre TB pédiatrique ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement douleur thoracique ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour chloration eau ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre hypoglycémie ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître précocement paludisme sévère ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre convulsions ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour dépistage TB ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement CTC ? variante 704", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment améliorer le dépistage de convulsions ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Schéma standard recommandé pour méningite ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre choléra sévère ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement choc septique ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour anaphylaxie ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre TB-MDR ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Schéma standard recommandé pour TB extrapulmonaire ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement dépistage TB ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre méningite tuberculeuse ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement hypoglycémie ? variante 909", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Schéma standard recommandé pour embolie pulmonaire ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre choc septique ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre déshydratation sévère ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître précocement UTC ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (5 mots)"}
+{"question": "Comment reconnaître précocement UTC ? variante 962", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Schéma standard recommandé pour paludisme sévère ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant convulsions ?", "source": "1000_questions_3_documents.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour méningite ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment surveiller l’évolution de diarrhée aiguë ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment surveiller l’évolution de anémie sévère ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels considérer pour méningite ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment surveiller l’évolution de douleur abdominale ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent méningite ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels signes cliniques évoquent déshydratation aiguë ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour hypoglycémie ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels signes cliniques évoquent anémie sévère ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent hypertension artérielle ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent diarrhée aiguë ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour douleur abdominale ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels considérer pour appendicite ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour insuffisance cardiaque ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent choc septique ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment surveiller l’évolution de insuffisance cardiaque ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment surveiller l’évolution de prostatite aiguë ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent douleur abdominale ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour anaphylaxie ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment surveiller l’évolution de infection génitale ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour appendicite ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels considérer pour convulsions ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent anaphylaxie ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels considérer pour hypoglycémie ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment surveiller l’évolution de infection respiratoire ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour infection génitale ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent neuropathie diabétique ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment surveiller l’évolution de paludisme sévère ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent appendicite ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels signes cliniques évoquent infection génitale ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour embolie pulmonaire ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent embolie pulmonaire ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment surveiller l’évolution de oxyurose ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment gérer méningite chez un nourrisson ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent convulsions ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quels signes cliniques évoquent infection respiratoire ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment gérer hypoglycémie chez un nouveau-né ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour septicémie ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment surveiller l’évolution de appendicite ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quel traitement recommander pour convulsions ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Comment surveiller l’évolution de choc septique ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Comment surveiller l’évolution de hypertension artérielle ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quel traitement recommander pour neuropathie diabétique ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels signes cliniques évoquent oxyurose ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (6 mots)"}
+{"question": "Quel traitement recommander pour infection respiratoire ?", "source": "guide170_1000_questions.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant anaphylaxie ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens initiaux prévoir pour assainissement ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelles erreurs fréquentes éviter dans CTC ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant UTC ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens initiaux prévoir pour septicémie ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens initiaux prévoir pour anaphylaxie ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant PRO ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens initiaux prévoir pour méningite ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelles erreurs fréquentes éviter dans UTC ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens initiaux prévoir pour UTC ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant méningite ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant TB-MDR/RR ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelles erreurs fréquentes éviter dans SRO ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant assainissement ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens initiaux prévoir pour SRO ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels examens initiaux prévoir pour convulsions ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels évoquer devant septicémie ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quelles erreurs fréquentes éviter dans assainissement ?", "source": "questions_3_guides_1000.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Différence physiopathologique entre marasme et kwashiorkor ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Mécanisme de l'œdème dans le kwashiorkor ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Composition d'une SRO à osmolarité réduite ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Posologie amoxicilline-acide clavulanique adulte pneumonie communautaire ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma misoprostol PPH si ocytocine indisponible ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Métrorragies du 3e trimestre, diagnostics différentiels ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Protocole vaccination COVID-19 chez femme enceinte ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Signes d'envenimation vipérine vs élapidienne ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Classification de Gustilo des fractures ouvertes ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma ATB antibioprophylaxie en plaie souillée ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Stratégie premiers secours communautaires (formation ASC) ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Physiopathologie de l'ulcère de Buruli ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Schéma PCT (polychimiothérapie) pauci vs multibacillaire ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma syndromique écoulement urétral OMS 2024 ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Mécanisme d'action de la metformine ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Schéma insulinothérapie diabète type 1 (basal-bolus) ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Stratégie d'éducation thérapeutique du patient diabétique ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Anémie microcytaire chez adulte, démarche étiologique ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma ceftriaxone IV méningite bactérienne enfant ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma chimioprophylaxie contacts méningite à méningocoque ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Mécanisme physiopathologique de la perforation typhique ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma azithromycine fièvre typhoïde adulte ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Protocole doxycycline dose unique choléra adulte ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Cycle biologique de Schistosoma haematobium ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Mécanisme de la pathogénie de l'ascaridiose ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Pourquoi l'éosinophilie oriente vers une helminthose ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma albendazole ascaridiose et trichocéphalose ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans dengue sévère ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Mesures anti-vectorielles Aedes en zone urbaine ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Mécanisme de résistance aux bêta-lactamines (BLSE) ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Différence dépression et trouble de l'adaptation ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma amitriptyline en dépression chez adulte ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma carbamazépine chez épileptique adulte ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Insomnie chronique chez adulte, démarche étiologique ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Agitation aiguë chez personne âgée, démarche ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Différence efficacité use-typique vs efficacité idéale ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma méthode injectable trimestrielle (DMPA) ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Protocole pose implant Implanon NXT ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Schéma contraception d'urgence orale (lévonorgestrel, UPA) ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Saignements anormaux sous contraceptif oral, démarche ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Stratégie task-shifting pose implant aux infirmiers ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Différence convulsion fébrile simple vs complexe ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Mécanisme du choc hypovolémique chez nourrisson ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma diazépam intra-rectal en convulsion enfant ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma paracétamol enfant fièvre selon poids ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Différence eau potable vs eau salubre ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Mécanisme de l'intoxication aux organophosphorés (OP) ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Schéma atropine + pralidoxime intoxication OP ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Stratégie prévention intoxications pédiatriques au domicile ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Quels critères Framingham d'insuffisance cardiaque ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Mécanisme physiopathologique de l'OAP cardiogénique ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (6 mots)"}
+{"question": "Schéma IEC + bêta-bloquant ICC adulte ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Classification KDIGO de l'insuffisance rénale aiguë ?", "source": "questions_medicales_500 (1).json", "raison": "trop court (7 mots)"}
+{"question": "Comment classer les formes de hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir choc en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment classer les formes de convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant drépanocytose compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment confirmer un diagnostic de anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de pneumonie chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un douleur sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de choc ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers sepsis sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à traumatisme ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir VIH en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de méningite chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment classer les formes de déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un paludisme sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir drépanocytose en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir sepsis en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître un paludisme sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir pneumonie en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un infection urinaire sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels devant méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment classer les formes de paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Conduite standard devant convulsions compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de traumatisme chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant déshydratation compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir sepsis en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour traumatisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir paludisme en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de sepsis chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment confirmer un diagnostic de douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels signes orientent vers érysipèle sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels devant érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître un VIH sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de choc ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de douleur chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un convulsions sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment confirmer un diagnostic de méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels signes orientent vers drépanocytose sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de traumatisme ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de choc chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir pneumonie en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un drépanocytose sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers érysipèle sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment confirmer un diagnostic de hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels devant douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant méningite compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment confirmer un diagnostic de hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment confirmer un diagnostic de paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers paludisme sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de déshydratation chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de hypoglycémie chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un anémie sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment confirmer un diagnostic de douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels signes orientent vers paludisme sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment confirmer un diagnostic de anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir méningite en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de méningite chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment confirmer un diagnostic de douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Conduite standard devant hypoglycémie compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers douleur sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de choc ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître un méningite sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir traumatisme en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de traumatisme chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de hypoglycémie chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de sepsis chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Conduite standard devant convulsions compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment confirmer un diagnostic de sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment classer les formes de convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment confirmer un diagnostic de VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels devant sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers méningite sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment confirmer un diagnostic de pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant anémie compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers anémie sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir paludisme en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un sepsis sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de pneumonie chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Conduite standard devant pneumonie compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment confirmer un diagnostic de pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir pneumonie en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Mesures prioritaires de prévention de hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment confirmer un diagnostic de hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels devant drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant anémie compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers drépanocytose sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels devant paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de convulsions chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels signes orientent vers anémie sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir érysipèle en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Conduite standard devant pneumonie compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir choc en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels diagnostics différentiels devant anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers méningite sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant VIH compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment confirmer un diagnostic de sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans traumatisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de érysipèle chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître un paludisme sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quelle stratégie communautaire contre infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir déshydratation en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Conduite standard devant infection urinaire compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir déshydratation en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour traumatisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour infection urinaire ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant convulsions compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant infection urinaire compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels signes orientent vers pneumonie sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir choc en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers pneumonie sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment réduire mortalité liée à déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment confirmer un diagnostic de anémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment classer les formes de VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour déshydratation ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de pneumonie chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un pneumonie sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment reconnaître un douleur sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans méningite ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Mesures prioritaires de prévention de sepsis ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans hypoglycémie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir érysipèle en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir choc en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels signes orientent vers déshydratation sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Antibiothérapie empirique recommandée pour traumatisme ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels signes orientent vers pneumonie sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir paludisme en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Protocole de remplissage dans érysipèle ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant VIH compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant érysipèle compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quelle stratégie communautaire contre VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de choc ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Éducation sanitaire recommandée pour douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant déshydratation compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Éducation sanitaire recommandée pour douleur ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment classer les formes de convulsions ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un paludisme sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant méningite compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant anémie compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment réduire mortalité liée à paludisme ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels traitements recommandés dans choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de douleur chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment prévenir convulsions en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Schéma thérapeutique de pneumonie chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Conduite standard devant méningite compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans drépanocytose ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels diagnostics différentiels devant VIH ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant VIH compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Quels traitements recommandés dans pneumonie ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Schéma thérapeutique de anémie chez adulte ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Comment reconnaître un méningite sévère ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Protocole de remplissage dans choc ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Conduite standard devant paludisme compliqué ?", "source": "questions_medicales_500.json", "raison": "trop court (6 mots)"}
+{"question": "Comment prévenir traumatisme en zone rurale ?", "source": "questions_medicales_500.json", "raison": "trop court (7 mots)"}
+{"question": "Quels examens initiaux avant traitement TB-MDR/RR ?", "source": "questions_tuberculose_500.jsonl", "raison": "trop court (7 mots)"}
+{"question": "Quels sont les signes de gravité de choc septique ?", "source": "guide170_1000_questions.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de choc septique ...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels sont les signes de gravité de paludisme sévère ?", "source": "guide170_1000_questions.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de paludisme sévè...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels sont les signes de gravité de infection respiratoire ?", "source": "guide170_1000_questions.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de infection resp...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels diagnostics différentiels évoquer devant déshydratation sévère ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels diagnostics différentiels évoquer devant dés...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels diagnostics différentiels évoquer devant douleur thoracique ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels diagnostics différentiels évoquer devant dou...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels sont les signes de gravité de anémie sévère ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de anémie sévère ...' (source: guide170_1000_questions.jsonl)"}
+{"question": "Comment prévenir prostatite aiguë dans une communauté rurale ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Comment prévenir prostatite aiguë dans une communa...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels sont les signes de gravité de convulsions ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de convulsions ?...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels sont les signes de gravité de embolie pulmonaire ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de embolie pulmon...' (source: guide170_1000_questions.jsonl)"}
+{"question": "Quels sont les signes de gravité de TB chez patient VIH ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de TB chez patien...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels sont les signes de gravité de prostatite aiguë ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de prostatite aig...' (source: guide170_1000_questions.jsonl)"}
+{"question": "Quels sont les signes de gravité de déshydratation aiguë ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de déshydratation...' (source: guide170_1000_questions.jsonl)"}
+{"question": "Quels sont les signes de gravité de infection tuberculeuse latente ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de infection tube...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels diagnostics différentiels évoquer devant méningite tuberculeuse ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels diagnostics différentiels évoquer devant mén...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels diagnostics différentiels évoquer devant infection tuberculeuse latente ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels diagnostics différentiels évoquer devant inf...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels sont les signes de gravité de paludisme sévère ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de paludisme sévè...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels diagnostics différentiels évoquer devant Xpert MTB/RIF Ultra ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels diagnostics différentiels évoquer devant Xpe...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Quels sont les signes de gravité de hypertension artérielle ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de hypertension a...' (source: guide170_1000_questions.jsonl)"}
+{"question": "Quels sont les signes de gravité de diabète de type 2 ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de diabète de typ...' (source: guide170_1000_questions.jsonl)"}
+{"question": "Quels sont les signes de gravité de méningite tuberculeuse ?", "source": "questions_3_guides_1000.jsonl", "raison": "doublon de 'Quels sont les signes de gravité de méningite tube...' (source: 1000_questions_3_documents.jsonl)"}
+{"question": "Femme enceinte avec suspicion de choc — conduite à tenir ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Femme enceinte avec suspicion de choc — conduite à...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans paludisme ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans paludisme ?...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec érysipèle et insuffisance rénale ...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec hypoglycémie et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec hypoglycémie et insuffisance réna...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de choc ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de choc ?...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de choc ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de choc ?...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de choc ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de choc ?...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de douleur ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de douleur...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans paludisme ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans paludisme ?...' (source: questions_medicales_500.json)"}
+{"question": "Devant douleur avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant douleur avec fièvre persistante, quels diag...' (source: questions_medicales_500.json)"}
+{"question": "Enfant 3 ans avec pneumonie sévère — quel traitement initial ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Enfant 3 ans avec pneumonie sévère — quel traiteme...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de VIH pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de VIH pédiatrique ?...' (source: questions_medicales_500.json)"}
+{"question": "Femme enceinte avec suspicion de méningite — conduite à tenir ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Femme enceinte avec suspicion de méningite — condu...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec convulsions et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec convulsions et insuffisance rénal...' (source: questions_medicales_500.json)"}
+{"question": "Devant hypotension et infection urinaire, quelle urgence évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant hypotension et infection urinaire, quelle u...' (source: questions_medicales_500.json)"}
+{"question": "Devant hypotension et drépanocytose, quelle urgence évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant hypotension et drépanocytose, quelle urgenc...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de méningite ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de méningi...' (source: questions_medicales_500.json)"}
+{"question": "Devant drépanocytose avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant drépanocytose avec fièvre persistante, quel...' (source: questions_medicales_500.json)"}
+{"question": "Devant hypotension et anémie, quelle urgence évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant hypotension et anémie, quelle urgence évoqu...' (source: questions_medicales_500.json)"}
+{"question": "Devant hypotension et pneumonie, quelle urgence évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant hypotension et pneumonie, quelle urgence év...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de drépanocytose ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de drépano...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans érysipèle ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans érysipèle ?...' (source: questions_medicales_500.json)"}
+{"question": "Patient VIH avec traumatisme et allergie pénicilline — quelle alternative ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient VIH avec traumatisme et allergie pénicilli...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de traumatisme pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de traumatisme pédiat...' (source: questions_medicales_500.json)"}
+{"question": "Enfant 3 ans avec VIH sévère — quel traitement initial ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Enfant 3 ans avec VIH sévère — quel traitement ini...' (source: questions_medicales_500.json)"}
+{"question": "J'ai un patient adulte avec méningite et hypotension — quelle prise en charge ?", "source": "questions_medicales_500.json", "raison": "doublon de 'J'ai un patient adulte avec méningite et hypotensi...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de anémie ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de anémie ...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec pneumonie et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec pneumonie et insuffisance rénale ...' (source: questions_medicales_500.json)"}
+{"question": "Femme enceinte avec suspicion de choc — conduite à tenir ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Femme enceinte avec suspicion de choc — conduite à...' (source: questions_medicales_500.json)"}
+{"question": "Devant pneumonie avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant pneumonie avec fièvre persistante, quels di...' (source: questions_medicales_500.json)"}
+{"question": "Comment prévenir infection urinaire en zone rurale ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Comment prévenir infection urinaire en zone rurale...' (source: questions_medicales_500.json)"}
+{"question": "Femme enceinte avec suspicion de choc — conduite à tenir ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Femme enceinte avec suspicion de choc — conduite à...' (source: questions_medicales_500.json)"}
+{"question": "Devant hypotension et paludisme, quelle urgence évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant hypotension et paludisme, quelle urgence év...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans pneumonie ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans pneumonie ?...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec érysipèle et insuffisance rénale ...' (source: questions_medicales_500.json)"}
+{"question": "Devant anémie avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant anémie avec fièvre persistante, quels diagn...' (source: questions_medicales_500.json)"}
+{"question": "Patient VIH avec pneumonie et allergie pénicilline — quelle alternative ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient VIH avec pneumonie et allergie pénicilline...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec érysipèle et insuffisance rénale ...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de VIH pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de VIH pédiatrique ?...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de traumatisme pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de traumatisme pédiat...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de VIH pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de VIH pédiatrique ?...' (source: questions_medicales_500.json)"}
+{"question": "Devant traumatisme avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant traumatisme avec fièvre persistante, quels ...' (source: questions_medicales_500.json)"}
+{"question": "Patient VIH avec choc et allergie pénicilline — quelle alternative ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient VIH avec choc et allergie pénicilline — qu...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de anémie ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de anémie ...' (source: questions_medicales_500.json)"}
+{"question": "Devant méningite avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant méningite avec fièvre persistante, quels di...' (source: questions_medicales_500.json)"}
+{"question": "Comment prévenir infection urinaire en zone rurale ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Comment prévenir infection urinaire en zone rurale...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans paludisme ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans paludisme ?...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec érysipèle et insuffisance rénale ...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans paludisme ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans paludisme ?...' (source: questions_medicales_500.json)"}
+{"question": "Devant drépanocytose avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant drépanocytose avec fièvre persistante, quel...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans anémie ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans anémie ?...' (source: questions_medicales_500.json)"}
+{"question": "Patient VIH avec drépanocytose et allergie pénicilline — quelle alternative ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient VIH avec drépanocytose et allergie pénicil...' (source: questions_medicales_500.json)"}
+{"question": "Devant douleur avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant douleur avec fièvre persistante, quels diag...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de douleur ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de douleur...' (source: questions_medicales_500.json)"}
+{"question": "Devant hypotension et douleur, quelle urgence évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant hypotension et douleur, quelle urgence évoq...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de érysipèle pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de érysipèle pédiatri...' (source: questions_medicales_500.json)"}
+{"question": "Devant traumatisme avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant traumatisme avec fièvre persistante, quels ...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de hypoglycémie pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de hypoglycémie pédia...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de hypoglycémie pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de hypoglycémie pédia...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec douleur et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec douleur et insuffisance rénale — ...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec drépanocytose et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec drépanocytose et insuffisance rén...' (source: questions_medicales_500.json)"}
+{"question": "J'ai un patient adulte avec drépanocytose et hypotension — quelle prise en charge ?", "source": "questions_medicales_500.json", "raison": "doublon de 'J'ai un patient adulte avec drépanocytose et hypot...' (source: questions_medicales_500.json)"}
+{"question": "Schéma thérapeutique de infection urinaire chez adulte ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Schéma thérapeutique de infection urinaire chez ad...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans déshydratation ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans déshydratati...' (source: questions_medicales_500.json)"}
+{"question": "Devant hypotension et drépanocytose, quelle urgence évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant hypotension et drépanocytose, quelle urgenc...' (source: questions_medicales_500.json)"}
+{"question": "Devant hypotension et méningite, quelle urgence évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant hypotension et méningite, quelle urgence év...' (source: questions_medicales_500.json)"}
+{"question": "Femme enceinte avec suspicion de choc — conduite à tenir ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Femme enceinte avec suspicion de choc — conduite à...' (source: questions_medicales_500.json)"}
+{"question": "Quels sont les signes de gravité dans pneumonie ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels sont les signes de gravité dans pneumonie ?...' (source: questions_medicales_500.json)"}
+{"question": "Patient VIH avec choc et allergie pénicilline — quelle alternative ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient VIH avec choc et allergie pénicilline — qu...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de VIH pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de VIH pédiatrique ?...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de douleur ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de douleur...' (source: questions_medicales_500.json)"}
+{"question": "Patient âgé avec hypoglycémie et insuffisance rénale — adaptation thérapeutique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient âgé avec hypoglycémie et insuffisance réna...' (source: questions_medicales_500.json)"}
+{"question": "Quels examens demander devant suspicion de drépanocytose ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Quels examens demander devant suspicion de drépano...' (source: questions_medicales_500.json)"}
+{"question": "Patient VIH avec paludisme et allergie pénicilline — quelle alternative ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient VIH avec paludisme et allergie pénicilline...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de hypoglycémie pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de hypoglycémie pédia...' (source: questions_medicales_500.json)"}
+{"question": "Patient VIH avec anémie et allergie pénicilline — quelle alternative ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Patient VIH avec anémie et allergie pénicilline — ...' (source: questions_medicales_500.json)"}
+{"question": "Devant traumatisme avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant traumatisme avec fièvre persistante, quels ...' (source: questions_medicales_500.json)"}
+{"question": "Devant déshydratation avec fièvre persistante, quels diagnostics évoquer ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Devant déshydratation avec fièvre persistante, que...' (source: questions_medicales_500.json)"}
+{"question": "Protocole de prise en charge de érysipèle pédiatrique ?", "source": "questions_medicales_500.json", "raison": "doublon de 'Protocole de prise en charge de érysipèle pédiatri...' (source: questions_medicales_500.json)"}

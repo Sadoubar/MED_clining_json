@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PDFs (volumineux + droits MSF)
+*.pdf
+
+# Checkpoints (regenerables)
+output/.audit_checkpoint.json
+output/.complementary_checkpoint.json
+
+# Systeme
+.DS_Store
+Thumbs.db
+desktop.ini

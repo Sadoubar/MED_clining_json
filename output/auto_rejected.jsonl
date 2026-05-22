@@ -1,0 +1,818 @@
+{"id": "Q00029", "question": "Comment reconnaître précocement TB pulmonaire ? variante 709", "raison": "structure_cassee: identifiant_suspect_709"}
+{"id": "Q00034", "question": "Comment reconnaître précocement méningite tuberculeuse ? variante 964", "raison": "structure_cassee: identifiant_suspect_964"}
+{"id": "Q00035", "question": "Comment reconnaître précocement paludisme sévère ? variante 798", "raison": "structure_cassee: identifiant_suspect_798"}
+{"id": "Q00106", "question": "Quel traitement recommander pour anaphylaxie ? variante 652", "raison": "structure_cassee: identifiant_suspect_652"}
+{"id": "Q00107", "question": "Quel traitement recommander pour méningite ? variante 726", "raison": "structure_cassee: identifiant_suspect_726"}
+{"id": "Q00108", "question": "Quel traitement recommander pour méningite ? variante 764", "raison": "structure_cassee: identifiant_suspect_764"}
+{"id": "Q00205", "question": "Quels points clés retenir concernant réhydratation IV ?", "raison": "slot_incoherent: \\bconcernant réhydratation iv\\b"}
+{"id": "Q00207", "question": "Quels signes cliniques évoquent méningite ? variante 266", "raison": "structure_cassee: identifiant_suspect_266"}
+{"id": "Q00208", "question": "Quels signes cliniques évoquent méningite ? variante 747", "raison": "structure_cassee: identifiant_suspect_747"}
+{"id": "Q00306", "question": "Comment surveiller l’évolution de anémie sévère ? variante 189", "raison": "structure_cassee: identifiant_suspect_189"}
+{"id": "Q00307", "question": "Comment surveiller l’évolution de anémie sévère ? variante 638", "raison": "structure_cassee: identifiant_suspect_638"}
+{"id": "Q00311", "question": "Comment surveiller l’évolution de diarrhée aiguë ? variante 629", "raison": "structure_cassee: identifiant_suspect_629"}
+{"id": "Q00312", "question": "Comment surveiller l’évolution de douleur abdominale ? variante 822", "raison": "structure_cassee: identifiant_suspect_822"}
+{"id": "Q00316", "question": "Comment surveiller l’évolution de prostatite aiguë ? variante 701", "raison": "structure_cassee: identifiant_suspect_701"}
+{"id": "Q00435", "question": "Quelle stratégie communautaire contre TB pédiatrique ? variante 910", "raison": "structure_cassee: identifiant_suspect_910"}
+{"id": "Q00436", "question": "Quelle stratégie communautaire contre douleur thoracique ? variante 240", "raison": "structure_cassee: identifiant_suspect_240"}
+{"id": "Q00437", "question": "Quelle stratégie communautaire contre douleur thoracique ? variante 729", "raison": "structure_cassee: identifiant_suspect_729"}
+{"id": "Q00439", "question": "Quelle stratégie communautaire contre infection respiratoire ? variante 243", "raison": "structure_cassee: identifiant_suspect_243"}
+{"id": "Q00441", "question": "Quelle stratégie communautaire contre surveillance choléra ? variante 572", "raison": "structure_cassee: identifiant_suspect_572"}
+{"id": "Q00496", "question": "Quels diagnostics différentiels considérer pour hypoglycémie ? variante 975", "raison": "structure_cassee: identifiant_suspect_975"}
+{"id": "Q00529", "question": "Quels examens prioritaires demander devant TB-MDR ? variante 691", "raison": "structure_cassee: identifiant_suspect_691"}
+{"id": "Q00531", "question": "Quels examens prioritaires demander devant méningite ? variante 255", "raison": "structure_cassee: identifiant_suspect_255"}
+{"id": "Q00532", "question": "Quels examens prioritaires demander devant méningite ? variante 765", "raison": "structure_cassee: identifiant_suspect_765"}
+{"id": "Q00565", "question": "Quels points clés retenir concernant TB-MDR ? variante 940", "raison": "structure_cassee: identifiant_suspect_940"}
+{"id": "Q00570", "question": "Quels signes cliniques évoquent diarrhée aiguë ? variante 480", "raison": "structure_cassee: identifiant_suspect_480"}
+{"id": "Q00571", "question": "Quels signes cliniques évoquent douleur abdominale ? variante 345", "raison": "structure_cassee: identifiant_suspect_345"}
+{"id": "Q00572", "question": "Quels signes cliniques évoquent déshydratation aiguë ? variante 643", "raison": "structure_cassee: identifiant_suspect_643"}
+{"id": "Q00573", "question": "Quels signes cliniques évoquent hypertension artérielle ? variante 370", "raison": "structure_cassee: identifiant_suspect_370"}
+{"id": "Q00574", "question": "Quels signes cliniques évoquent infection génitale ? variante 925", "raison": "structure_cassee: identifiant_suspect_925"}
+{"id": "Q00578", "question": "Quels signes cliniques évoquent neuropathie diabétique ? variante 664", "raison": "structure_cassee: identifiant_suspect_664"}
+{"id": "Q00626", "question": "Schéma standard recommandé pour infection respiratoire ? variante 561", "raison": "structure_cassee: identifiant_suspect_561"}
+{"id": "Q00629", "question": "Schéma standard recommandé pour méningite tuberculeuse ? variante 124", "raison": "structure_cassee: identifiant_suspect_124"}
+{"id": "Q00630", "question": "Schéma standard recommandé pour méningite tuberculeuse ? variante 385", "raison": "structure_cassee: identifiant_suspect_385"}
+{"id": "Q00631", "question": "Schéma standard recommandé pour prostatite aiguë ? variante 366", "raison": "structure_cassee: identifiant_suspect_366"}
+{"id": "Q00659", "question": "Comment améliorer le dépistage de TB pulmonaire ? variante 859", "raison": "structure_cassee: identifiant_suspect_859"}
+{"id": "Q00662", "question": "Comment améliorer le dépistage de déshydratation sévère ? variante 410", "raison": "structure_cassee: identifiant_suspect_410"}
+{"id": "Q00664", "question": "Comment améliorer le dépistage de infection respiratoire ? variante 759", "raison": "structure_cassee: identifiant_suspect_759"}
+{"id": "Q00694", "question": "Comment interpréter un résultat positif de LF-LAM variante 444 ?", "raison": "structure_cassee: identifiant_suspect_444"}
+{"id": "Q00705", "question": "Comment orienter le diagnostic de CTC sans laboratoire complet ?", "raison": "slot_incoherent: \\bdiagnostic de ctc\\b"}
+{"id": "Q00735", "question": "Comment reconnaître une complication liée à convulsions ? variante 834", "raison": "structure_cassee: identifiant_suspect_834"}
+{"id": "Q00768", "question": "Devant symptômes compatibles avec CTC, quels éléments cliniques rechercher ?", "raison": "slot_incoherent: \\bcompatibles avec ctc\\b"}
+{"id": "Q00796", "question": "Patient HTA sous monothérapie thiazidique, TA 155/95 — CAT ?", "raison": "structure_cassee: identifiant_suspect_155"}
+{"id": "Q00815", "question": "Quand hospitaliser un patient atteint de trichinellose ? variante 641", "raison": "structure_cassee: identifiant_suspect_641"}
+{"id": "Q00816", "question": "Quand référer un patient atteint de SRO ? variante 635", "raison": "structure_cassee: identifiant_suspect_635"}
+{"id": "Q00817", "question": "Quand référer un patient atteint de SRO ? variante 818", "raison": "structure_cassee: identifiant_suspect_818"}
+{"id": "Q00824", "question": "Quand référer un patient suspect de TB-MDR/RR variante 439 ?", "raison": "structure_cassee: identifiant_suspect_439"}
+{"id": "Q00874", "question": "Quelle stratégie communautaire contre Xpert MTB/RIF Ultra ? variante 244", "raison": "structure_cassee: identifiant_suspect_244"}
+{"id": "Q00888", "question": "Quelle surveillance mettre en place pour WASH ? variante 938", "raison": "structure_cassee: identifiant_suspect_938"}
+{"id": "Q00913", "question": "Quels conseils donner à la famille concernant Ringer Lactate ?", "raison": "slot_incoherent: \\bconcernant ringer lactate\\b"}
+{"id": "Q00917", "question": "Quels conseils donner à la famille concernant prévention transmission ?", "raison": "slot_incoherent: \\bconcernant prévention transmission\\s*\\?"}
+{"id": "Q00918", "question": "Quels conseils donner à la famille concernant réhydratation IV ?", "raison": "slot_incoherent: \\bconcernant réhydratation iv\\b"}
+{"id": "Q00920", "question": "Quels critères de transfert utiliser dans CTC ? variante 878", "raison": "structure_cassee: identifiant_suspect_878"}
+{"id": "Q00921", "question": "Quels critères de transfert utiliser dans SRO ? variante 983", "raison": "structure_cassee: identifiant_suspect_983"}
+{"id": "Q00922", "question": "Quels critères de transfert utiliser dans anaphylaxie ? variante 855", "raison": "structure_cassee: identifiant_suspect_855"}
+{"id": "Q00925", "question": "Quels critères de transfert utiliser dans hypoglycémie ? variante 540", "raison": "structure_cassee: identifiant_suspect_540"}
+{"id": "Q00933", "question": "Quels diagnostics différentiels considérer pour diarrhée aiguë ? variante 836", "raison": "structure_cassee: identifiant_suspect_836"}
+{"id": "Q00934", "question": "Quels diagnostics différentiels considérer pour embolie pulmonaire ? variante 525", "raison": "structure_cassee: identifiant_suspect_525"}
+{"id": "Q00937", "question": "Quels diagnostics différentiels considérer pour neuropathie diabétique ? variante 119", "raison": "structure_cassee: identifiant_suspect_119"}
+{"id": "Q00938", "question": "Quels diagnostics différentiels considérer pour neuropathie diabétique ? variante 733", "raison": "structure_cassee: identifiant_suspect_733"}
+{"id": "Q00949", "question": "Quels diagnostics différentiels évoquer devant douleur thoracique ? variante 306", "raison": "structure_cassee: identifiant_suspect_306"}
+{"id": "Q00953", "question": "Quels diagnostics différentiels évoquer devant surveillance choléra ? variante 407", "raison": "structure_cassee: identifiant_suspect_407"}
+{"id": "Q00954", "question": "Quels diagnostics différentiels évoquer devant une LF-LAM variante 351 ?", "raison": "structure_cassee: identifiant_suspect_351"}
+{"id": "Q00976", "question": "Quels examens prioritaires demander devant TB extrapulmonaire ? variante 355", "raison": "structure_cassee: identifiant_suspect_355"}
+{"id": "Q00977", "question": "Quels examens prioritaires demander devant TB pédiatrique ? variante 331", "raison": "structure_cassee: identifiant_suspect_331"}
+{"id": "Q00979", "question": "Quels examens prioritaires demander devant vaccination choléra ? variante 758", "raison": "structure_cassee: identifiant_suspect_758"}
+{"id": "Q00997", "question": "Quels messages donner à la population concernant réhydratation IV ?", "raison": "slot_incoherent: \\bconcernant réhydratation iv\\b"}
+{"id": "Q01017", "question": "Quels points clés retenir concernant paludisme sévère ? variante 747", "raison": "structure_cassee: identifiant_suspect_747"}
+{"id": "Q01018", "question": "Quels points clés retenir concernant prostatite aiguë ? variante 891", "raison": "structure_cassee: identifiant_suspect_891"}
+{"id": "Q01108", "question": "Schéma standard recommandé pour effets secondaires antituberculeux ? variante 250", "raison": "structure_cassee: identifiant_suspect_250"}
+{"id": "Q01157", "question": "Comment améliorer le dépistage de effets secondaires antituberculeux ? variante 595", "raison": "structure_cassee: identifiant_suspect_595"}
+{"id": "Q01174", "question": "Comment confirmer un cas de surveillance choléra avec moyens limités ?", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q01175", "question": "Comment confirmer une TB ganglionnaire en centre périphérique variante 128 ?", "raison": "structure_cassee: identifiant_suspect_128"}
+{"id": "Q01176", "question": "Comment confirmer une TB ganglionnaire en centre périphérique variante 352 ?", "raison": "structure_cassee: identifiant_suspect_352"}
+{"id": "Q01177", "question": "Comment confirmer une TB pulmonaire en centre périphérique variante 476 ?", "raison": "structure_cassee: identifiant_suspect_476"}
+{"id": "Q01179", "question": "Comment confirmer une TB urogénitale en centre périphérique variante 248 ?", "raison": "structure_cassee: identifiant_suspect_248"}
+{"id": "Q01182", "question": "Comment confirmer une radiographie pulmonaire en centre périphérique variante 219 ?", "raison": "structure_cassee: identifiant_suspect_219"}
+{"id": "Q01224", "question": "Comment interpréter un résultat positif de TB abdominale variante 435 ?", "raison": "structure_cassee: identifiant_suspect_435"}
+{"id": "Q01256", "question": "Comment prendre en charge un patient présentant anaphylaxie ? variante 965", "raison": "structure_cassee: identifiant_suspect_965"}
+{"id": "Q01258", "question": "Comment prendre en charge un patient présentant convulsions ? variante 406", "raison": "structure_cassee: identifiant_suspect_406"}
+{"id": "Q01259", "question": "Comment prendre en charge un patient présentant hypoglycémie ? variante 527", "raison": "structure_cassee: identifiant_suspect_527"}
+{"id": "Q01260", "question": "Comment prendre en charge un patient présentant hypoglycémie ? variante 601", "raison": "structure_cassee: identifiant_suspect_601"}
+{"id": "Q01261", "question": "Comment prendre en charge un patient présentant septicémie ? variante 482", "raison": "structure_cassee: identifiant_suspect_482"}
+{"id": "Q01294", "question": "Comment reconnaître une complication liée à diarrhée aiguë ? variante 589", "raison": "structure_cassee: identifiant_suspect_589"}
+{"id": "Q01296", "question": "Comment reconnaître une complication liée à douleur abdominale ? variante 777", "raison": "structure_cassee: identifiant_suspect_777"}
+{"id": "Q01298", "question": "Comment reconnaître une complication liée à embolie pulmonaire ? variante 587", "raison": "structure_cassee: identifiant_suspect_587"}
+{"id": "Q01299", "question": "Comment reconnaître une complication liée à hypertension artérielle ? variante 773", "raison": "structure_cassee: identifiant_suspect_773"}
+{"id": "Q01300", "question": "Comment reconnaître une complication liée à infection respiratoire ? variante 581", "raison": "structure_cassee: identifiant_suspect_581"}
+{"id": "Q01301", "question": "Comment reconnaître une complication liée à infection respiratoire ? variante 840", "raison": "structure_cassee: identifiant_suspect_840"}
+{"id": "Q01320", "question": "Comment surveiller l’évolution de diabète de type 2 ? variante 955", "raison": "structure_cassee: identifiant_suspect_955"}
+{"id": "Q01329", "question": "Comment surveiller l’évolution de ulcère du pied diabétique ? variante 277", "raison": "structure_cassee: identifiant_suspect_277"}
+{"id": "Q01351", "question": "Devant suspicion de CTC chez femme enceinte, quels diagnostics évoquer ?", "raison": "slot_incoherent: \\bsuspicion de ctc\\b"}
+{"id": "Q01468", "question": "Quand hospitaliser un patient atteint de diarrhée aiguë ? variante 875", "raison": "structure_cassee: identifiant_suspect_875"}
+{"id": "Q01469", "question": "Quand hospitaliser un patient atteint de douleur abdominale ? variante 450", "raison": "structure_cassee: identifiant_suspect_450"}
+{"id": "Q01470", "question": "Quand hospitaliser un patient atteint de douleur abdominale ? variante 564", "raison": "structure_cassee: identifiant_suspect_564"}
+{"id": "Q01471", "question": "Quand hospitaliser un patient atteint de douleur abdominale ? variante 869", "raison": "structure_cassee: identifiant_suspect_869"}
+{"id": "Q01472", "question": "Quand hospitaliser un patient atteint de hypertension artérielle ? variante 399", "raison": "structure_cassee: identifiant_suspect_399"}
+{"id": "Q01474", "question": "Quand hospitaliser un patient atteint de infection génitale ? variante 404", "raison": "structure_cassee: identifiant_suspect_404"}
+{"id": "Q01475", "question": "Quand hospitaliser un patient atteint de insuffisance cardiaque ? variante 793", "raison": "structure_cassee: identifiant_suspect_793"}
+{"id": "Q01479", "question": "Quand hospitaliser un patient atteint de prostatite aiguë ? variante 613", "raison": "structure_cassee: identifiant_suspect_613"}
+{"id": "Q01485", "question": "Quand référer un patient atteint de choléra pédiatrique ? variante 926", "raison": "structure_cassee: identifiant_suspect_926"}
+{"id": "Q01489", "question": "Quand référer un patient atteint de réhydratation IV ? variante 720", "raison": "structure_cassee: identifiant_suspect_720"}
+{"id": "Q01490", "question": "Quand référer un patient atteint de réhydratation IV ? variante 844", "raison": "structure_cassee: identifiant_suspect_844"}
+{"id": "Q01493", "question": "Quand référer un patient suspect de TB miliaire variante 258 ?", "raison": "structure_cassee: identifiant_suspect_258"}
+{"id": "Q01494", "question": "Quand référer un patient suspect de TB pulmonaire variante 150 ?", "raison": "structure_cassee: identifiant_suspect_150"}
+{"id": "Q01495", "question": "Quand référer un patient suspect de TB pulmonaire variante 365 ?", "raison": "structure_cassee: identifiant_suspect_365"}
+{"id": "Q01496", "question": "Quand référer un patient suspect de TB pulmonaire variante 465 ?", "raison": "structure_cassee: identifiant_suspect_465"}
+{"id": "Q01498", "question": "Quand référer un patient suspect de pleurésie tuberculeuse variante 397 ?", "raison": "structure_cassee: identifiant_suspect_397"}
+{"id": "Q01499", "question": "Quand référer un patient suspect de péricardite tuberculeuse variante 341 ?", "raison": "structure_cassee: identifiant_suspect_341"}
+{"id": "Q01500", "question": "Quand référer un patient suspect de radiographie pulmonaire variante 311 ?", "raison": "structure_cassee: identifiant_suspect_311"}
+{"id": "Q01531", "question": "Quel traitement recommander pour insuffisance cardiaque ? aux urgences variante 993", "raison": "structure_cassee: identifiant_suspect_993"}
+{"id": "Q01532", "question": "Quel traitement recommander pour méningite ? en contexte humanitaire variante 999", "raison": "structure_cassee: identifiant_suspect_999"}
+{"id": "Q01533", "question": "Quel traitement recommander pour oxyurose ? en contexte humanitaire variante 833", "raison": "structure_cassee: identifiant_suspect_833"}
+{"id": "Q01551", "question": "Quelle stratégie communautaire contre méningite ? avec ressources limitées variante 645", "raison": "structure_cassee: identifiant_suspect_645"}
+{"id": "Q01567", "question": "Quelle stratégie de dépistage utiliser pour TB urogénitale variante 177 ?", "raison": "structure_cassee: identifiant_suspect_177"}
+{"id": "Q01569", "question": "Quelle stratégie de dépistage utiliser pour pleurésie tuberculeuse variante 391 ?", "raison": "structure_cassee: identifiant_suspect_391"}
+{"id": "Q01570", "question": "Quelle stratégie de dépistage utiliser pour pleurésie tuberculeuse variante 394 ?", "raison": "structure_cassee: identifiant_suspect_394"}
+{"id": "Q01571", "question": "Quelle stratégie de dépistage utiliser pour péricardite tuberculeuse variante 418 ?", "raison": "structure_cassee: identifiant_suspect_418"}
+{"id": "Q01580", "question": "Quelle surveillance mettre en place pour paludisme sévère ? variante 795", "raison": "structure_cassee: identifiant_suspect_795"}
+{"id": "Q01594", "question": "Quels conseils donner au patient souffrant de anaphylaxie ? variante 568", "raison": "structure_cassee: identifiant_suspect_568"}
+{"id": "Q01596", "question": "Quels conseils donner au patient souffrant de oxyurose ? variante 853", "raison": "structure_cassee: identifiant_suspect_853"}
+{"id": "Q01597", "question": "Quels conseils donner au patient souffrant de septicémie ? variante 901", "raison": "structure_cassee: identifiant_suspect_901"}
+{"id": "Q01599", "question": "Quels conseils donner à la famille concernant WASH ? variante 896", "raison": "structure_cassee: identifiant_suspect_896"}
+{"id": "Q01600", "question": "Quels conseils donner à la famille concernant antibiothérapie ? variante 644", "raison": "structure_cassee: identifiant_suspect_644"}
+{"id": "Q01601", "question": "Quels conseils donner à la famille concernant antibiothérapie ? variante 659", "raison": "structure_cassee: identifiant_suspect_659"}
+{"id": "Q01602", "question": "Quels conseils donner à la famille concernant antibiothérapie ? variante 943", "raison": "structure_cassee: identifiant_suspect_943"}
+{"id": "Q01609", "question": "Quels critères de transfert utiliser dans chloration eau ? variante 674", "raison": "structure_cassee: identifiant_suspect_674"}
+{"id": "Q01631", "question": "Quels diagnostics différentiels évoquer devant Xpert MTB/RIF Ultra ? variante 346", "raison": "structure_cassee: identifiant_suspect_346"}
+{"id": "Q01632", "question": "Quels diagnostics différentiels évoquer devant Xpert MTB/RIF Ultra ? variante 526", "raison": "structure_cassee: identifiant_suspect_526"}
+{"id": "Q01650", "question": "Quels examens demander devant un cas de anaphylaxie ? variante 837", "raison": "structure_cassee: identifiant_suspect_837"}
+{"id": "Q01665", "question": "Quels examens prioritaires demander devant Xpert MTB/RIF Ultra ? variante 868", "raison": "structure_cassee: identifiant_suspect_868"}
+{"id": "Q01673", "question": "Quels examens recommander devant suspicion de TB osseuse variante 424 ?", "raison": "structure_cassee: identifiant_suspect_424"}
+{"id": "Q01675", "question": "Quels examens recommander devant suspicion de TB urogénitale variante 478 ?", "raison": "structure_cassee: identifiant_suspect_478"}
+{"id": "Q01681", "question": "Quels examens recommander devant suspicion de méningite tuberculeuse variante 283 ?", "raison": "structure_cassee: identifiant_suspect_283"}
+{"id": "Q01682", "question": "Quels examens recommander devant suspicion de pleurésie tuberculeuse variante 286 ?", "raison": "structure_cassee: identifiant_suspect_286"}
+{"id": "Q01683", "question": "Quels examens recommander devant suspicion de pleurésie tuberculeuse variante 358 ?", "raison": "structure_cassee: identifiant_suspect_358"}
+{"id": "Q01684", "question": "Quels examens recommander devant suspicion de radiographie pulmonaire variante 384 ?", "raison": "structure_cassee: identifiant_suspect_384"}
+{"id": "Q01688", "question": "Quels messages de prévention transmettre concernant choléra sévère ? variante 671", "raison": "structure_cassee: identifiant_suspect_671"}
+{"id": "Q01690", "question": "Quels messages de prévention transmettre concernant prostatite aiguë ? variante 894", "raison": "structure_cassee: identifiant_suspect_894"}
+{"id": "Q01691", "question": "Quels messages de prévention transmettre concernant surveillance choléra ? variante 626", "raison": "structure_cassee: identifiant_suspect_626"}
+{"id": "Q01692", "question": "Quels messages de prévention transmettre concernant surveillance choléra ? variante 770", "raison": "structure_cassee: identifiant_suspect_770"}
+{"id": "Q01700", "question": "Quels médicaments éviter chez un patient présentant anaphylaxie ? variante 659", "raison": "structure_cassee: identifiant_suspect_659"}
+{"id": "Q01702", "question": "Quels médicaments éviter chez un patient présentant hypoglycémie ? variante 306", "raison": "structure_cassee: identifiant_suspect_306"}
+{"id": "Q01703", "question": "Quels médicaments éviter chez un patient présentant hypoglycémie ? variante 814", "raison": "structure_cassee: identifiant_suspect_814"}
+{"id": "Q01710", "question": "Quels points clés retenir concernant réhydratation IV ? chez patient VIH", "raison": "slot_incoherent: \\bconcernant réhydratation iv\\b"}
+{"id": "Q01711", "question": "Quels points clés retenir concernant réhydratation IV ? en dispensaire rural", "raison": "slot_incoherent: \\bconcernant réhydratation iv\\b"}
+{"id": "Q01722", "question": "Quels signes cliniques évoquent septicémie ? en contexte humanitaire variante 809", "raison": "structure_cassee: identifiant_suspect_809"}
+{"id": "Q01768", "question": "Quels sont les signes de gravité de CTC ? variante 860", "raison": "structure_cassee: identifiant_suspect_860"}
+{"id": "Q01769", "question": "Quels sont les signes de gravité de SRO ? variante 788", "raison": "structure_cassee: identifiant_suspect_788"}
+{"id": "Q01770", "question": "Quels sont les signes de gravité de SRO ? variante 866", "raison": "structure_cassee: identifiant_suspect_866"}
+{"id": "Q01772", "question": "Quels sont les signes de gravité de anaphylaxie ? variante 265", "raison": "structure_cassee: identifiant_suspect_265"}
+{"id": "Q01773", "question": "Quels sont les signes de gravité de anaphylaxie ? variante 850", "raison": "structure_cassee: identifiant_suspect_850"}
+{"id": "Q01820", "question": "Comment adapter le traitement de appendicite en ressources limitées ? variante 713", "raison": "structure_cassee: identifiant_suspect_713"}
+{"id": "Q01821", "question": "Comment adapter le traitement de appendicite en ressources limitées ? variante 946", "raison": "structure_cassee: identifiant_suspect_946"}
+{"id": "Q01824", "question": "Comment adapter le traitement de trichinellose en ressources limitées ? variante 417", "raison": "structure_cassee: identifiant_suspect_417"}
+{"id": "Q01825", "question": "Comment adapter le traitement de trichinellose en ressources limitées ? variante 464", "raison": "structure_cassee: identifiant_suspect_464"}
+{"id": "Q01826", "question": "Comment adapter le traitement de trichinellose en ressources limitées ? variante 750", "raison": "structure_cassee: identifiant_suspect_750"}
+{"id": "Q01832", "question": "Comment assurer le suivi d’un patient traité pour SRO ? variante 225", "raison": "structure_cassee: identifiant_suspect_225"}
+{"id": "Q01836", "question": "Comment confirmer un cas de CTC avec moyens limités ? variante 182", "raison": "structure_cassee: identifiant_suspect_182"}
+{"id": "Q01837", "question": "Comment confirmer un cas de CTC avec moyens limités ? variante 881", "raison": "structure_cassee: identifiant_suspect_881"}
+{"id": "Q01838", "question": "Comment confirmer un cas de TB-MDR avec moyens limités ? variante 802", "raison": "structure_cassee: identifiant_suspect_802"}
+{"id": "Q01841", "question": "Comment confirmer une Mal de Pott en centre périphérique variante 495 ?", "raison": "structure_cassee: identifiant_suspect_495"}
+{"id": "Q01870", "question": "Comment gérer choc septique chez un patient VIH positif ? variante 824", "raison": "structure_cassee: identifiant_suspect_824"}
+{"id": "Q01890", "question": "Comment interpréter un résultat positif de Mal de Pott variante 127 ?", "raison": "structure_cassee: identifiant_suspect_127"}
+{"id": "Q01891", "question": "Comment interpréter un résultat positif de Mal de Pott variante 477 ?", "raison": "structure_cassee: identifiant_suspect_477"}
+{"id": "Q01892", "question": "Comment interpréter un résultat positif de TB chez VIH variante 457 ?", "raison": "structure_cassee: identifiant_suspect_457"}
+{"id": "Q01932", "question": "Comment prendre en charge un patient présentant hypertension artérielle ? variante 403", "raison": "structure_cassee: identifiant_suspect_403"}
+{"id": "Q01933", "question": "Comment prendre en charge un patient présentant infection génitale ? variante 943", "raison": "structure_cassee: identifiant_suspect_943"}
+{"id": "Q01934", "question": "Comment prendre en charge un patient présentant insuffisance cardiaque ? variante 634", "raison": "structure_cassee: identifiant_suspect_634"}
+{"id": "Q01935", "question": "Comment prendre en charge un patient présentant neuropathie diabétique ? variante 260", "raison": "structure_cassee: identifiant_suspect_260"}
+{"id": "Q01936", "question": "Comment prendre en charge un patient présentant neuropathie diabétique ? variante 390", "raison": "structure_cassee: identifiant_suspect_390"}
+{"id": "Q01956", "question": "Comment reconnaître précocement effets secondaires antituberculeux ? chez patient VIH variante 949", "raison": "structure_cassee: identifiant_suspect_949"}
+{"id": "Q01988", "question": "Comment surveiller l’évolution de choc septique ? en contexte humanitaire variante 651", "raison": "structure_cassee: identifiant_suspect_651"}
+{"id": "Q01992", "question": "Comment surveiller l’évolution de hypertension artérielle ? en soins primaires variante 507", "raison": "structure_cassee: identifiant_suspect_507"}
+{"id": "Q02027", "question": "Enfant 3 ans choc avec extrémités froides, FC 180 — démarche ?", "raison": "structure_cassee: identifiant_suspect_180"}
+{"id": "Q02101", "question": "Quand référer un patient atteint de désinfection au chlore ? variante 714", "raison": "structure_cassee: identifiant_suspect_714"}
+{"id": "Q02102", "question": "Quand référer un patient atteint de prévention du choléra ? variante 901", "raison": "structure_cassee: identifiant_suspect_901"}
+{"id": "Q02103", "question": "Quand référer un patient atteint de prévention du choléra ? variante 953", "raison": "structure_cassee: identifiant_suspect_953"}
+{"id": "Q02136", "question": "Quel protocole de suivi recommander après diagnostic de LF-LAM variante 492 ?", "raison": "structure_cassee: identifiant_suspect_492"}
+{"id": "Q02139", "question": "Quel protocole de suivi recommander après diagnostic de TB-MDR/RR variante 324 ?", "raison": "structure_cassee: identifiant_suspect_324"}
+{"id": "Q02142", "question": "Quel protocole recommander pour Ringer Lactate en contexte humanitaire ? variante 948", "raison": "structure_cassee: identifiant_suspect_948"}
+{"id": "Q02143", "question": "Quel protocole recommander pour choléra sévère en contexte humanitaire ? variante 920", "raison": "structure_cassee: identifiant_suspect_920"}
+{"id": "Q02144", "question": "Quel protocole recommander pour déshydratation sévère en contexte humanitaire ? variante 951", "raison": "structure_cassee: identifiant_suspect_951"}
+{"id": "Q02156", "question": "Quelle conduite tenir devant une urgence liée à anaphylaxie ? variante 723", "raison": "structure_cassee: identifiant_suspect_723"}
+{"id": "Q02159", "question": "Quelle conduite tenir devant une urgence liée à méningite ? variante 812", "raison": "structure_cassee: identifiant_suspect_812"}
+{"id": "Q02160", "question": "Quelle conduite tenir devant une urgence liée à oxyurose ? variante 704", "raison": "structure_cassee: identifiant_suspect_704"}
+{"id": "Q02161", "question": "Quelle conduite tenir devant une urgence liée à oxyurose ? variante 951", "raison": "structure_cassee: identifiant_suspect_951"}
+{"id": "Q02166", "question": "Quelle stratégie communautaire contre choc septique ? en dispensaire rural variante 930", "raison": "structure_cassee: identifiant_suspect_930"}
+{"id": "Q02167", "question": "Quelle stratégie communautaire contre dépistage TB ? avec ressources limitées variante 391", "raison": "structure_cassee: identifiant_suspect_391"}
+{"id": "Q02199", "question": "Quelle stratégie de dépistage utiliser pour dépistage des contacts variante 294 ?", "raison": "structure_cassee: identifiant_suspect_294"}
+{"id": "Q02229", "question": "Quels conseils donner au patient souffrant de diarrhée aiguë ? variante 612", "raison": "structure_cassee: identifiant_suspect_612"}
+{"id": "Q02230", "question": "Quels conseils donner au patient souffrant de embolie pulmonaire ? variante 474", "raison": "structure_cassee: identifiant_suspect_474"}
+{"id": "Q02240", "question": "Quels conseils donner à la famille concernant Ringer Lactate ? variante 542", "raison": "slot_incoherent: \\bconcernant ringer lactate\\b"}
+{"id": "Q02242", "question": "Quels conseils donner à la famille concernant choléra pédiatrique ? variante 1000", "raison": "structure_cassee: identifiant_suspect_1000"}
+{"id": "Q02243", "question": "Quels conseils donner à la famille concernant déshydratation modérée ? variante 622", "raison": "structure_cassee: identifiant_suspect_622"}
+{"id": "Q02244", "question": "Quels conseils donner à la famille concernant déshydratation modérée ? variante 636", "raison": "structure_cassee: identifiant_suspect_636"}
+{"id": "Q02245", "question": "Quels conseils donner à la famille concernant déshydratation sévère ? variante 842", "raison": "structure_cassee: identifiant_suspect_842"}
+{"id": "Q02246", "question": "Quels conseils donner à la famille concernant déshydratation sévère ? variante 928", "raison": "structure_cassee: identifiant_suspect_928"}
+{"id": "Q02248", "question": "Quels conseils donner à la famille concernant promotion de la santé ?", "raison": "slot_incoherent: \\bconcernant promotion de la santé\\s*\\?"}
+{"id": "Q02255", "question": "Quels critères de transfert utiliser dans diabète type 2 ? variante 678", "raison": "structure_cassee: identifiant_suspect_678"}
+{"id": "Q02257", "question": "Quels critères de transfert utiliser dans infection tuberculeuse latente ? variante 325", "raison": "structure_cassee: identifiant_suspect_325"}
+{"id": "Q02258", "question": "Quels critères de transfert utiliser dans infection tuberculeuse latente ? variante 988", "raison": "structure_cassee: identifiant_suspect_988"}
+{"id": "Q02260", "question": "Quels critères de transfert utiliser dans promotion santé choléra ? variante 242", "raison": "structure_cassee: identifiant_suspect_242"}
+{"id": "Q02261", "question": "Quels critères de transfert utiliser dans promotion santé choléra ? variante 452", "raison": "structure_cassee: identifiant_suspect_452"}
+{"id": "Q02262", "question": "Quels critères de transfert utiliser dans promotion santé choléra ? variante 608", "raison": "structure_cassee: identifiant_suspect_608"}
+{"id": "Q02283", "question": "Quels diagnostics différentiels considérer pour méningite ? avec ressources limitées variante 582", "raison": "structure_cassee: identifiant_suspect_582"}
+{"id": "Q02289", "question": "Quels diagnostics différentiels évoquer devant convulsions ? chez patient VIH variante 468", "raison": "structure_cassee: identifiant_suspect_468"}
+{"id": "Q02306", "question": "Quels diagnostics différentiels évoquer devant une Xpert MTB/RIF Ultra variante 387 ?", "raison": "structure_cassee: identifiant_suspect_387"}
+{"id": "Q02317", "question": "Quels examens demander devant un cas de choc septique ? variante 678", "raison": "structure_cassee: identifiant_suspect_678"}
+{"id": "Q02320", "question": "Quels examens demander devant un cas de hypertension artérielle ? variante 470", "raison": "structure_cassee: identifiant_suspect_470"}
+{"id": "Q02321", "question": "Quels examens demander devant un cas de hypertension artérielle ? variante 472", "raison": "structure_cassee: identifiant_suspect_472"}
+{"id": "Q02323", "question": "Quels examens demander devant un cas de neuropathie diabétique ? variante 528", "raison": "structure_cassee: identifiant_suspect_528"}
+{"id": "Q02324", "question": "Quels examens demander devant un cas de neuropathie diabétique ? variante 536", "raison": "structure_cassee: identifiant_suspect_536"}
+{"id": "Q02333", "question": "Quels examens ou évaluations effectuer devant un cas de prévention transmission ?", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q02335", "question": "Quels examens ou évaluations effectuer devant un cas de surveillance épidémiologique ?", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q02348", "question": "Quels examens recommander devant suspicion de infection tuberculeuse latente variante 469 ?", "raison": "structure_cassee: identifiant_suspect_469"}
+{"id": "Q02363", "question": "Quels messages de prévention transmettre concernant diabète type 2 ? variante 507", "raison": "structure_cassee: identifiant_suspect_507"}
+{"id": "Q02364", "question": "Quels messages de prévention transmettre concernant diabète type 2 ? variante 681", "raison": "structure_cassee: identifiant_suspect_681"}
+{"id": "Q02370", "question": "Quels messages donner à la population concernant promotion de la santé ?", "raison": "slot_incoherent: \\bconcernant promotion de la santé\\s*\\?"}
+{"id": "Q02376", "question": "Quels médicaments éviter chez un patient présentant hypertension artérielle ? variante 398", "raison": "structure_cassee: identifiant_suspect_398"}
+{"id": "Q02379", "question": "Quels médicaments éviter chez un patient présentant infection génitale ? variante 871", "raison": "structure_cassee: identifiant_suspect_871"}
+{"id": "Q02380", "question": "Quels médicaments éviter chez un patient présentant infection génitale ? variante 979", "raison": "structure_cassee: identifiant_suspect_979"}
+{"id": "Q02382", "question": "Quels médicaments éviter chez un patient présentant neuropathie diabétique ? variante 882", "raison": "structure_cassee: identifiant_suspect_882"}
+{"id": "Q02383", "question": "Quels médicaments éviter chez un patient présentant prostatite aiguë ? variante 533", "raison": "structure_cassee: identifiant_suspect_533"}
+{"id": "Q02387", "question": "Quels points clés retenir concernant TB chez patient VIH ? variante 637", "raison": "structure_cassee: identifiant_suspect_637"}
+{"id": "Q02390", "question": "Quels points clés retenir concernant anaphylaxie ? chez patient VIH variante 672", "raison": "structure_cassee: identifiant_suspect_672"}
+{"id": "Q02395", "question": "Quels signes cliniques évoquent appendicite ? avec absence de laboratoire variante 900", "raison": "structure_cassee: identifiant_suspect_900"}
+{"id": "Q02396", "question": "Quels signes cliniques évoquent appendicite ? chez un patient VIH variante 762", "raison": "structure_cassee: identifiant_suspect_762"}
+{"id": "Q02397", "question": "Quels signes cliniques évoquent choc septique ? en contexte humanitaire variante 775", "raison": "structure_cassee: identifiant_suspect_775"}
+{"id": "Q02399", "question": "Quels signes cliniques évoquent embolie pulmonaire ? pendant une épidémie variante 976", "raison": "structure_cassee: identifiant_suspect_976"}
+{"id": "Q02401", "question": "Quels signes cliniques évoquent hypoglycémie ? chez un patient malnutri variante 285", "raison": "structure_cassee: identifiant_suspect_285"}
+{"id": "Q02404", "question": "Quels signes de gravité rechercher dans un cas de Ringer Lactate ?", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q02409", "question": "Quels signes de gravité rechercher dans un cas de surveillance épidémiologique ?", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q02414", "question": "Quels signes de gravité rechercher dans une TB osseuse variante 208 ?", "raison": "structure_cassee: identifiant_suspect_208"}
+{"id": "Q02420", "question": "Quels signes orientent vers une forme compliquée de TB-MDR ? variante 838", "raison": "structure_cassee: identifiant_suspect_838"}
+{"id": "Q02421", "question": "Quels signes orientent vers une forme compliquée de UTC ? variante 311", "raison": "structure_cassee: identifiant_suspect_311"}
+{"id": "Q02422", "question": "Quels signes orientent vers une forme compliquée de UTC ? variante 374", "raison": "structure_cassee: identifiant_suspect_374"}
+{"id": "Q02423", "question": "Quels signes orientent vers une forme compliquée de UTC ? variante 968", "raison": "structure_cassee: identifiant_suspect_968"}
+{"id": "Q02442", "question": "Quels sont les risques de complications associés à SRO ? variante 680", "raison": "structure_cassee: identifiant_suspect_680"}
+{"id": "Q02453", "question": "Quels sont les signes de gravité de chloration eau ? variante 395", "raison": "structure_cassee: identifiant_suspect_395"}
+{"id": "Q02454", "question": "Quels sont les signes de gravité de chloration eau ? variante 473", "raison": "structure_cassee: identifiant_suspect_473"}
+{"id": "Q02455", "question": "Quels sont les signes de gravité de choléra sévère ? variante 500", "raison": "structure_cassee: identifiant_suspect_500"}
+{"id": "Q02458", "question": "Quels sont les signes de gravité de douleur abdominale ? variante 804", "raison": "structure_cassee: identifiant_suspect_804"}
+{"id": "Q02459", "question": "Quels sont les signes de gravité de hypertension artérielle ? variante 938", "raison": "structure_cassee: identifiant_suspect_938"}
+{"id": "Q02461", "question": "Quels sont les signes de gravité de infection génitale ? variante 893", "raison": "structure_cassee: identifiant_suspect_893"}
+{"id": "Q02466", "question": "Quels sont les signes de gravité de paludisme sévère ? variante 591", "raison": "structure_cassee: identifiant_suspect_591"}
+{"id": "Q02467", "question": "Quels sont les signes de gravité de paludisme sévère ? variante 682", "raison": "structure_cassee: identifiant_suspect_682"}
+{"id": "Q02468", "question": "Quels sont les signes de gravité de paludisme sévère ? variante 897", "raison": "structure_cassee: identifiant_suspect_897"}
+{"id": "Q02470", "question": "Quels sont les signes de gravité de réhydratation IV ? variante 689", "raison": "structure_cassee: identifiant_suspect_689"}
+{"id": "Q02471", "question": "Quels sont les signes de gravité de vaccination choléra ? variante 647", "raison": "structure_cassee: identifiant_suspect_647"}
+{"id": "Q02472", "question": "Quels sont les signes de gravité de vaccination choléra ? variante 713", "raison": "structure_cassee: identifiant_suspect_713"}
+{"id": "Q02499", "question": "Adulte 55 ans découverte HTA 170/100, asymptomatique — bilan initial et CAT ?", "raison": "structure_cassee: identifiant_suspect_170"}
+{"id": "Q02507", "question": "Comment adapter le traitement de hypertension artérielle en ressources limitées ? variante 326", "raison": "structure_cassee: identifiant_suspect_326"}
+{"id": "Q02509", "question": "Comment adapter le traitement de infection respiratoire en ressources limitées ? variante 680", "raison": "structure_cassee: identifiant_suspect_680"}
+{"id": "Q02524", "question": "Comment assurer le suivi d’un patient traité pour Ringer Lactate ? variante 230", "raison": "structure_cassee: identifiant_suspect_230"}
+{"id": "Q02525", "question": "Comment assurer le suivi d’un patient traité pour déshydratation modérée ? variante 898", "raison": "structure_cassee: identifiant_suspect_898"}
+{"id": "Q02536", "question": "Comment confirmer un cas de paludisme sévère avec moyens limités ? variante 777", "raison": "structure_cassee: identifiant_suspect_777"}
+{"id": "Q02567", "question": "Comment gérer un patient présentant choléra pédiatrique avec ressources limitées ? variante 389", "raison": "structure_cassee: identifiant_suspect_389"}
+{"id": "Q02568", "question": "Comment gérer un patient présentant prise en charge communautaire avec ressources limitées ?", "raison": "slot_incoherent: \\bun patient présentant prise en charge\\b"}
+{"id": "Q02570", "question": "Comment gérer une flambée de Ringer Lactate dans un camp de réfugiés ?", "raison": "slot_incoherent: \\bflambée de ringer\\b"}
+{"id": "Q02575", "question": "Comment interpréter les signes cliniques dans un contexte de WASH ? variante 394", "raison": "structure_cassee: identifiant_suspect_394"}
+{"id": "Q02576", "question": "Comment interpréter les signes cliniques dans un contexte de WASH ? variante 583", "raison": "structure_cassee: identifiant_suspect_583"}
+{"id": "Q02599", "question": "Comment organiser la prévention de réhydratation IV dans une communauté ? variante 671", "raison": "structure_cassee: identifiant_suspect_671"}
+{"id": "Q02614", "question": "Comment prendre en charge un patient présentant appendicite ? aux urgences variante 950", "raison": "structure_cassee: identifiant_suspect_950"}
+{"id": "Q02633", "question": "Comment prévenir la transmission de TB miliaire dans la famille variante 136 ?", "raison": "structure_cassee: identifiant_suspect_136"}
+{"id": "Q02637", "question": "Comment prévenir la transmission de péricardite tuberculeuse dans la famille variante 251 ?", "raison": "structure_cassee: identifiant_suspect_251"}
+{"id": "Q02638", "question": "Comment prévenir la transmission de radiographie pulmonaire dans la famille variante 318 ?", "raison": "structure_cassee: identifiant_suspect_318"}
+{"id": "Q02639", "question": "Comment prévenir méningite dans une communauté rurale ? en dispensaire rural variante 849", "raison": "structure_cassee: identifiant_suspect_849"}
+{"id": "Q02642", "question": "Comment reconnaître précocement méningite tuberculeuse ? dans un camp de réfugiés variante 997", "raison": "structure_cassee: identifiant_suspect_997"}
+{"id": "Q02656", "question": "Comment reconnaître une complication liée à septicémie ? avec ressources limitées variante 846", "raison": "structure_cassee: identifiant_suspect_846"}
+{"id": "Q02664", "question": "Comment surveiller l’évolution de embolie pulmonaire ? dans un dispensaire rural variante 268", "raison": "structure_cassee: identifiant_suspect_268"}
+{"id": "Q02665", "question": "Comment surveiller l’évolution de hypertension artérielle ? chez un patient VIH variante 562", "raison": "structure_cassee: identifiant_suspect_562"}
+{"id": "Q02711", "question": "J'ai un femme enceinte et peu d'examens disponibles — comment gérer TB-MDR/RR ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q02712", "question": "J'ai un femme enceinte et peu d'examens disponibles — comment gérer méningite ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q02713", "question": "J'ai un femme enceinte traité pour LF-LAM qui s'aggrave — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q02714", "question": "J'ai un femme enceinte traité pour SRO qui s'aggrave — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q02738", "question": "Protocole F-75 puis F-100 en URENI : calcul des volumes selon poids ?", "raison": "structure_cassee: identifiant_suspect_100"}
+{"id": "Q02749", "question": "Quand hospitaliser un patient atteint de diabète de type 2 ? variante 419", "raison": "structure_cassee: identifiant_suspect_419"}
+{"id": "Q02757", "question": "Quand hospitaliser un patient atteint de oxyurose ? avec ressources limitées variante 916", "raison": "structure_cassee: identifiant_suspect_916"}
+{"id": "Q02788", "question": "Quel protocole appliquer pour effets secondaires antituberculeux chez patient malnutri ? variante 673", "raison": "structure_cassee: identifiant_suspect_673"}
+{"id": "Q02797", "question": "Quel protocole de suivi recommander après diagnostic de TB ganglionnaire variante 308 ?", "raison": "structure_cassee: identifiant_suspect_308"}
+{"id": "Q02798", "question": "Quel protocole de suivi recommander après diagnostic de TB osseuse variante 151 ?", "raison": "structure_cassee: identifiant_suspect_151"}
+{"id": "Q02799", "question": "Quel protocole de suivi recommander après diagnostic de TB osseuse variante 289 ?", "raison": "structure_cassee: identifiant_suspect_289"}
+{"id": "Q02800", "question": "Quel protocole de suivi recommander après diagnostic de TB osseuse variante 314 ?", "raison": "structure_cassee: identifiant_suspect_314"}
+{"id": "Q02801", "question": "Quel protocole de suivi recommander après diagnostic de TB osseuse variante 455 ?", "raison": "structure_cassee: identifiant_suspect_455"}
+{"id": "Q02802", "question": "Quel protocole de suivi recommander après diagnostic de méningite tuberculeuse variante 221 ?", "raison": "structure_cassee: identifiant_suspect_221"}
+{"id": "Q02803", "question": "Quel protocole de suivi recommander après diagnostic de pleurésie tuberculeuse variante 291 ?", "raison": "structure_cassee: identifiant_suspect_291"}
+{"id": "Q02804", "question": "Quel protocole de suivi recommander après diagnostic de pleurésie tuberculeuse variante 382 ?", "raison": "structure_cassee: identifiant_suspect_382"}
+{"id": "Q02805", "question": "Quel protocole de suivi recommander après diagnostic de radiographie pulmonaire variante 499 ?", "raison": "structure_cassee: identifiant_suspect_499"}
+{"id": "Q02811", "question": "Quel protocole recommander pour désinfection au chlore en contexte humanitaire ? variante 727", "raison": "structure_cassee: identifiant_suspect_727"}
+{"id": "Q02812", "question": "Quel protocole recommander pour gestion d’un CTC en contexte humanitaire ? variante 806", "raison": "structure_cassee: identifiant_suspect_806"}
+{"id": "Q02819", "question": "Quel traitement recommander pour diarrhée aiguë ? chez un patient VIH variante 981", "raison": "structure_cassee: identifiant_suspect_981"}
+{"id": "Q02823", "question": "Quelle conduite tenir devant une urgence liée à choc septique ? variante 637", "raison": "structure_cassee: identifiant_suspect_637"}
+{"id": "Q02824", "question": "Quelle conduite tenir devant une urgence liée à choc septique ? variante 842", "raison": "structure_cassee: identifiant_suspect_842"}
+{"id": "Q02827", "question": "Quelle conduite tenir devant une urgence liée à déshydratation aiguë ? variante 791", "raison": "structure_cassee: identifiant_suspect_791"}
+{"id": "Q02828", "question": "Quelle conduite tenir devant une urgence liée à déshydratation aiguë ? variante 797", "raison": "structure_cassee: identifiant_suspect_797"}
+{"id": "Q02829", "question": "Quelle conduite tenir devant une urgence liée à embolie pulmonaire ? variante 883", "raison": "structure_cassee: identifiant_suspect_883"}
+{"id": "Q02848", "question": "Quelle stratégie utiliser pour limiter la transmission liée à SRO ? variante 972", "raison": "structure_cassee: identifiant_suspect_972"}
+{"id": "Q02849", "question": "Quelle stratégie utiliser pour limiter la transmission liée à antibiothérapie ? variante 619", "raison": "structure_cassee: identifiant_suspect_619"}
+{"id": "Q02889", "question": "Quels conseils donner à la famille concernant gestion des épidémies ? variante 771", "raison": "structure_cassee: identifiant_suspect_771"}
+{"id": "Q02890", "question": "Quels conseils donner à la famille concernant prévention du choléra ? variante 490", "raison": "structure_cassee: identifiant_suspect_490"}
+{"id": "Q02891", "question": "Quels conseils donner à la famille concernant réhydratation IV ? en zone rurale", "raison": "slot_incoherent: \\bconcernant réhydratation iv\\b"}
+{"id": "Q02894", "question": "Quels critères de transfert utiliser dans TB chez patient VIH ? variante 739", "raison": "structure_cassee: identifiant_suspect_739"}
+{"id": "Q02916", "question": "Quels diagnostics différentiels considérer pour déshydratation aiguë ? en contexte humanitaire variante 948", "raison": "structure_cassee: identifiant_suspect_948"}
+{"id": "Q02923", "question": "Quels diagnostics différentiels évoquer devant TB-MDR/RR chez patient à risque variante 913 ?", "raison": "structure_cassee: identifiant_suspect_913"}
+{"id": "Q02935", "question": "Quels diagnostics différentiels évoquer devant une TB pulmonaire chez enfant variante 107 ?", "raison": "structure_cassee: identifiant_suspect_107"}
+{"id": "Q02936", "question": "Quels diagnostics différentiels évoquer devant une TB pulmonaire chez enfant variante 485 ?", "raison": "structure_cassee: identifiant_suspect_485"}
+{"id": "Q02961", "question": "Quels examens ou évaluations effectuer devant un cas de antibiothérapie ? variante 688", "raison": "structure_cassee: identifiant_suspect_688"}
+{"id": "Q02964", "question": "Quels examens ou évaluations effectuer devant un cas de prévention du choléra ?", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q02978", "question": "Quels examens recommander devant suspicion de méningite tuberculeuse chez enfant variante 277 ?", "raison": "structure_cassee: identifiant_suspect_277"}
+{"id": "Q03004", "question": "Quels signes cliniques évoquent choc septique ? chez un patient malnutri variante 578", "raison": "structure_cassee: identifiant_suspect_578"}
+{"id": "Q03005", "question": "Quels signes cliniques évoquent douleur abdominale ? chez un patient malnutri variante 725", "raison": "structure_cassee: identifiant_suspect_725"}
+{"id": "Q03006", "question": "Quels signes cliniques évoquent tuberculose ? dans un camp de réfugiés variante 919", "raison": "structure_cassee: identifiant_suspect_919"}
+{"id": "Q03009", "question": "Quels signes de gravité rechercher dans un cas de antibiothérapie ? variante 384", "raison": "structure_cassee: identifiant_suspect_384"}
+{"id": "Q03010", "question": "Quels signes de gravité rechercher dans un cas de désinfection au chlore ?", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q03012", "question": "Quels signes de gravité rechercher dans un cas de prévention du choléra ?", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q03030", "question": "Quels signes orientent vers une forme compliquée de chloration eau ? variante 785", "raison": "structure_cassee: identifiant_suspect_785"}
+{"id": "Q03032", "question": "Quels signes orientent vers une forme compliquée de embolie pulmonaire ? variante 846", "raison": "structure_cassee: identifiant_suspect_846"}
+{"id": "Q03035", "question": "Quels signes orientent vers une forme compliquée de vaccination choléra ? variante 665", "raison": "structure_cassee: identifiant_suspect_665"}
+{"id": "Q03044", "question": "Quels sont les risques de complications associés à Ringer Lactate ? variante 894", "raison": "structure_cassee: identifiant_suspect_894"}
+{"id": "Q03047", "question": "Quels sont les risques de complications associés à déshydratation modérée ? variante 689", "raison": "structure_cassee: identifiant_suspect_689"}
+{"id": "Q03051", "question": "Quels sont les risques de complications associés à prévention transmission ? variante 504", "raison": "structure_cassee: identifiant_suspect_504"}
+{"id": "Q03052", "question": "Quels sont les risques de complications associés à prévention transmission ? variante 764", "raison": "structure_cassee: identifiant_suspect_764"}
+{"id": "Q03071", "question": "Quels sont les signes de gravité de effets secondaires antituberculeux ? variante 337", "raison": "structure_cassee: identifiant_suspect_337"}
+{"id": "Q03077", "question": "Quels sont les signes de gravité de infection tuberculeuse latente ? variante 934", "raison": "structure_cassee: identifiant_suspect_934"}
+{"id": "Q03098", "question": "Schéma standard recommandé pour déshydratation sévère ? en zone sub-saharienne francophone variante 332", "raison": "structure_cassee: identifiant_suspect_332"}
+{"id": "Q03116", "question": "Comment adapter le traitement de appendicite en ressources limitées ? aux urgences variante 843", "raison": "structure_cassee: identifiant_suspect_843"}
+{"id": "Q03118", "question": "Comment adapter le traitement de convulsions en ressources limitées ? aux urgences variante 802", "raison": "structure_cassee: identifiant_suspect_802"}
+{"id": "Q03137", "question": "Comment assurer le suivi d’un patient traité pour gestion d’un CTC ? variante 902", "raison": "structure_cassee: identifiant_suspect_902"}
+{"id": "Q03142", "question": "Comment confirmer un cas de diabète type 2 avec moyens limités ? variante 336", "raison": "structure_cassee: identifiant_suspect_336"}
+{"id": "Q03143", "question": "Comment confirmer un cas de dépistage TB avec moyens limités ? en dispensaire rural", "raison": "slot_incoherent: \\bun cas de dépistage\\b"}
+{"id": "Q03150", "question": "Comment confirmer une péricardite tuberculeuse en centre périphérique chez patient VIH variante 385 ?", "raison": "structure_cassee: identifiant_suspect_385"}
+{"id": "Q03186", "question": "Comment gérer une flambée de antibiothérapie dans un camp de réfugiés ? variante 877", "raison": "structure_cassee: identifiant_suspect_877"}
+{"id": "Q03193", "question": "Comment interpréter les signes cliniques dans un contexte de prévention transmission ? variante 786", "raison": "structure_cassee: identifiant_suspect_786"}
+{"id": "Q03194", "question": "Comment interpréter les signes cliniques dans un contexte de prévention transmission ? variante 945", "raison": "structure_cassee: identifiant_suspect_945"}
+{"id": "Q03195", "question": "Comment interpréter un résultat positif de adhérence thérapeutique avec malnutrition sévère variante 392 ?", "raison": "structure_cassee: identifiant_suspect_392"}
+{"id": "Q03196", "question": "Comment interpréter un résultat positif de péricardite tuberculeuse en dispensaire communautaire variante 483 ?", "raison": "structure_cassee: identifiant_suspect_483"}
+{"id": "Q03202", "question": "Comment organiser la prévention de gestion des épidémies dans une communauté ? variante 684", "raison": "structure_cassee: identifiant_suspect_684"}
+{"id": "Q03203", "question": "Comment organiser la prévention de gestion d’un CTC dans une communauté ? variante 432", "raison": "structure_cassee: identifiant_suspect_432"}
+{"id": "Q03204", "question": "Comment organiser la prévention de gestion d’un CTC dans une communauté ? variante 672", "raison": "structure_cassee: identifiant_suspect_672"}
+{"id": "Q03205", "question": "Comment organiser la prévention de prévention du choléra dans une communauté ? variante 921", "raison": "structure_cassee: identifiant_suspect_921"}
+{"id": "Q03221", "question": "Comment prendre en charge un patient présentant diabète de type 2 ? variante 989", "raison": "structure_cassee: identifiant_suspect_989"}
+{"id": "Q03245", "question": "Comment prévenir la transmission de Mal de Pott dans la famille variante 415 ?", "raison": "structure_cassee: identifiant_suspect_415"}
+{"id": "Q03247", "question": "Comment prévenir la transmission de TB chez VIH dans la famille variante 197 ?", "raison": "structure_cassee: identifiant_suspect_197"}
+{"id": "Q03248", "question": "Comment prévenir la transmission de TB chez VIH dans la famille variante 348 ?", "raison": "structure_cassee: identifiant_suspect_348"}
+{"id": "Q03249", "question": "Comment prévenir la transmission de TB chez VIH dans la famille variante 372 ?", "raison": "structure_cassee: identifiant_suspect_372"}
+{"id": "Q03259", "question": "Comment prévenir la transmission de TB-MDR/RR dans la famille chez enfant variante 334 ?", "raison": "structure_cassee: identifiant_suspect_334"}
+{"id": "Q03260", "question": "Comment prévenir la transmission de Xpert MTB/RIF Ultra dans la famille variante 350 ?", "raison": "structure_cassee: identifiant_suspect_350"}
+{"id": "Q03266", "question": "Comment prévenir paludisme sévère dans une communauté rurale ? chez patient VIH variante 303", "raison": "structure_cassee: identifiant_suspect_303"}
+{"id": "Q03299", "question": "Devant pyurie stérile persistante, quelle localisation TB rechercher si malnutrition — option 382 ?", "raison": "structure_cassee: identifiant_suspect_382"}
+{"id": "Q03300", "question": "Devant pyurie stérile persistante, quelle localisation TB rechercher si malnutrition — option 434 ?", "raison": "structure_cassee: identifiant_suspect_434"}
+{"id": "Q03344", "question": "J'ai un enfant déshydraté avec suspicion de CTC — quelle conduite à tenir ?", "raison": "slot_incoherent: \\bsuspicion de ctc\\b"}
+{"id": "Q03347", "question": "J'ai un femme 34 ans suspect de TB pulmonaire — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03348", "question": "J'ai un femme allaitante déjà traité TB, Xpert Ultra trace — comment interpréter ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03349", "question": "J'ai un femme enceinte avec suspicion de TB miliaire — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03350", "question": "J'ai un femme enceinte avec suspicion de anaphylaxie — quelle conduite à tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03351", "question": "J'ai un femme enceinte avec suspicion de culture TB — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03352", "question": "J'ai un femme enceinte avec suspicion de hypertension artérielle — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03353", "question": "J'ai un femme enceinte déjà traité TB, Xpert Ultra trace — comment interpréter ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03354", "question": "J'ai un femme enceinte déshydratée avec suspicion de PRO — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03355", "question": "J'ai un femme enceinte déshydratée avec suspicion de assainissement — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03356", "question": "J'ai un femme enceinte déshydratée et peu d'examens disponibles — comment gérer PRO ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03357", "question": "J'ai un femme enceinte traité pour déshydratation sévère qui s'aggrave — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03390", "question": "Protocole d'éducation thérapeutique pour améliorer l'observance TB chez patient diabétique — option 457 ?", "raison": "structure_cassee: identifiant_suspect_457"}
+{"id": "Q03391", "question": "Protocole d'éducation thérapeutique pour améliorer l'observance TB en dispensaire rural — option 216 ?", "raison": "structure_cassee: identifiant_suspect_216"}
+{"id": "Q03392", "question": "Protocole d'éducation thérapeutique pour améliorer l'observance TB en dispensaire rural — option 239 ?", "raison": "structure_cassee: identifiant_suspect_239"}
+{"id": "Q03393", "question": "Protocole d'éducation thérapeutique pour améliorer l'observance TB en dispensaire rural — option 261 ?", "raison": "structure_cassee: identifiant_suspect_261"}
+{"id": "Q03394", "question": "Protocole d'éducation thérapeutique pour améliorer l'observance TB en dispensaire rural — option 332 ?", "raison": "structure_cassee: identifiant_suspect_332"}
+{"id": "Q03395", "question": "Protocole d'éducation thérapeutique pour améliorer l'observance TB en dispensaire rural — option 357 ?", "raison": "structure_cassee: identifiant_suspect_357"}
+{"id": "Q03414", "question": "Quand hospitaliser un patient atteint de anaphylaxie ? chez un patient malnutri variante 389", "raison": "structure_cassee: identifiant_suspect_389"}
+{"id": "Q03415", "question": "Quand hospitaliser un patient atteint de anémie sévère ? en contexte humanitaire variante 465", "raison": "structure_cassee: identifiant_suspect_465"}
+{"id": "Q03416", "question": "Quand hospitaliser un patient atteint de convulsions ? chez un patient malnutri variante 166", "raison": "structure_cassee: identifiant_suspect_166"}
+{"id": "Q03417", "question": "Quand hospitaliser un patient atteint de convulsions ? chez un patient malnutri variante 209", "raison": "structure_cassee: identifiant_suspect_209"}
+{"id": "Q03418", "question": "Quand hospitaliser un patient atteint de convulsions ? chez un patient malnutri variante 538", "raison": "structure_cassee: identifiant_suspect_538"}
+{"id": "Q03422", "question": "Quand hospitaliser un patient atteint de tuberculose ? chez un patient malnutri variante 351", "raison": "structure_cassee: identifiant_suspect_351"}
+{"id": "Q03468", "question": "Quel protocole de suivi recommander après diagnostic de dépistage des contacts variante 497 ?", "raison": "structure_cassee: identifiant_suspect_497"}
+{"id": "Q03486", "question": "Quel rôle joue la vaccination dans la prévention de Ringer Lactate ? variante 886", "raison": "structure_cassee: identifiant_suspect_886"}
+{"id": "Q03489", "question": "Quel rôle joue la vaccination dans la prévention de déshydratation modérée ? variante 736", "raison": "structure_cassee: identifiant_suspect_736"}
+{"id": "Q03493", "question": "Quel rôle joue la vaccination dans la prévention de prévention transmission ? variante 682", "raison": "structure_cassee: identifiant_suspect_682"}
+{"id": "Q03498", "question": "Quelle conduite tenir devant une urgence liée à hypoglycémie ? aux urgences variante 360", "raison": "structure_cassee: identifiant_suspect_360"}
+{"id": "Q03523", "question": "Quelle stratégie utiliser pour limiter la transmission liée à surveillance épidémiologique ? variante 188", "raison": "structure_cassee: identifiant_suspect_188"}
+{"id": "Q03524", "question": "Quelle stratégie utiliser pour limiter la transmission liée à surveillance épidémiologique ? variante 994", "raison": "structure_cassee: identifiant_suspect_994"}
+{"id": "Q03527", "question": "Quelle surveillance mettre en place pour TB pédiatrique ? avec ressources limitées variante 628", "raison": "structure_cassee: identifiant_suspect_628"}
+{"id": "Q03549", "question": "Quels conseils donner à la famille concernant antibiothérapie ? en zone rurale variante 614", "raison": "structure_cassee: identifiant_suspect_614"}
+{"id": "Q03555", "question": "Quels conseils donner à la famille concernant prévention transmission ? chez un enfant malnutri", "raison": "slot_incoherent: \\bconcernant prévention transmission\\s*\\?"}
+{"id": "Q03557", "question": "Quels critères de transfert utiliser dans TB extrapulmonaire ? en dispensaire rural variante 634", "raison": "structure_cassee: identifiant_suspect_634"}
+{"id": "Q03566", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention transmission ?", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q03568", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de surveillance épidémiologique ?", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q03578", "question": "Quels examens demander devant un cas de diarrhée aiguë ? aux urgences variante 744", "raison": "structure_cassee: identifiant_suspect_744"}
+{"id": "Q03590", "question": "Quels examens ou évaluations effectuer devant un cas de promotion de la santé ?", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q03591", "question": "Quels examens ou évaluations effectuer devant un cas de prévention transmission ? variante 693", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q03592", "question": "Quels examens recommander devant suspicion de pleurésie tuberculeuse en zone rurale variante 484 ?", "raison": "structure_cassee: identifiant_suspect_484"}
+{"id": "Q03593", "question": "Quels examens recommander devant suspicion de péricardite tuberculeuse chez patient VIH variante 390 ?", "raison": "structure_cassee: identifiant_suspect_390"}
+{"id": "Q03603", "question": "Quels messages donner à la population concernant TB-Hr au niveau dispensaire variante 568 ?", "raison": "structure_cassee: identifiant_suspect_568"}
+{"id": "Q03610", "question": "Quels médicaments éviter chez un patient présentant diabète de type 2 ? variante 861", "raison": "structure_cassee: identifiant_suspect_861"}
+{"id": "Q03620", "question": "Quels points clés retenir concernant choléra sévère ? en zone sub-saharienne francophone variante 851", "raison": "structure_cassee: identifiant_suspect_851"}
+{"id": "Q03622", "question": "Quels signes cliniques évoquent diabète de type 2 ? pendant une épidémie variante 890", "raison": "structure_cassee: identifiant_suspect_890"}
+{"id": "Q03623", "question": "Quels signes de gravité rechercher dans un cas de Ringer Lactate ? variante 940", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q03625", "question": "Quels signes de gravité rechercher dans un cas de choléra pédiatrique ? variante 215", "raison": "structure_cassee: identifiant_suspect_215"}
+{"id": "Q03626", "question": "Quels signes de gravité rechercher dans un cas de choléra pédiatrique ? variante 502", "raison": "structure_cassee: identifiant_suspect_502"}
+{"id": "Q03627", "question": "Quels signes de gravité rechercher dans un cas de choléra pédiatrique ? variante 556", "raison": "structure_cassee: identifiant_suspect_556"}
+{"id": "Q03628", "question": "Quels signes de gravité rechercher dans un cas de choléra sévère ? variante 206", "raison": "structure_cassee: identifiant_suspect_206"}
+{"id": "Q03630", "question": "Quels signes de gravité rechercher dans un cas de promotion de la santé ?", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q03646", "question": "Quels signes orientent vers une forme compliquée de diabète type 2 ? variante 744", "raison": "structure_cassee: identifiant_suspect_744"}
+{"id": "Q03670", "question": "Quels sont les risques de complications associés à prévention du choléra ? variante 313", "raison": "structure_cassee: identifiant_suspect_313"}
+{"id": "Q03714", "question": "Comment adapter le traitement de infection génitale en ressources limitées ? aux urgences variante 918", "raison": "structure_cassee: identifiant_suspect_918"}
+{"id": "Q03720", "question": "Comment adapter le traitement de ulcère du pied diabétique en ressources limitées ? variante 452", "raison": "structure_cassee: identifiant_suspect_452"}
+{"id": "Q03721", "question": "Comment adapter le traitement de ulcère du pied diabétique en ressources limitées ? variante 808", "raison": "structure_cassee: identifiant_suspect_808"}
+{"id": "Q03739", "question": "Comment confirmer une Mal de Pott en centre périphérique chez femme enceinte variante 411 ?", "raison": "structure_cassee: identifiant_suspect_411"}
+{"id": "Q03740", "question": "Comment confirmer une dépistage des contacts en centre périphérique avec toux chronique variante 305 ?", "raison": "structure_cassee: identifiant_suspect_305"}
+{"id": "Q03754", "question": "Comment différencier infection tuberculeuse latente et TB active si grossesse associée — option 416 ?", "raison": "structure_cassee: identifiant_suspect_416"}
+{"id": "Q03769", "question": "Comment gérer un patient présentant gestion d’un CTC avec ressources limitées ? en zone rurale", "raison": "slot_incoherent: \\bun patient présentant gestion\\b"}
+{"id": "Q03770", "question": "Comment gérer un patient présentant prise en charge communautaire avec ressources limitées ? variante 815", "raison": "slot_incoherent: \\bun patient présentant prise en charge\\b"}
+{"id": "Q03771", "question": "Comment gérer un patient présentant promotion de la santé avec ressources limitées ? variante 265", "raison": "structure_cassee: identifiant_suspect_265"}
+{"id": "Q03779", "question": "Comment gérer une flambée de prévention transmission dans un camp de réfugiés ? variante 296", "raison": "structure_cassee: identifiant_suspect_296"}
+{"id": "Q03780", "question": "Comment gérer une flambée de réhydratation orale dans un camp de réfugiés ? variante 747", "raison": "structure_cassee: identifiant_suspect_747"}
+{"id": "Q03784", "question": "Comment interpréter les signes cliniques dans un contexte de prévention du choléra ? variante 895", "raison": "structure_cassee: identifiant_suspect_895"}
+{"id": "Q03798", "question": "Comment organiser la prévention de promotion de la santé dans une communauté ? variante 734", "raison": "structure_cassee: identifiant_suspect_734"}
+{"id": "Q03799", "question": "Comment organiser la prévention de promotion de la santé dans une communauté ? variante 824", "raison": "structure_cassee: identifiant_suspect_824"}
+{"id": "Q03812", "question": "Comment prendre en charge un cas de Ringer Lactate chez un adulte 35 ans ?", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q03817", "question": "Comment prendre en charge un patient présentant anaphylaxie ? chez un patient VIH variante 985", "raison": "structure_cassee: identifiant_suspect_985"}
+{"id": "Q03826", "question": "Comment reconnaître une complication liée à paludisme sévère ? dans un dispensaire rural variante 547", "raison": "structure_cassee: identifiant_suspect_547"}
+{"id": "Q03836", "question": "Comment surveiller l’évolution de ulcère du pied diabétique ? chez un patient malnutri variante 867", "raison": "structure_cassee: identifiant_suspect_867"}
+{"id": "Q03838", "question": "Devant RP avec cavernes apicales, quelle probabilité de TBP si malnutrition — option 268 ?", "raison": "structure_cassee: identifiant_suspect_268"}
+{"id": "Q03850", "question": "Devant pyurie stérile persistante, quelle localisation TB rechercher en contexte VIH — option 147 ?", "raison": "structure_cassee: identifiant_suspect_147"}
+{"id": "Q03851", "question": "Devant pyurie stérile persistante, quelle localisation TB rechercher en contexte VIH — option 272 ?", "raison": "structure_cassee: identifiant_suspect_272"}
+{"id": "Q03884", "question": "J'ai un femme allaitante avec adénopathies cervicales froides chroniques — penser à quelle TB ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03885", "question": "J'ai un femme allaitante avec douleur rachidienne chronique et gibbosité — quelle orientation TB ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03886", "question": "J'ai un femme enceinte 7 mois suspect de TB ganglionnaire — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03887", "question": "J'ai un femme enceinte 7 mois suspect de TB miliaire — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03888", "question": "J'ai un femme enceinte avec adénopathies cervicales froides chroniques — penser à quelle TB ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03889", "question": "J'ai un femme enceinte avec suspicion de TB pulmonaire — quelle conduite à tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03890", "question": "J'ai un femme enceinte avec suspicion de douleur thoracique — quelle conduite à tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03891", "question": "J'ai un femme enceinte contact proche d'un cas TB contagieux — faut-il traiter l'ITL ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03892", "question": "J'ai un femme enceinte déshydratée avec suspicion de Ringer lactate — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03893", "question": "J'ai un femme enceinte déshydratée avec suspicion de déshydratation sévère — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03894", "question": "J'ai un femme enceinte déshydratée avec suspicion de surveillance épidémiologique — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03895", "question": "J'ai un femme enceinte déshydratée et peu d'examens disponibles — comment gérer Ringer lactate ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03896", "question": "J'ai un femme enceinte en zone rurale, contexte TB miliaire — quel traitement initial ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q03901", "question": "J'ai un nourrisson traité pour embolie pulmonaire qui s'aggrave — que vérifier ? variante 666", "raison": "structure_cassee: identifiant_suspect_666"}
+{"id": "Q03938", "question": "Primigeste 18 ans, 36 SA, TA 160/110, protéinurie 3+ — CAT en CHC rural ?", "raison": "structure_cassee: identifiant_suspect_160"}
+{"id": "Q03940", "question": "Protocole PCI pour salle d'attente recevant des patients tousseurs si malnutrition — option 490 ?", "raison": "structure_cassee: identifiant_suspect_490"}
+{"id": "Q03956", "question": "Prématuré 1500 g J1, gémit, dyspnéique — diagnostic et CAT en zone sans CPAP ?", "raison": "structure_cassee: identifiant_suspect_1500"}
+{"id": "Q03959", "question": "Quand référer un patient atteint de antibiothérapie ? avec forte densité de population variante 666", "raison": "structure_cassee: identifiant_suspect_666"}
+{"id": "Q03967", "question": "Quand référer un patient atteint de prévention du choléra ? pendant une épidémie variante 855", "raison": "structure_cassee: identifiant_suspect_855"}
+{"id": "Q04000", "question": "Quel protocole recommander pour vaccination orale contre le choléra en contexte humanitaire ? variante 638", "raison": "structure_cassee: identifiant_suspect_638"}
+{"id": "Q04006", "question": "Quel rôle joue la vaccination dans la prévention de gestion des épidémies ? variante 410", "raison": "structure_cassee: identifiant_suspect_410"}
+{"id": "Q04007", "question": "Quel rôle joue la vaccination dans la prévention de gestion des épidémies ? variante 795", "raison": "structure_cassee: identifiant_suspect_795"}
+{"id": "Q04020", "question": "Quelle conduite tenir devant une urgence liée à hypoglycémie ? en contexte humanitaire variante 783", "raison": "structure_cassee: identifiant_suspect_783"}
+{"id": "Q04025", "question": "Quelle conduite tenir devant une urgence liée à ulcère du pied diabétique ? variante 556", "raison": "structure_cassee: identifiant_suspect_556"}
+{"id": "Q04026", "question": "Quelle conduite tenir devant une urgence liée à ulcère du pied diabétique ? variante 673", "raison": "structure_cassee: identifiant_suspect_673"}
+{"id": "Q04033", "question": "Quelle stratégie utiliser pour limiter la transmission liée à gestion d’un CTC ? variante 936", "raison": "structure_cassee: identifiant_suspect_936"}
+{"id": "Q04034", "question": "Quelle stratégie utiliser pour limiter la transmission liée à prévention du choléra ? variante 876", "raison": "structure_cassee: identifiant_suspect_876"}
+{"id": "Q04039", "question": "Quelle surveillance mettre en place pour effets secondaires antituberculeux ? chez patient VIH variante 943", "raison": "structure_cassee: identifiant_suspect_943"}
+{"id": "Q04047", "question": "Quels conseils donner à la famille concernant Ringer Lactate ? dans un camp de déplacés", "raison": "slot_incoherent: \\bconcernant ringer lactate\\b"}
+{"id": "Q04049", "question": "Quels conseils donner à la famille concernant choléra chez la femme enceinte ? variante 959", "raison": "structure_cassee: identifiant_suspect_959"}
+{"id": "Q04052", "question": "Quels conseils donner à la famille concernant désinfection au chlore ? chez un enfant malnutri", "raison": "slot_incoherent: \\bconcernant désinfection\\b"}
+{"id": "Q04055", "question": "Quels conseils donner à la famille concernant vaccination orale contre le choléra ? variante 834", "raison": "structure_cassee: identifiant_suspect_834"}
+{"id": "Q04060", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de WASH ? variante 676", "raison": "structure_cassee: identifiant_suspect_676"}
+{"id": "Q04061", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de antibiothérapie ? variante 846", "raison": "structure_cassee: identifiant_suspect_846"}
+{"id": "Q04062", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de désinfection au chlore ?", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q04065", "question": "Quels diagnostics différentiels évoquer devant déshydratation sévère avec difficulté d'accès aux soins variante 971 ?", "raison": "structure_cassee: identifiant_suspect_971"}
+{"id": "Q04068", "question": "Quels examens demander devant un cas de appendicite ? dans un dispensaire rural variante 485", "raison": "structure_cassee: identifiant_suspect_485"}
+{"id": "Q04072", "question": "Quels examens demander devant un cas de septicémie ? dans un dispensaire rural variante 961", "raison": "structure_cassee: identifiant_suspect_961"}
+{"id": "Q04078", "question": "Quels examens permettent de rechercher une résistance aux antituberculeux chez l'enfant — option 265 ?", "raison": "structure_cassee: identifiant_suspect_265"}
+{"id": "Q04079", "question": "Quels examens prioritaires demander devant déshydratation sévère ? avec accès limité au laboratoire variante 830", "raison": "structure_cassee: identifiant_suspect_830"}
+{"id": "Q04080", "question": "Quels examens recommander devant suspicion de prévention transmission TB si Xpert indisponible variante 239 ?", "raison": "structure_cassee: identifiant_suspect_239"}
+{"id": "Q04086", "question": "Quels signes de gravité rechercher dans un cas de Ringer Lactate ? pendant une épidémie", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q04091", "question": "Quels signes de gravité rechercher dans une TB pédiatrique chez femme enceinte variante 299 ?", "raison": "structure_cassee: identifiant_suspect_299"}
+{"id": "Q04092", "question": "Quels signes de gravité rechercher dans une méningite tuberculeuse si Xpert indisponible variante 468 ?", "raison": "structure_cassee: identifiant_suspect_468"}
+{"id": "Q04113", "question": "Quels sont les risques de complications associés à promotion de la santé ? variante 103", "raison": "structure_cassee: identifiant_suspect_103"}
+{"id": "Q04114", "question": "Quels sont les risques de complications associés à promotion de la santé ? variante 468", "raison": "structure_cassee: identifiant_suspect_468"}
+{"id": "Q04115", "question": "Quels sont les risques de complications associés à promotion de la santé ? variante 545", "raison": "structure_cassee: identifiant_suspect_545"}
+{"id": "Q04118", "question": "Quels sont les signes de gravité d'une méningite tuberculeuse si malnutrition — option 303 ?", "raison": "structure_cassee: identifiant_suspect_303"}
+{"id": "Q04121", "question": "Quels sont les signes de gravité de anaphylaxie ? chez un patient VIH variante 445", "raison": "structure_cassee: identifiant_suspect_445"}
+{"id": "Q04124", "question": "Quels sont les signes de gravité de diarrhée aiguë ? en contexte humanitaire variante 881", "raison": "structure_cassee: identifiant_suspect_881"}
+{"id": "Q04132", "question": "Schéma thérapeutique standard pour TB sensible rifampicine résistante isoniazide si malnutrition — option 185 ?", "raison": "structure_cassee: identifiant_suspect_185"}
+{"id": "Q04133", "question": "Schéma thérapeutique standard pour TB sensible rifampicine résistante isoniazide si malnutrition — option 429 ?", "raison": "structure_cassee: identifiant_suspect_429"}
+{"id": "Q04138", "question": "Comment adapter le traitement de douleur abdominale en ressources limitées ? en soins primaires variante 745", "raison": "structure_cassee: identifiant_suspect_745"}
+{"id": "Q04139", "question": "Comment adapter le traitement de douleur abdominale en ressources limitées ? en soins primaires variante 891", "raison": "structure_cassee: identifiant_suspect_891"}
+{"id": "Q04142", "question": "Comment adapter le traitement de insuffisance cardiaque en ressources limitées ? avec ressources limitées variante 649", "raison": "structure_cassee: identifiant_suspect_649"}
+{"id": "Q04155", "question": "Comment assurer le suivi d’un patient traité pour vaccination orale contre le choléra ? variante 660", "raison": "structure_cassee: identifiant_suspect_660"}
+{"id": "Q04160", "question": "Comment confirmer un cas de dépistage TB avec moyens limités ? avec accès limité au laboratoire", "raison": "slot_incoherent: \\bun cas de dépistage\\b"}
+{"id": "Q04161", "question": "Comment confirmer un cas de promotion santé choléra avec moyens limités ? en zone sub-saharienne francophone", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q04162", "question": "Comment confirmer un cas de vaccination choléra avec moyens limités ? en contexte humanitaire variante 989", "raison": "structure_cassee: identifiant_suspect_989"}
+{"id": "Q04170", "question": "Comment expliquer l'étiquette de la toux aux patients et accompagnants si malnutrition — option 295 ?", "raison": "structure_cassee: identifiant_suspect_295"}
+{"id": "Q04178", "question": "Comment gérer un patient présentant antibiothérapie avec ressources limitées ? chez un patient VIH variante 673", "raison": "structure_cassee: identifiant_suspect_673"}
+{"id": "Q04188", "question": "Comment gérer un patient présentant vaccination orale contre le choléra avec ressources limitées ? variante 929", "raison": "structure_cassee: identifiant_suspect_929"}
+{"id": "Q04205", "question": "Comment interpréter les signes cliniques dans un contexte de investigation d’une alerte choléra ? variante 841", "raison": "structure_cassee: identifiant_suspect_841"}
+{"id": "Q04206", "question": "Comment interpréter les signes cliniques dans un contexte de prise en charge communautaire ? variante 299", "raison": "structure_cassee: identifiant_suspect_299"}
+{"id": "Q04207", "question": "Comment interpréter les signes cliniques dans un contexte de promotion de la santé ? variante 706", "raison": "structure_cassee: identifiant_suspect_706"}
+{"id": "Q04211", "question": "Comment organiser la prévention de Ringer Lactate dans une communauté ? pendant une épidémie variante 847", "raison": "structure_cassee: identifiant_suspect_847"}
+{"id": "Q04212", "question": "Comment organiser la prévention de Ringer Lactate dans une communauté ? pendant une épidémie variante 913", "raison": "structure_cassee: identifiant_suspect_913"}
+{"id": "Q04213", "question": "Comment organiser la prévention de choléra chez la femme enceinte dans une communauté ? variante 566", "raison": "structure_cassee: identifiant_suspect_566"}
+{"id": "Q04230", "question": "Comment prendre en charge un patient présentant ulcère du pied diabétique ? aux urgences variante 772", "raison": "structure_cassee: identifiant_suspect_772"}
+{"id": "Q04234", "question": "Comment protéger les soignants exposés à la TB en dispensaire chez l'enfant — option 333 ?", "raison": "structure_cassee: identifiant_suspect_333"}
+{"id": "Q04235", "question": "Comment protéger les soignants exposés à la TB en dispensaire chez l'enfant — option 418 ?", "raison": "structure_cassee: identifiant_suspect_418"}
+{"id": "Q04236", "question": "Comment protéger les soignants exposés à la TB en dispensaire chez l'enfant — option 467 ?", "raison": "structure_cassee: identifiant_suspect_467"}
+{"id": "Q04243", "question": "Devant RP avec cavernes apicales, quelle probabilité de TBP si grossesse associée — option 489 ?", "raison": "structure_cassee: identifiant_suspect_489"}
+{"id": "Q04246", "question": "Devant fièvre prolongée chez patient VIH, comment rechercher TB disséminée chez l'enfant — option 377 ?", "raison": "structure_cassee: identifiant_suspect_377"}
+{"id": "Q04259", "question": "Devant épanchement péricardique avec turgescence jugulaire, quelle TB évoquer si ressources limitées — option 447 ?", "raison": "structure_cassee: identifiant_suspect_447"}
+{"id": "Q04261", "question": "Enfant 2 ans avec œdèmes bilatéraux et PB 110 mm — quelle classification et CAT ?", "raison": "structure_cassee: identifiant_suspect_110"}
+{"id": "Q04287", "question": "J'ai un femme enceinte avec signes de gravité possibles de TB ganglionnaire — quand référer ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04288", "question": "J'ai un femme enceinte avec signes de gravité possibles de TB pulmonaire — quand référer ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04289", "question": "J'ai un femme enceinte avec signes de gravité possibles de infection génitale — quand référer ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04290", "question": "J'ai un femme enceinte avec suspicion de anaphylaxie en zone rurale — quels examens demander ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04291", "question": "J'ai un femme enceinte avec suspicion de ulcère du pied diabétique — quelle conduite tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04292", "question": "J'ai un femme enceinte déjà traité, suspicion de complication de TB ganglionnaire — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04293", "question": "J'ai un femme enceinte déjà traité, suspicion de complication de choc septique — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04294", "question": "J'ai un femme enceinte déjà traité, suspicion de complication de déshydratation aiguë — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04295", "question": "J'ai un femme enceinte déjà traité, suspicion de complication de insuffisance cardiaque — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04296", "question": "J'ai un femme enceinte déshydratée déjà traité, suspicion de complication de CTC — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04297", "question": "J'ai un femme enceinte déshydratée et peu d'examens disponibles — comment gérer vaccination orale choléra ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04298", "question": "J'ai un femme enceinte traité pour CTC qui s'aggrave — que vérifier ? avec ressources limitées", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04345", "question": "J'ai un personne âgée avec suspicion de convulsions — quelle conduite à tenir ? variante 888", "raison": "structure_cassee: identifiant_suspect_888"}
+{"id": "Q04360", "question": "Protocole PCI pour salle d'attente recevant des patients tousseurs chez patient diabétique — option 267 ?", "raison": "structure_cassee: identifiant_suspect_267"}
+{"id": "Q04361", "question": "Protocole PCI pour salle d'attente recevant des patients tousseurs chez patient diabétique — option 458 ?", "raison": "structure_cassee: identifiant_suspect_458"}
+{"id": "Q04367", "question": "Quand référer un patient atteint de déshydratation sévère ? dans un camp de déplacés variante 839", "raison": "structure_cassee: identifiant_suspect_839"}
+{"id": "Q04369", "question": "Quand référer un patient atteint de gestion des épidémies ? chez un patient VIH variante 779", "raison": "structure_cassee: identifiant_suspect_779"}
+{"id": "Q04372", "question": "Quand référer un patient atteint de prise en charge communautaire ? pendant une épidémie variante 960", "raison": "structure_cassee: identifiant_suspect_960"}
+{"id": "Q04377", "question": "Quel protocole recommander pour déshydratation sévère en contexte humanitaire ? avec pénurie de personnel variante 893", "raison": "structure_cassee: identifiant_suspect_893"}
+{"id": "Q04391", "question": "Quel rôle joue la vaccination dans la prévention de prise en charge communautaire ? variante 546", "raison": "structure_cassee: identifiant_suspect_546"}
+{"id": "Q04392", "question": "Quel rôle joue la vaccination dans la prévention de prise en charge communautaire ? variante 586", "raison": "structure_cassee: identifiant_suspect_586"}
+{"id": "Q04398", "question": "Quelle conduite tenir devant une urgence liée à hypoglycémie ? avec absence de laboratoire variante 962", "raison": "structure_cassee: identifiant_suspect_962"}
+{"id": "Q04400", "question": "Quelle conduite tenir devant une urgence liée à insuffisance cardiaque ? pendant une épidémie variante 972", "raison": "structure_cassee: identifiant_suspect_972"}
+{"id": "Q04401", "question": "Quelle conduite tenir devant une urgence liée à méningite ? chez un patient malnutri variante 908", "raison": "structure_cassee: identifiant_suspect_908"}
+{"id": "Q04403", "question": "Quelle conduite tenir devant une urgence liée à prostatite aiguë ? en contexte humanitaire variante 676", "raison": "structure_cassee: identifiant_suspect_676"}
+{"id": "Q04413", "question": "Quelle stratégie pour améliorer l'adhérence au traitement TB au village chez l'enfant — option 478 ?", "raison": "structure_cassee: identifiant_suspect_478"}
+{"id": "Q04422", "question": "Quelle surveillance mettre en place pour embolie pulmonaire ? avec accès limité au laboratoire variante 642", "raison": "structure_cassee: identifiant_suspect_642"}
+{"id": "Q04429", "question": "Quels conseils donner au patient souffrant de ulcère du pied diabétique ? aux urgences variante 722", "raison": "structure_cassee: identifiant_suspect_722"}
+{"id": "Q04431", "question": "Quels conseils donner à la famille concernant déshydratation modérée ? chez un enfant malnutri variante 925", "raison": "structure_cassee: identifiant_suspect_925"}
+{"id": "Q04433", "question": "Quels conseils donner à la famille concernant promotion de la santé ? avec pénurie de personnel", "raison": "slot_incoherent: \\bconcernant promotion de la santé\\s*\\?"}
+{"id": "Q04435", "question": "Quels conseils donner à la famille concernant prévention transmission ? chez un enfant malnutri variante 854", "raison": "slot_incoherent: \\bconcernant prévention transmission\\s*\\?"}
+{"id": "Q04436", "question": "Quels conseils donner à la famille concernant réhydratation IV ? avec accès limité à l’eau potable", "raison": "slot_incoherent: \\bconcernant réhydratation iv\\b"}
+{"id": "Q04443", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de déshydratation modérée ? variante 118", "raison": "structure_cassee: identifiant_suspect_118"}
+{"id": "Q04444", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de déshydratation sévère ? variante 918", "raison": "structure_cassee: identifiant_suspect_918"}
+{"id": "Q04447", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de promotion de la santé ?", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q04448", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention transmission ? variante 740", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04449", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de surveillance épidémiologique ? variante 554", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q04451", "question": "Quels examens ou évaluations effectuer devant un cas de Ringer Lactate ? avec pénurie de personnel", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q04452", "question": "Quels examens ou évaluations effectuer devant un cas de Ringer Lactate ? chez un enfant malnutri", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q04453", "question": "Quels examens ou évaluations effectuer devant un cas de Ringer Lactate ? chez un patient VIH", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q04456", "question": "Quels examens ou évaluations effectuer devant un cas de désinfection au chlore ? pendant une épidémie", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q04458", "question": "Quels examens ou évaluations effectuer devant un cas de prise en charge communautaire ? variante 985", "raison": "structure_cassee: identifiant_suspect_985"}
+{"id": "Q04459", "question": "Quels examens ou évaluations effectuer devant un cas de surveillance épidémiologique ? avec pénurie de personnel", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q04460", "question": "Quels examens permettent de rechercher une résistance aux antituberculeux en dispensaire rural — option 297 ?", "raison": "structure_cassee: identifiant_suspect_297"}
+{"id": "Q04461", "question": "Quels examens permettent de rechercher une résistance aux antituberculeux en dispensaire rural — option 475 ?", "raison": "structure_cassee: identifiant_suspect_475"}
+{"id": "Q04462", "question": "Quels messages de prévention transmettre concernant effets secondaires antituberculeux ? en zone sub-saharienne francophone variante 757", "raison": "structure_cassee: identifiant_suspect_757"}
+{"id": "Q04467", "question": "Quels signes de gravité rechercher dans un cas de désinfection au chlore ? en zone rurale", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q04468", "question": "Quels signes de gravité rechercher dans un cas de désinfection au chlore ? pendant une épidémie", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q04471", "question": "Quels signes de gravité rechercher dans un cas de promotion de la santé ? variante 433", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q04472", "question": "Quels signes de gravité rechercher dans un cas de prévention du choléra ? pendant une épidémie", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04475", "question": "Quels signes de gravité rechercher dans un cas de surveillance épidémiologique ? avec pénurie de personnel", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q04477", "question": "Quels signes de gravité rechercher dans une Xpert MTB/RIF Ultra si Xpert indisponible variante 260 ?", "raison": "structure_cassee: identifiant_suspect_260"}
+{"id": "Q04486", "question": "Quels sont les points clés à retenir sur méningite chez patient à risque variante 999 ?", "raison": "structure_cassee: identifiant_suspect_999"}
+{"id": "Q04500", "question": "Quels sont les signes de gravité d'une méningite tuberculeuse chez patient diabétique — option 111 ?", "raison": "structure_cassee: identifiant_suspect_111"}
+{"id": "Q04501", "question": "Quels sont les signes de gravité d'une méningite tuberculeuse chez patient diabétique — option 495 ?", "raison": "structure_cassee: identifiant_suspect_495"}
+{"id": "Q04502", "question": "Quels sont les signes de gravité d'une méningite tuberculeuse si grossesse associée — option 235 ?", "raison": "structure_cassee: identifiant_suspect_235"}
+{"id": "Q04503", "question": "Quels sont les signes de gravité d'une méningite tuberculeuse si ressources limitées — option 187 ?", "raison": "structure_cassee: identifiant_suspect_187"}
+{"id": "Q04504", "question": "Quels sont les signes de gravité d'une méningite tuberculeuse si ressources limitées — option 284 ?", "raison": "structure_cassee: identifiant_suspect_284"}
+{"id": "Q04505", "question": "Quels sont les signes de gravité d'une méningite tuberculeuse si ressources limitées — option 338 ?", "raison": "structure_cassee: identifiant_suspect_338"}
+{"id": "Q04508", "question": "Quels sont les signes de gravité de infection tuberculeuse latente ? avec ressources limitées variante 985", "raison": "structure_cassee: identifiant_suspect_985"}
+{"id": "Q04511", "question": "Schéma thérapeutique standard pour TB sensible rifampicine résistante isoniazide avec insuffisance rénale — option 289 ?", "raison": "structure_cassee: identifiant_suspect_289"}
+{"id": "Q04513", "question": "Schéma thérapeutique standard pour TB sensible rifampicine résistante isoniazide si ressources limitées — option 263 ?", "raison": "structure_cassee: identifiant_suspect_263"}
+{"id": "Q04516", "question": "Comment adapter le traitement de anaphylaxie en ressources limitées ? dans un camp de réfugiés variante 503", "raison": "structure_cassee: identifiant_suspect_503"}
+{"id": "Q04519", "question": "Comment améliorer la ventilation d'une salle d'attente TB sans gros moyens si malnutrition — option 408 ?", "raison": "structure_cassee: identifiant_suspect_408"}
+{"id": "Q04520", "question": "Comment assurer le suivi d’un patient traité pour Ringer Lactate ? avec pénurie de personnel variante 828", "raison": "structure_cassee: identifiant_suspect_828"}
+{"id": "Q04522", "question": "Comment assurer le suivi d’un patient traité pour choléra sévère ? chez un patient VIH variante 866", "raison": "structure_cassee: identifiant_suspect_866"}
+{"id": "Q04539", "question": "Comment expliquer l'étiquette de la toux aux patients et accompagnants chez patient diabétique — option 155 ?", "raison": "structure_cassee: identifiant_suspect_155"}
+{"id": "Q04540", "question": "Comment expliquer l'étiquette de la toux aux patients et accompagnants en contexte VIH — option 422 ?", "raison": "structure_cassee: identifiant_suspect_422"}
+{"id": "Q04541", "question": "Comment expliquer l'étiquette de la toux aux patients et accompagnants si ressources limitées — option 173 ?", "raison": "structure_cassee: identifiant_suspect_173"}
+{"id": "Q04542", "question": "Comment expliquer l'étiquette de la toux aux patients et accompagnants si ressources limitées — option 198 ?", "raison": "structure_cassee: identifiant_suspect_198"}
+{"id": "Q04543", "question": "Comment expliquer l'étiquette de la toux aux patients et accompagnants si ressources limitées — option 441 ?", "raison": "structure_cassee: identifiant_suspect_441"}
+{"id": "Q04547", "question": "Comment gérer un patient présentant antibiothérapie avec ressources limitées ? avec forte densité de population variante 256", "raison": "structure_cassee: identifiant_suspect_256"}
+{"id": "Q04555", "question": "Comment gérer une flambée de investigation d’une alerte choléra dans un camp de réfugiés ? variante 838", "raison": "structure_cassee: identifiant_suspect_838"}
+{"id": "Q04556", "question": "Comment gérer une flambée de prise en charge communautaire dans un camp de réfugiés ? variante 274", "raison": "structure_cassee: identifiant_suspect_274"}
+{"id": "Q04557", "question": "Comment gérer une flambée de prise en charge communautaire dans un camp de réfugiés ? variante 620", "raison": "structure_cassee: identifiant_suspect_620"}
+{"id": "Q04564", "question": "Comment interpréter les signes cliniques dans un contexte de choléra chez la femme enceinte ? variante 963", "raison": "structure_cassee: identifiant_suspect_963"}
+{"id": "Q04577", "question": "Comment organiser la prévention de déshydratation sévère dans une communauté ? chez un patient VIH variante 899", "raison": "structure_cassee: identifiant_suspect_899"}
+{"id": "Q04587", "question": "Comment prendre en charge un cas de prévention transmission chez un patient avec diarrhée aqueuse aiguë ?", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04588", "question": "Comment prendre en charge un cas de prévention transmission chez un patient malnutri ? en zone rurale", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04589", "question": "Comment prendre en charge un patient présentant diabète de type 2 ? pendant une épidémie variante 323", "raison": "structure_cassee: identifiant_suspect_323"}
+{"id": "Q04590", "question": "Comment prendre en charge un patient présentant ulcère du pied diabétique ? pendant une épidémie variante 766", "raison": "structure_cassee: identifiant_suspect_766"}
+{"id": "Q04591", "question": "Comment protéger les soignants exposés à la TB en dispensaire chez patient diabétique — option 293 ?", "raison": "structure_cassee: identifiant_suspect_293"}
+{"id": "Q04592", "question": "Comment protéger les soignants exposés à la TB en dispensaire si grossesse associée — option 290 ?", "raison": "structure_cassee: identifiant_suspect_290"}
+{"id": "Q04593", "question": "Comment protéger les soignants exposés à la TB en dispensaire si grossesse associée — option 345 ?", "raison": "structure_cassee: identifiant_suspect_345"}
+{"id": "Q04594", "question": "Comment protéger les soignants exposés à la TB en dispensaire si grossesse associée — option 400 ?", "raison": "structure_cassee: identifiant_suspect_400"}
+{"id": "Q04595", "question": "Comment prévenir la transmission de Mal de Pott dans la famille chez femme enceinte variante 209 ?", "raison": "structure_cassee: identifiant_suspect_209"}
+{"id": "Q04597", "question": "Devant adénopathies froides cervicales > 4 semaines, quels diagnostics différentiels chez patient diabétique — option 190 ?", "raison": "structure_cassee: identifiant_suspect_190"}
+{"id": "Q04598", "question": "Devant ascite chronique et amaigrissement, comment orienter vers TB abdominale en contexte VIH — option 459 ?", "raison": "structure_cassee: identifiant_suspect_459"}
+{"id": "Q04599", "question": "Devant fièvre prolongée chez patient VIH, comment rechercher TB disséminée avec insuffisance rénale — option 278 ?", "raison": "structure_cassee: identifiant_suspect_278"}
+{"id": "Q04600", "question": "Devant fièvre prolongée chez patient VIH, comment rechercher TB disséminée avec insuffisance rénale — option 306 ?", "raison": "structure_cassee: identifiant_suspect_306"}
+{"id": "Q04601", "question": "Devant fièvre prolongée chez patient VIH, comment rechercher TB disséminée chez patient diabétique — option 309 ?", "raison": "structure_cassee: identifiant_suspect_309"}
+{"id": "Q04602", "question": "Devant fièvre prolongée chez patient VIH, comment rechercher TB disséminée chez patient diabétique — option 427 ?", "raison": "structure_cassee: identifiant_suspect_427"}
+{"id": "Q04603", "question": "Devant mono-arthrite chronique peu douloureuse, quand penser à TB articulaire chez patient diabétique — option 248 ?", "raison": "structure_cassee: identifiant_suspect_248"}
+{"id": "Q04604", "question": "Devant mono-arthrite chronique peu douloureuse, quand penser à TB articulaire si Xpert indisponible — option 499 ?", "raison": "structure_cassee: identifiant_suspect_499"}
+{"id": "Q04605", "question": "Devant pyurie stérile persistante, quelle localisation TB rechercher avec antécédent de traitement TB — option 337 ?", "raison": "structure_cassee: identifiant_suspect_337"}
+{"id": "Q04606", "question": "Devant suspicion de CTC chez patient en choc hypovolémique, quels diagnostics évoquer ? en zone sub-saharienne francophone", "raison": "slot_incoherent: \\bsuspicion de ctc\\b"}
+{"id": "Q04617", "question": "Devant symptômes compatibles avec dépistage des contacts, quels éléments cliniques rechercher sans laboratoire disponible variante 889 ?", "raison": "structure_cassee: identifiant_suspect_889"}
+{"id": "Q04651", "question": "J'ai un famille vivant près d'un puits contaminé avec suspicion de CTC — quelle conduite tenir ?", "raison": "slot_incoherent: \\bsuspicion de ctc\\b"}
+{"id": "Q04653", "question": "J'ai un femme allaitante avec Xpert MTB positif et résistance rifampicine détectée — conduite à tenir ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04654", "question": "J'ai un femme allaitante déjà traité TB, Xpert Ultra trace — comment interpréter si Xpert indisponible ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04655", "question": "J'ai un femme enceinte avec signes sévères de WASH — quel traitement initial ? chez patient VIH", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04656", "question": "J'ai un femme enceinte avec suspicion de UTC — quelle conduite à tenir ? avec ressources limitées", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04657", "question": "J'ai un femme enceinte avec suspicion de surveillance choléra en zone rurale — quels examens demander ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04658", "question": "J'ai un femme enceinte déjà traité, suspicion de complication de prévention transmission TB — que vérifier ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04659", "question": "J'ai un femme enceinte déshydratée et peu d'examens disponibles — comment gérer promotion de la santé ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04660", "question": "J'ai un femme enceinte sous traitement TB qui revient avec nausées et ictère — que faire ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04661", "question": "J'ai un femme enceinte traité pour TB extrapulmonaire qui s'aggrave — que vérifier ? en contexte humanitaire", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04662", "question": "J'ai un femme enceinte traité pour réhydratation IV qui s'aggrave — que vérifier ? avec ressources limitées", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04718", "question": "Pourquoi les enfants sont-ils souvent moins contagieux que les adultes TB si malnutrition — option 312 ?", "raison": "structure_cassee: identifiant_suspect_312"}
+{"id": "Q04723", "question": "Protocole de suivi clinique et bactériologique d'un patient sous traitement TB si malnutrition — option 481 ?", "raison": "structure_cassee: identifiant_suspect_481"}
+{"id": "Q04724", "question": "Protocole de traitement de TB pharmacosensible chez adulte sans comorbidité en dispensaire rural — option 281 ?", "raison": "structure_cassee: identifiant_suspect_281"}
+{"id": "Q04725", "question": "Protocole de traitement de TB pharmacosensible chez adulte sans comorbidité si grossesse associée — option 484 ?", "raison": "structure_cassee: identifiant_suspect_484"}
+{"id": "Q04726", "question": "Protocole de traitement de TB pharmacosensible chez adulte sans comorbidité si ressources limitées — option 331 ?", "raison": "structure_cassee: identifiant_suspect_331"}
+{"id": "Q04767", "question": "Quelle stratégie utiliser pour limiter la transmission liée à vaccination orale contre le choléra ? variante 596", "raison": "structure_cassee: identifiant_suspect_596"}
+{"id": "Q04768", "question": "Quelle surveillance mettre en place pour Xpert MTB/RIF Ultra ? avec accès limité au laboratoire variante 907", "raison": "structure_cassee: identifiant_suspect_907"}
+{"id": "Q04769", "question": "Quels conseils donner à la famille concernant choléra sévère ? avec forte densité de population variante 904", "raison": "structure_cassee: identifiant_suspect_904"}
+{"id": "Q04770", "question": "Quels conseils donner à la famille concernant désinfection au chlore ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bconcernant désinfection\\b"}
+{"id": "Q04775", "question": "Quels conseils donner à la famille concernant prévention du choléra ? avec pénurie de personnel variante 956", "raison": "structure_cassee: identifiant_suspect_956"}
+{"id": "Q04787", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de désinfection au chlore ? variante 509", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q04789", "question": "Quels examens demander devant un cas de diabète de type 2 ? pendant une épidémie variante 692", "raison": "structure_cassee: identifiant_suspect_692"}
+{"id": "Q04791", "question": "Quels examens ou évaluations effectuer devant un cas de WASH ? chez un patient VIH variante 553", "raison": "structure_cassee: identifiant_suspect_553"}
+{"id": "Q04795", "question": "Quels examens ou évaluations effectuer devant un cas de désinfection au chlore ? avec pénurie de personnel", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q04796", "question": "Quels examens ou évaluations effectuer devant un cas de prévention du choléra ? avec pénurie de personnel", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04797", "question": "Quels examens ou évaluations effectuer devant un cas de surveillance épidémiologique ? dans un camp de déplacés", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q04798", "question": "Quels examens ou évaluations effectuer devant un cas de vaccination orale contre le choléra ? variante 955", "raison": "structure_cassee: identifiant_suspect_955"}
+{"id": "Q04799", "question": "Quels examens ou évaluations effectuer devant un cas de vaccination orale contre le choléra ? variante 961", "raison": "structure_cassee: identifiant_suspect_961"}
+{"id": "Q04800", "question": "Quels facteurs augmentent le risque de développer une TB active en contexte VIH — option 391 ?", "raison": "structure_cassee: identifiant_suspect_391"}
+{"id": "Q04801", "question": "Quels facteurs augmentent le risque de développer une TB active si grossesse associée — option 138 ?", "raison": "structure_cassee: identifiant_suspect_138"}
+{"id": "Q04805", "question": "Quels signes de gravité rechercher dans un cas de choléra chez la femme enceinte ? variante 293", "raison": "structure_cassee: identifiant_suspect_293"}
+{"id": "Q04806", "question": "Quels signes de gravité rechercher dans un cas de choléra chez la femme enceinte ? variante 757", "raison": "structure_cassee: identifiant_suspect_757"}
+{"id": "Q04810", "question": "Quels signes de gravité rechercher dans un cas de promotion de la santé ? en zone rurale", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q04811", "question": "Quels signes de gravité rechercher dans un cas de prévention du choléra ? chez un patient VIH", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04812", "question": "Quels signes de gravité rechercher dans un cas de prévention transmission ? dans un camp de déplacés", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04816", "question": "Quels signes de gravité rechercher dans un cas de surveillance épidémiologique ? avec forte densité de population", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q04818", "question": "Quels sont les points clés à retenir sur infection respiratoire en zone sub-saharienne francophone variante 861 ?", "raison": "structure_cassee: identifiant_suspect_861"}
+{"id": "Q04826", "question": "Quels sont les risques de complications associés à Ringer Lactate ? chez un patient VIH variante 238", "raison": "structure_cassee: identifiant_suspect_238"}
+{"id": "Q04828", "question": "Quels sont les risques de complications associés à choléra sévère ? chez un enfant malnutri variante 572", "raison": "structure_cassee: identifiant_suspect_572"}
+{"id": "Q04841", "question": "Schéma standard recommandé pour méningite tuberculeuse en centre périphérique avec difficulté d'accès aux soins variante 652 ?", "raison": "structure_cassee: identifiant_suspect_652"}
+{"id": "Q04842", "question": "Comment améliorer la ventilation d'une salle d'attente TB sans gros moyens avec insuffisance rénale — option 257 ?", "raison": "structure_cassee: identifiant_suspect_257"}
+{"id": "Q04843", "question": "Comment améliorer la ventilation d'une salle d'attente TB sans gros moyens si Xpert indisponible — option 381 ?", "raison": "structure_cassee: identifiant_suspect_381"}
+{"id": "Q04844", "question": "Comment améliorer la ventilation d'une salle d'attente TB sans gros moyens si Xpert indisponible — option 398 ?", "raison": "structure_cassee: identifiant_suspect_398"}
+{"id": "Q04845", "question": "Comment améliorer la ventilation d'une salle d'attente TB sans gros moyens si ressources limitées — option 417 ?", "raison": "structure_cassee: identifiant_suspect_417"}
+{"id": "Q04846", "question": "Comment améliorer la ventilation d'une salle d'attente TB sans gros moyens si ressources limitées — option 435 ?", "raison": "structure_cassee: identifiant_suspect_435"}
+{"id": "Q04853", "question": "Comment confirmer un cas de TB pédiatrique avec moyens limités ? avec accès limité au laboratoire variante 454", "raison": "structure_cassee: identifiant_suspect_454"}
+{"id": "Q04857", "question": "Comment gérer un patient présentant gestion d’un CTC avec ressources limitées ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bun patient présentant gestion\\b"}
+{"id": "Q04860", "question": "Comment gérer une flambée de Ringer Lactate dans un camp de réfugiés ? avec forte densité de population", "raison": "slot_incoherent: \\bflambée de ringer\\b"}
+{"id": "Q04861", "question": "Comment gérer une flambée de Ringer Lactate dans un camp de réfugiés ? dans un camp de déplacés", "raison": "slot_incoherent: \\bflambée de ringer\\b"}
+{"id": "Q04864", "question": "Comment gérer une flambée de choléra chez la femme enceinte dans un camp de réfugiés ? variante 570", "raison": "structure_cassee: identifiant_suspect_570"}
+{"id": "Q04876", "question": "Comment gérer une flambée de réhydratation IV dans un camp de réfugiés ? pendant une épidémie variante 417", "raison": "structure_cassee: identifiant_suspect_417"}
+{"id": "Q04878", "question": "Comment gérer une flambée de vaccination orale contre le choléra dans un camp de réfugiés ? variante 444", "raison": "structure_cassee: identifiant_suspect_444"}
+{"id": "Q04879", "question": "Comment gérer une flambée de vaccination orale contre le choléra dans un camp de réfugiés ? variante 986", "raison": "structure_cassee: identifiant_suspect_986"}
+{"id": "Q04890", "question": "Comment interpréter les signes cliniques dans un contexte de prévention transmission ? chez un enfant malnutri variante 258", "raison": "structure_cassee: identifiant_suspect_258"}
+{"id": "Q04894", "question": "Comment interpréter un test LF-LAM négatif chez un patient VIH symptomatique en contexte VIH — option 404 ?", "raison": "structure_cassee: identifiant_suspect_404"}
+{"id": "Q04896", "question": "Comment organiser la prévention de déshydratation modérée dans une communauté ? dans un camp de déplacés variante 769", "raison": "structure_cassee: identifiant_suspect_769"}
+{"id": "Q04898", "question": "Comment organiser le dépistage des contacts autour d'un cas TB contagieux chez patient diabétique — option 428 ?", "raison": "structure_cassee: identifiant_suspect_428"}
+{"id": "Q04899", "question": "Comment organiser le dépistage des contacts autour d'un cas TB contagieux chez patient diabétique — option 491 ?", "raison": "structure_cassee: identifiant_suspect_491"}
+{"id": "Q04902", "question": "Comment prendre en charge un cas de Ringer Lactate chez un patient malnutri ? chez un patient VIH", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q04904", "question": "Comment prendre en charge un cas de prévention du choléra chez un patient avec diarrhée aqueuse aiguë ?", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04905", "question": "Comment prendre en charge un cas de prévention transmission chez un patient malnutri ? chez un enfant malnutri", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04906", "question": "Comment prendre en charge un cas de prévention transmission chez un personne âgée ? chez un patient VIH", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q04908", "question": "Comment sensibiliser les familles à consulter tôt devant toux > 2 semaines si malnutrition — option 246 ?", "raison": "structure_cassee: identifiant_suspect_246"}
+{"id": "Q04909", "question": "Comment suivre les indicateurs de détection et résultats de traitement TB en dispensaire rural — option 134 ?", "raison": "structure_cassee: identifiant_suspect_134"}
+{"id": "Q04910", "question": "Comment suivre les indicateurs de détection et résultats de traitement TB en dispensaire rural — option 231 ?", "raison": "structure_cassee: identifiant_suspect_231"}
+{"id": "Q04911", "question": "Comment suivre les indicateurs de détection et résultats de traitement TB en dispensaire rural — option 282 ?", "raison": "structure_cassee: identifiant_suspect_282"}
+{"id": "Q04912", "question": "Comment suivre les indicateurs de détection et résultats de traitement TB si Xpert indisponible — option 461 ?", "raison": "structure_cassee: identifiant_suspect_461"}
+{"id": "Q04913", "question": "Comment suivre les indicateurs de détection et résultats de traitement TB si grossesse associée — option 157 ?", "raison": "structure_cassee: identifiant_suspect_157"}
+{"id": "Q04915", "question": "Devant céphalées subaiguës, fièvre et altération conscience, quand suspecter méningite TB en dispensaire rural — option 321 ?", "raison": "structure_cassee: identifiant_suspect_321"}
+{"id": "Q04916", "question": "Devant céphalées subaiguës, fièvre et altération conscience, quand suspecter méningite TB si Xpert indisponible — option 334 ?", "raison": "structure_cassee: identifiant_suspect_334"}
+{"id": "Q04917", "question": "Devant céphalées subaiguës, fièvre et altération conscience, quand suspecter méningite TB si ressources limitées — option 409 ?", "raison": "structure_cassee: identifiant_suspect_409"}
+{"id": "Q04919", "question": "Devant hémoptysie chez fumeur âgé, TB ou cancer — quels éléments discriminants si malnutrition — option 438 ?", "raison": "structure_cassee: identifiant_suspect_438"}
+{"id": "Q04925", "question": "Devant toux chronique, fièvre modérée et perte de poids, quels diagnostics évoquer chez l'enfant — option 279 ?", "raison": "structure_cassee: identifiant_suspect_279"}
+{"id": "Q04954", "question": "J'ai un femme 34 ans suspect de Xpert MTB/RIF Ultra — quelle conduite tenir si Xpert indisponible ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04955", "question": "J'ai un femme enceinte avec signes sévères de TB extrapulmonaire — quel traitement initial ? en dispensaire rural", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04956", "question": "J'ai un femme enceinte avec signes sévères de douleur thoracique — quel traitement initial ? chez patient VIH", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04957", "question": "J'ai un femme enceinte avec signes sévères de embolie pulmonaire — quel traitement initial ? chez patient VIH", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04958", "question": "J'ai un femme enceinte avec signes sévères de infection respiratoire — quel traitement initial ? en dispensaire rural", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04959", "question": "J'ai un femme enceinte déshydratée avec signes de gravité possibles de vaccination orale choléra — quand référer ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04960", "question": "J'ai un femme enceinte traité pour TB-MDR qui s'aggrave — que vérifier ? dans un camp de réfugiés", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04961", "question": "J'ai un femme enceinte traité pour convulsions qui s'aggrave — que vérifier ? avec accès limité au laboratoire", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q04982", "question": "J'ai un patient en choc hypovolémique avec suspicion de CTC en zone rurale — quels examens demander ?", "raison": "slot_incoherent: \\bsuspicion de ctc\\b"}
+{"id": "Q04995", "question": "Pourquoi les enfants sont-ils souvent moins contagieux que les adultes TB en contexte VIH — option 433 ?", "raison": "structure_cassee: identifiant_suspect_433"}
+{"id": "Q04996", "question": "Pourquoi les enfants sont-ils souvent moins contagieux que les adultes TB si grossesse associée — option 464 ?", "raison": "structure_cassee: identifiant_suspect_464"}
+{"id": "Q04997", "question": "Pourquoi les enfants sont-ils souvent moins contagieux que les adultes TB si ressources limitées — option 319 ?", "raison": "structure_cassee: identifiant_suspect_319"}
+{"id": "Q04998", "question": "Protocole PCI pour salle d'attente recevant des patients tousseurs avec antécédent de traitement TB — option 446 ?", "raison": "structure_cassee: identifiant_suspect_446"}
+{"id": "Q05000", "question": "Protocole de dépistage des contacts familiaux d'un cas de TB pulmonaire avec insuffisance rénale — option 424 ?", "raison": "structure_cassee: identifiant_suspect_424"}
+{"id": "Q05001", "question": "Protocole de dépistage des contacts familiaux d'un cas de TB pulmonaire en contexte VIH — option 378 ?", "raison": "structure_cassee: identifiant_suspect_378"}
+{"id": "Q05002", "question": "Protocole de dépistage des contacts familiaux d'un cas de TB pulmonaire si grossesse associée — option 443 ?", "raison": "structure_cassee: identifiant_suspect_443"}
+{"id": "Q05004", "question": "Protocole de suivi clinique et bactériologique d'un patient sous traitement TB en dispensaire rural — option 390 ?", "raison": "structure_cassee: identifiant_suspect_390"}
+{"id": "Q05005", "question": "Protocole de suivi clinique et bactériologique d'un patient sous traitement TB si grossesse associée — option 487 ?", "raison": "structure_cassee: identifiant_suspect_487"}
+{"id": "Q05006", "question": "Protocole de traitement préventif de l'ITL chez enfant contact de TB avec insuffisance rénale — option 311 ?", "raison": "structure_cassee: identifiant_suspect_311"}
+{"id": "Q05007", "question": "Protocole de traitement préventif de l'ITL chez enfant contact de TB avec insuffisance rénale — option 394 ?", "raison": "structure_cassee: identifiant_suspect_394"}
+{"id": "Q05009", "question": "Quand utiliser masque chirurgical chez patient TB et respirateur chez soignant avec insuffisance rénale — option 323 ?", "raison": "structure_cassee: identifiant_suspect_323"}
+{"id": "Q05010", "question": "Quand utiliser masque chirurgical chez patient TB et respirateur chez soignant si grossesse associée — option 256 ?", "raison": "structure_cassee: identifiant_suspect_256"}
+{"id": "Q05011", "question": "Quand utiliser masque chirurgical chez patient TB et respirateur chez soignant si ressources limitées — option 440 ?", "raison": "structure_cassee: identifiant_suspect_440"}
+{"id": "Q05013", "question": "Quel protocole recommander pour prise en charge communautaire en contexte humanitaire ? chez un enfant malnutri variante 526", "raison": "structure_cassee: identifiant_suspect_526"}
+{"id": "Q05014", "question": "Quel protocole recommander pour prise en charge communautaire en contexte humanitaire ? chez un enfant malnutri variante 998", "raison": "structure_cassee: identifiant_suspect_998"}
+{"id": "Q05020", "question": "Quel rôle joue la vaccination dans la prévention de Ringer Lactate ? chez un patient VIH variante 578", "raison": "structure_cassee: identifiant_suspect_578"}
+{"id": "Q05027", "question": "Quel rôle joue la vaccination dans la prévention de prévention transmission ? chez un patient VIH variante 520", "raison": "structure_cassee: identifiant_suspect_520"}
+{"id": "Q05030", "question": "Quel rôle joue la vaccination dans la prévention de surveillance épidémiologique ? chez un enfant malnutri variante 559", "raison": "structure_cassee: identifiant_suspect_559"}
+{"id": "Q05032", "question": "Quelle stratégie communautaire pour réduire les complications liées à investigation d'alerte choléra avec ressources limitées variante 764 ?", "raison": "structure_cassee: identifiant_suspect_764"}
+{"id": "Q05038", "question": "Quelle stratégie utiliser pour limiter la transmission liée à réhydratation IV ? chez un patient VIH variante 408", "raison": "structure_cassee: identifiant_suspect_408"}
+{"id": "Q05041", "question": "Quels conseils donner à la famille concernant choléra chez la femme enceinte ? pendant une épidémie variante 602", "raison": "structure_cassee: identifiant_suspect_602"}
+{"id": "Q05042", "question": "Quels conseils donner à la famille concernant surveillance épidémiologique ? avec accès limité à l’eau potable variante 833", "raison": "structure_cassee: identifiant_suspect_833"}
+{"id": "Q05045", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de Ringer Lactate ? chez un patient VIH", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q05050", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de investigation d’une alerte choléra ? variante 826", "raison": "structure_cassee: identifiant_suspect_826"}
+{"id": "Q05051", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prise en charge communautaire ? variante 907", "raison": "structure_cassee: identifiant_suspect_907"}
+{"id": "Q05052", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de promotion de la santé ? variante 816", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05053", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention du choléra ? en zone rurale", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05054", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de surveillance épidémiologique ? chez un enfant malnutri", "raison": "slot_incoherent: \\bun cas de surveillance\\b"}
+{"id": "Q05055", "question": "Quels diagnostics différentiels évoquer devant une toux chronique suspecte de TBP si Xpert indisponible — option 483 ?", "raison": "structure_cassee: identifiant_suspect_483"}
+{"id": "Q05056", "question": "Quels examens ou évaluations effectuer devant un cas de Ringer Lactate ? avec pénurie de personnel variante 782", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q05060", "question": "Quels examens ou évaluations effectuer devant un cas de désinfection au chlore ? avec forte densité de population", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05061", "question": "Quels examens ou évaluations effectuer devant un cas de désinfection au chlore ? dans un camp de déplacés", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05063", "question": "Quels examens ou évaluations effectuer devant un cas de promotion de la santé ? avec pénurie de personnel", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05064", "question": "Quels examens ou évaluations effectuer devant un cas de prévention transmission ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05065", "question": "Quels examens ou évaluations effectuer devant un cas de prévention transmission ? dans un contexte de catastrophe naturelle", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05070", "question": "Quels signes de gravité rechercher dans un cas de désinfection au chlore ? avec forte densité de population", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05073", "question": "Quels signes de gravité rechercher dans un cas de prévention transmission ? dans un contexte de catastrophe naturelle", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05074", "question": "Quels signes de gravité rechercher dans un cas de réhydratation IV ? chez un enfant malnutri variante 938", "raison": "structure_cassee: identifiant_suspect_938"}
+{"id": "Q05077", "question": "Quels signes orientent vers une forme compliquée de promotion santé choléra ? en zone sub-saharienne francophone variante 668", "raison": "structure_cassee: identifiant_suspect_668"}
+{"id": "Q05086", "question": "Quels sont les signes de gravité de ulcère du pied diabétique ? chez un patient malnutri variante 146", "raison": "structure_cassee: identifiant_suspect_146"}
+{"id": "Q05087", "question": "Schéma thérapeutique standard pour TB sensible rifampicine résistante isoniazide avec antécédent de traitement TB — option 238 ?", "raison": "structure_cassee: identifiant_suspect_238"}
+{"id": "Q05090", "question": "Comment assurer le suivi d’un patient traité pour réhydratation orale ? dans un centre de santé périphérique variante 421", "raison": "structure_cassee: identifiant_suspect_421"}
+{"id": "Q05095", "question": "Comment gérer un patient présentant investigation d’une alerte choléra avec ressources limitées ? chez un patient VIH variante 990", "raison": "structure_cassee: identifiant_suspect_990"}
+{"id": "Q05097", "question": "Comment gérer un patient présentant prise en charge communautaire avec ressources limitées ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bun patient présentant prise en charge\\b"}
+{"id": "Q05098", "question": "Comment gérer une flambée de Ringer Lactate dans un camp de réfugiés ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bflambée de ringer\\b"}
+{"id": "Q05099", "question": "Comment gérer une flambée de Ringer Lactate dans un camp de réfugiés ? dans un contexte de catastrophe naturelle", "raison": "slot_incoherent: \\bflambée de ringer\\b"}
+{"id": "Q05102", "question": "Comment gérer une flambée de déshydratation sévère dans un camp de réfugiés ? avec pénurie de personnel variante 728", "raison": "structure_cassee: identifiant_suspect_728"}
+{"id": "Q05122", "question": "Comment prendre en charge un cas de déshydratation modérée chez un patient avec diarrhée aqueuse aiguë ? variante 665", "raison": "structure_cassee: identifiant_suspect_665"}
+{"id": "Q05123", "question": "Comment prendre en charge un cas de désinfection au chlore chez un adolescent 14 ans ? en zone rurale", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05124", "question": "Comment prendre en charge un cas de désinfection au chlore chez un patient vivant en camp de réfugiés ?", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05127", "question": "Comment sensibiliser les familles à consulter tôt devant toux > 2 semaines en contexte VIH — option 439 ?", "raison": "structure_cassee: identifiant_suspect_439"}
+{"id": "Q05128", "question": "Devant hémoptysie chez fumeur âgé, TB ou cancer — quels éléments discriminants avec insuffisance rénale — option 456 ?", "raison": "structure_cassee: identifiant_suspect_456"}
+{"id": "Q05129", "question": "Devant hémoptysie chez fumeur âgé, TB ou cancer — quels éléments discriminants en dispensaire rural — option 276 ?", "raison": "structure_cassee: identifiant_suspect_276"}
+{"id": "Q05130", "question": "Devant toux chronique, fièvre modérée et perte de poids, quels diagnostics évoquer en contexte VIH — option 392 ?", "raison": "structure_cassee: identifiant_suspect_392"}
+{"id": "Q05131", "question": "Devant toux chronique, fièvre modérée et perte de poids, quels diagnostics évoquer si grossesse associée — option 436 ?", "raison": "structure_cassee: identifiant_suspect_436"}
+{"id": "Q05145", "question": "J'ai un enfant 5 ans avec suspicion de Xpert MTB/RIF Ultra — quelle conduite à tenir ? variante 658", "raison": "structure_cassee: identifiant_suspect_658"}
+{"id": "Q05158", "question": "J'ai un femme enceinte avec signes sévères de réhydratation IV — quel traitement initial ? en zone sub-saharienne francophone", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05159", "question": "J'ai un femme enceinte avec suspicion de LF-LAM — quelle conduite à tenir ? dans un camp de réfugiés", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05160", "question": "J'ai un femme enceinte avec suspicion de SRO en zone rurale — quels examens demander ? avec ressources limitées", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05161", "question": "J'ai un femme enceinte avec suspicion de TB-MDR — quelle conduite à tenir ? dans un camp de réfugiés", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05162", "question": "J'ai un femme enceinte avec suspicion de convulsions en zone rurale — quels examens demander ? avec ressources limitées", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05163", "question": "J'ai un femme enceinte déshydratée avec suspicion de surveillance épidémiologique — quelle conduite tenir chez patient à risque ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05164", "question": "J'ai un femme enceinte sous traitement TB qui revient avec nausées et ictère — que faire chez l'enfant ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05165", "question": "J'ai un femme enceinte traité pour déshydratation sévère qui s'aggrave — que vérifier ? avec accès limité au laboratoire", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05180", "question": "J'ai un patient sous ARV suspect de TB miliaire — quelle conduite tenir si Xpert indisponible variante 437 ?", "raison": "structure_cassee: identifiant_suspect_437"}
+{"id": "Q05183", "question": "Quel protocole recommander pour prise en charge communautaire en contexte humanitaire ? avec forte densité de population variante 884", "raison": "structure_cassee: identifiant_suspect_884"}
+{"id": "Q05189", "question": "Quel rôle joue la vaccination dans la prévention de promotion de la santé ? pendant une épidémie variante 962", "raison": "structure_cassee: identifiant_suspect_962"}
+{"id": "Q05191", "question": "Quelle stratégie utiliser pour limiter la transmission liée à choléra pédiatrique ? avec forte densité de population variante 683", "raison": "structure_cassee: identifiant_suspect_683"}
+{"id": "Q05196", "question": "Quelle stratégie utiliser pour limiter la transmission liée à prise en charge communautaire ? en zone rurale variante 729", "raison": "structure_cassee: identifiant_suspect_729"}
+{"id": "Q05198", "question": "Quelles mesures communautaires réduisent la transmission de la TB en zone rurale avec insuffisance rénale — option 286 ?", "raison": "structure_cassee: identifiant_suspect_286"}
+{"id": "Q05199", "question": "Quelles mesures communautaires réduisent la transmission de la TB en zone rurale en dispensaire rural — option 159 ?", "raison": "structure_cassee: identifiant_suspect_159"}
+{"id": "Q05200", "question": "Quelles mesures communautaires réduisent la transmission de la TB en zone rurale si Xpert indisponible — option 202 ?", "raison": "structure_cassee: identifiant_suspect_202"}
+{"id": "Q05201", "question": "Quelles mesures communautaires réduisent la transmission de la TB en zone rurale si Xpert indisponible — option 247 ?", "raison": "structure_cassee: identifiant_suspect_247"}
+{"id": "Q05205", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de promotion de la santé ? pendant une épidémie", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05206", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention du choléra ? chez un patient VIH", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05207", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention transmission ? avec forte densité de population", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05209", "question": "Quels examens ou évaluations effectuer devant un cas de désinfection au chlore ? avec accès limité à l’eau potable", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05210", "question": "Quels examens ou évaluations effectuer devant un cas de désinfection au chlore ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05214", "question": "Quels examens ou évaluations effectuer devant un cas de prévention du choléra ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05217", "question": "Quels signes de gravité rechercher dans un cas de désinfection au chlore ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05221", "question": "Quels signes de gravité rechercher dans un cas de prévention du choléra ? avec accès limité à l’eau potable", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05222", "question": "Quels signes de gravité rechercher dans un cas de prévention du choléra ? dans un contexte de catastrophe naturelle", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05225", "question": "Quels sont les principes du contrôle de transmission TB en structure de santé chez l'enfant — option 367 ?", "raison": "structure_cassee: identifiant_suspect_367"}
+{"id": "Q05227", "question": "Comment améliorer la ventilation d'une salle d'attente TB sans gros moyens avec antécédent de traitement TB — option 359 ?", "raison": "structure_cassee: identifiant_suspect_359"}
+{"id": "Q05230", "question": "Comment gérer une flambée de Ringer Lactate dans un camp de réfugiés ? dans un camp de déplacés variante 480", "raison": "slot_incoherent: \\bflambée de ringer\\b"}
+{"id": "Q05231", "question": "Comment gérer une flambée de choléra sévère dans un camp de réfugiés ? avec forte densité de population variante 919", "raison": "structure_cassee: identifiant_suspect_919"}
+{"id": "Q05238", "question": "Comment organiser le dépistage des contacts autour d'un cas TB contagieux avec antécédent de traitement TB — option 344 ?", "raison": "structure_cassee: identifiant_suspect_344"}
+{"id": "Q05239", "question": "Comment prendre en charge un cas de Ringer Lactate chez un adolescent 14 ans ? dans un camp de déplacés", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q05243", "question": "Comment prendre en charge un cas de désinfection au chlore chez un enfant de 5 ans ? en zone rurale", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05246", "question": "Comment prendre en charge un cas de promotion de la santé chez un patient déshydraté sévère ? pendant une épidémie", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05269", "question": "J'ai un femme allaitante avec Xpert MTB positif et résistance rifampicine détectée — conduite à tenir en dispensaire rural ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05270", "question": "J'ai un femme enceinte avec signes sévères de paludisme sévère — quel traitement initial ? avec accès limité au laboratoire", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05271", "question": "J'ai un femme enceinte avec suspicion de chloration eau en zone rurale — quels examens demander ? chez patient VIH", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05272", "question": "J'ai un femme enceinte avec suspicion de choc septique en zone rurale — quels examens demander ? en dispensaire rural", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05273", "question": "J'ai un femme enceinte avec suspicion de choléra sévère — quelle conduite à tenir ? dans un camp de réfugiés", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05274", "question": "J'ai un femme enceinte avec suspicion de surveillance choléra en zone rurale — quels examens demander ? en dispensaire rural", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05295", "question": "Pourquoi les enfants sont-ils souvent moins contagieux que les adultes TB avec antécédent de traitement TB — option 393 ?", "raison": "structure_cassee: identifiant_suspect_393"}
+{"id": "Q05296", "question": "Protocole de dépistage des contacts familiaux d'un cas de TB pulmonaire avec antécédent de traitement TB — option 273 ?", "raison": "structure_cassee: identifiant_suspect_273"}
+{"id": "Q05297", "question": "Protocole de dépistage des contacts familiaux d'un cas de TB pulmonaire avec antécédent de traitement TB — option 498 ?", "raison": "structure_cassee: identifiant_suspect_498"}
+{"id": "Q05298", "question": "Protocole de suivi clinique et bactériologique d'un patient sous traitement TB avec antécédent de traitement TB — option 300 ?", "raison": "structure_cassee: identifiant_suspect_300"}
+{"id": "Q05303", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de Ringer Lactate ? avec accès limité à l’eau potable", "raison": "slot_incoherent: \\bcas de ringer lactate\\b"}
+{"id": "Q05306", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de désinfection au chlore ? avec forte densité de population", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05307", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de désinfection au chlore ? dans un camp de déplacés", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05308", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de promotion de la santé ? avec pénurie de personnel", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05309", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de promotion de la santé ? chez un enfant malnutri", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05310", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention du choléra ? avec forte densité de population", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05311", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention transmission ? avec accès limité à l’eau potable", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05315", "question": "Quels examens ou évaluations effectuer devant un cas de déshydratation sévère ? avec accès limité à l’eau potable variante 937", "raison": "structure_cassee: identifiant_suspect_937"}
+{"id": "Q05316", "question": "Quels examens ou évaluations effectuer devant un cas de désinfection au chlore ? dans un camp de déplacés variante 563", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05318", "question": "Quels examens ou évaluations effectuer devant un cas de promotion de la santé ? avec pénurie de personnel variante 967", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05321", "question": "Quels signes de gravité rechercher dans un cas de promotion de la santé ? dans un contexte de catastrophe naturelle", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05322", "question": "Quels signes de gravité rechercher dans un cas de prévention transmission ? dans un contexte de catastrophe naturelle variante 181", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05324", "question": "Quels sont les principes du contrôle de transmission TB en structure de santé en contexte VIH — option 249 ?", "raison": "structure_cassee: identifiant_suspect_249"}
+{"id": "Q05326", "question": "Comment gérer une flambée de déshydratation sévère dans un camp de réfugiés ? dans un contexte de catastrophe naturelle variante 663", "raison": "structure_cassee: identifiant_suspect_663"}
+{"id": "Q05333", "question": "Devant toux chronique, fièvre modérée et perte de poids, quels diagnostics évoquer avec antécédent de traitement TB — option 341 ?", "raison": "structure_cassee: identifiant_suspect_341"}
+{"id": "Q05334", "question": "Devant toux chronique, fièvre modérée et perte de poids, quels diagnostics évoquer avec antécédent de traitement TB — option 376 ?", "raison": "structure_cassee: identifiant_suspect_376"}
+{"id": "Q05344", "question": "J'ai un femme enceinte avec signes sévères de TB chez patient VIH — quel traitement initial ? en zone sub-saharienne francophone", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05357", "question": "Quel rôle du BCG dans la prévention des formes graves de TB chez l'enfant en contexte VIH — option 444 ?", "raison": "structure_cassee: identifiant_suspect_444"}
+{"id": "Q05359", "question": "Quelles mesures communautaires réduisent la transmission de la TB en zone rurale avec antécédent de traitement TB — option 375 ?", "raison": "structure_cassee: identifiant_suspect_375"}
+{"id": "Q05361", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de gestion d’un CTC ? chez un enfant malnutri variante 754", "raison": "structure_cassee: identifiant_suspect_754"}
+{"id": "Q05363", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention du choléra ? avec accès limité à l’eau potable", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05364", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de prévention transmission ? avec forte densité de population variante 996", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05368", "question": "Quels signes de gravité rechercher dans un cas de vaccination orale contre le choléra ? chez un patient VIH variante 333", "raison": "structure_cassee: identifiant_suspect_333"}
+{"id": "Q05369", "question": "Quels sont les risques de complications associés à promotion de la santé ? dans un contexte de catastrophe naturelle variante 803", "raison": "structure_cassee: identifiant_suspect_803"}
+{"id": "Q05371", "question": "Comment gérer une flambée de vaccination orale contre le choléra dans un camp de réfugiés ? avec pénurie de personnel variante 374", "raison": "structure_cassee: identifiant_suspect_374"}
+{"id": "Q05372", "question": "Comment gérer une flambée de vaccination orale contre le choléra dans un camp de réfugiés ? avec pénurie de personnel variante 474", "raison": "structure_cassee: identifiant_suspect_474"}
+{"id": "Q05376", "question": "Comment prendre en charge un cas de prévention du choléra chez un adolescent 14 ans ? avec accès limité à l’eau potable", "raison": "slot_incoherent: \\bun cas de prévention\\b"}
+{"id": "Q05381", "question": "J'ai un femme allaitante avec Xpert MTB positif et résistance rifampicine détectée — conduite à tenir avec antécédent de traitement TB ?", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05382", "question": "J'ai un femme enceinte avec suspicion de TB extrapulmonaire en zone rurale — quels examens demander ? avec accès limité au laboratoire", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05383", "question": "J'ai un femme enceinte avec suspicion de chloration eau en zone rurale — quels examens demander ? chez patient VIH variante 764", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05384", "question": "J'ai un femme enceinte avec suspicion de choc septique en zone rurale — quels examens demander ? avec accès limité au laboratoire", "raison": "slot_incoherent: \\bj['']ai un femme\\b"}
+{"id": "Q05390", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de choléra pédiatrique ? dans un contexte de catastrophe naturelle variante 819", "raison": "structure_cassee: identifiant_suspect_819"}
+{"id": "Q05391", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de promotion de la santé ? dans un centre de santé périphérique", "raison": "slot_incoherent: \\bun cas de promotion\\b"}
+{"id": "Q05392", "question": "Comment prendre en charge un cas de désinfection au chlore chez un patient vivant en camp de réfugiés ? chez un enfant malnutri", "raison": "slot_incoherent: \\bcas de désinfection\\b"}
+{"id": "Q05393", "question": "J'ai un soignant exposé avec Xpert MTB positif et résistance rifampicine détectée — conduite à tenir avec insuffisance rénale — option 356 ?", "raison": "structure_cassee: identifiant_suspect_356"}
+{"id": "Q05400", "question": "Quels critères utiliser pour évaluer la déshydratation dans un cas de promotion de la santé ? dans un centre de santé périphérique variante 564", "raison": "slot_incoherent: \\bun cas de promotion\\b"}

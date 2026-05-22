@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "Q001",
+    "question": "Enfant 4 ans avec sepsis sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q002",
+    "question": "Comment classer les formes de hypoglycémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q003",
+    "question": "Comment prévenir choc en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q004",
+    "question": "Comment classer les formes de convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q005",
+    "question": "Mesures prioritaires de prévention de convulsions ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q006",
+    "question": "Devant pneumonie avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q007",
+    "question": "Quels examens demander devant suspicion de douleur ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q008",
+    "question": "Protocole de remplissage dans anémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q009",
+    "question": "Conduite standard devant drépanocytose compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q010",
+    "question": "Patient âgé avec hypoglycémie et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q011",
+    "question": "Comment confirmer un diagnostic de anémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q012",
+    "question": "Schéma thérapeutique de pneumonie chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q013",
+    "question": "Quels sont les signes de gravité dans VIH ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q014",
+    "question": "Femme enceinte avec suspicion de choc — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q015",
+    "question": "Comment reconnaître un douleur sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q016",
+    "question": "Patient âgé avec pneumonie et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q017",
+    "question": "Quels diagnostics différentiels devant méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q018",
+    "question": "Quels sont les signes de gravité dans érysipèle ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q019",
+    "question": "Femme enceinte avec suspicion de VIH — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q020",
+    "question": "Patient VIH avec convulsions et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q021",
+    "question": "Quels examens demander devant suspicion de choc ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q022",
+    "question": "Comment classer les formes de convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q023",
+    "question": "Mesures prioritaires de prévention de choc ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q024",
+    "question": "Quels traitements recommandés dans déshydratation ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q025",
+    "question": "Enfant 3 ans avec drépanocytose sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q026",
+    "question": "Devant hypotension et pneumonie, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q027",
+    "question": "Comment réduire mortalité liée à méningite ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q028",
+    "question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q029",
+    "question": "Protocole de remplissage dans anémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q030",
+    "question": "Quels signes orientent vers sepsis sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q031",
+    "question": "Comment réduire mortalité liée à traumatisme ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q032",
+    "question": "Comment réduire mortalité liée à convulsions ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q033",
+    "question": "Comment prévenir VIH en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q034",
+    "question": "Schéma thérapeutique de méningite chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q035",
+    "question": "Protocole de prise en charge de convulsions pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q036",
+    "question": "J'ai un patient adulte avec anémie et hypotension — quelle prise en charge ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q037",
+    "question": "Comment classer les formes de déshydratation ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q038",
+    "question": "Protocole de remplissage dans infection urinaire ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q039",
+    "question": "Comment réduire mortalité liée à VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q040",
+    "question": "Protocole de remplissage dans méningite ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q041",
+    "question": "Quels diagnostics différentiels devant convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q042",
+    "question": "Éducation sanitaire recommandée pour infection urinaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q043",
+    "question": "Enfant 2 ans avec anémie sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q044",
+    "question": "J'ai un patient adulte avec drépanocytose et hypotension — quelle prise en charge ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q045",
+    "question": "Comment reconnaître un paludisme sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q046",
+    "question": "Comment classer les formes de hypoglycémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q047",
+    "question": "Quels traitements recommandés dans VIH ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q048",
+    "question": "Patient VIH avec anémie et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q049",
+    "question": "Devant méningite avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q050",
+    "question": "Devant hypoglycémie avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q051",
+    "question": "Quels traitements recommandés dans convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q052",
+    "question": "Devant hypotension et déshydratation, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q053",
+    "question": "J'ai un patient adulte avec méningite et hypotension — quelle prise en charge ?",
+    "mode_interrogation": "patient",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q054",
+    "question": "Comment prévenir drépanocytose en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q055",
+    "question": "Quels traitements recommandés dans choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q056",
+    "question": "Quels examens demander devant suspicion de traumatisme ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q057",
+    "question": "Femme enceinte avec suspicion de choc — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q058",
+    "question": "Devant hypotension et hypoglycémie, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q059",
+    "question": "Quels sont les signes de gravité dans paludisme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q060",
+    "question": "Comment prévenir sepsis en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q061",
+    "question": "Éducation sanitaire recommandée pour méningite ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q062",
+    "question": "Enfant 2 ans avec infection urinaire sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q063",
+    "question": "Mesures prioritaires de prévention de anémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q064",
+    "question": "Éducation sanitaire recommandée pour convulsions ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q065",
+    "question": "Éducation sanitaire recommandée pour anémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q066",
+    "question": "Quelle stratégie communautaire contre douleur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q067",
+    "question": "Comment reconnaître un paludisme sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q068",
+    "question": "Devant douleur avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q069",
+    "question": "Comment prévenir pneumonie en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q070",
+    "question": "Comment reconnaître un infection urinaire sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q071",
+    "question": "Patient VIH avec traumatisme et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q072",
+    "question": "Quels diagnostics différentiels devant méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q073",
+    "question": "Comment réduire mortalité liée à sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q074",
+    "question": "Quels sont les signes de gravité dans paludisme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q075",
+    "question": "Comment classer les formes de paludisme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q076",
+    "question": "Conduite standard devant convulsions compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q077",
+    "question": "Schéma thérapeutique de traumatisme chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q078",
+    "question": "Antibiothérapie empirique recommandée pour sepsis ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q079",
+    "question": "Conduite standard devant déshydratation compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q080",
+    "question": "Comment prévenir sepsis en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q081",
+    "question": "Éducation sanitaire recommandée pour sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q082",
+    "question": "Quels sont les signes de gravité dans choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q083",
+    "question": "Antibiothérapie empirique recommandée pour traumatisme ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q084",
+    "question": "Quels diagnostics différentiels devant érysipèle ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q085",
+    "question": "Quels examens demander devant suspicion de pneumonie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q086",
+    "question": "Quels sont les signes de gravité dans traumatisme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q087",
+    "question": "Protocole de prise en charge de VIH pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q088",
+    "question": "Quels traitements recommandés dans VIH ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q089",
+    "question": "Devant hypotension et convulsions, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q090",
+    "question": "Protocole de prise en charge de drépanocytose pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q091",
+    "question": "Quels diagnostics différentiels devant choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q092",
+    "question": "Protocole de remplissage dans douleur ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q093",
+    "question": "Antibiothérapie empirique recommandée pour sepsis ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q094",
+    "question": "Comment prévenir paludisme en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q095",
+    "question": "Devant hypotension et douleur, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q096",
+    "question": "Éducation sanitaire recommandée pour anémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q097",
+    "question": "Schéma thérapeutique de sepsis chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q098",
+    "question": "Comment réduire mortalité liée à érysipèle ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q099",
+    "question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q100",
+    "question": "Patient âgé avec hypoglycémie et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q101",
+    "question": "Comment confirmer un diagnostic de douleur ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q102",
+    "question": "Quels traitements recommandés dans convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q103",
+    "question": "Mesures prioritaires de prévention de pneumonie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q104",
+    "question": "Enfant 8 ans avec paludisme sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q105",
+    "question": "Mesures prioritaires de prévention de pneumonie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q106",
+    "question": "Quels signes orientent vers érysipèle sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q107",
+    "question": "Quels diagnostics différentiels devant érysipèle ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q108",
+    "question": "Quelle stratégie communautaire contre douleur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q109",
+    "question": "Comment reconnaître un VIH sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q110",
+    "question": "Patient âgé avec convulsions et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q111",
+    "question": "Quels examens demander devant suspicion de choc ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q112",
+    "question": "Quels examens demander devant suspicion de choc ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q113",
+    "question": "Enfant 3 ans avec VIH sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q114",
+    "question": "Éducation sanitaire recommandée pour méningite ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q115",
+    "question": "Femme enceinte avec suspicion de méningite — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q116",
+    "question": "Mesures prioritaires de prévention de pneumonie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q117",
+    "question": "Mesures prioritaires de prévention de choc ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q118",
+    "question": "Quels examens demander devant suspicion de méningite ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q119",
+    "question": "Comment réduire mortalité liée à méningite ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q120",
+    "question": "Enfant 5 ans avec hypoglycémie sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q121",
+    "question": "Schéma thérapeutique de douleur chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q122",
+    "question": "Comment reconnaître un convulsions sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q123",
+    "question": "Patient VIH avec choc et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q124",
+    "question": "Quels examens demander devant suspicion de choc ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q125",
+    "question": "Devant traumatisme avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q126",
+    "question": "Comment confirmer un diagnostic de méningite ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q127",
+    "question": "Quels signes orientent vers drépanocytose sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q128",
+    "question": "Mesures prioritaires de prévention de traumatisme ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q129",
+    "question": "Schéma thérapeutique de choc chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q130",
+    "question": "Protocole de prise en charge de érysipèle pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q131",
+    "question": "Quels sont les signes de gravité dans pneumonie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q132",
+    "question": "Comment prévenir pneumonie en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q133",
+    "question": "Comment reconnaître un drépanocytose sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q134",
+    "question": "Protocole de prise en charge de choc pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q135",
+    "question": "Antibiothérapie empirique recommandée pour douleur ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q136",
+    "question": "Protocole de remplissage dans drépanocytose ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q137",
+    "question": "Quelle stratégie communautaire contre sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q138",
+    "question": "Enfant 4 ans avec VIH sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q139",
+    "question": "Enfant 3 ans avec pneumonie sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q140",
+    "question": "Quels signes orientent vers érysipèle sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q141",
+    "question": "Comment confirmer un diagnostic de hypoglycémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q142",
+    "question": "Quelle stratégie communautaire contre pneumonie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q143",
+    "question": "Patient VIH avec pneumonie et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q144",
+    "question": "Devant choc avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q145",
+    "question": "Comment classer les formes de anémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q146",
+    "question": "Comment réduire mortalité liée à VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q147",
+    "question": "Devant érysipèle avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q148",
+    "question": "Protocole de remplissage dans sepsis ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q149",
+    "question": "Quels examens demander devant suspicion de douleur ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q150",
+    "question": "Quels diagnostics différentiels devant hypoglycémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q151",
+    "question": "Mesures prioritaires de prévention de VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q152",
+    "question": "Quelle stratégie communautaire contre paludisme ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q153",
+    "question": "Protocole de prise en charge de traumatisme pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q154",
+    "question": "Comment réduire mortalité liée à pneumonie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q155",
+    "question": "Quels examens demander devant suspicion de drépanocytose ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q156",
+    "question": "Quels diagnostics différentiels devant douleur ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q157",
+    "question": "Éducation sanitaire recommandée pour hypoglycémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q158",
+    "question": "Quelle stratégie communautaire contre convulsions ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q159",
+    "question": "Devant hypotension et infection urinaire, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q160",
+    "question": "Devant VIH avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q161",
+    "question": "Quels diagnostics différentiels devant choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q162",
+    "question": "Conduite standard devant méningite compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q163",
+    "question": "Comment confirmer un diagnostic de hypoglycémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q164",
+    "question": "Comment confirmer un diagnostic de paludisme ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q165",
+    "question": "Patient VIH avec hypoglycémie et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q166",
+    "question": "Quelle stratégie communautaire contre VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q167",
+    "question": "Quels signes orientent vers paludisme sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q168",
+    "question": "Antibiothérapie empirique recommandée pour anémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q169",
+    "question": "Schéma thérapeutique de déshydratation chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q170",
+    "question": "Quels sont les signes de gravité dans paludisme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q171",
+    "question": "Protocole de remplissage dans hypoglycémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q172",
+    "question": "Femme enceinte avec suspicion de pneumonie — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q173",
+    "question": "Devant douleur avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q174",
+    "question": "Devant hypotension et anémie, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q175",
+    "question": "Enfant 3 ans avec pneumonie sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q176",
+    "question": "Quelle stratégie communautaire contre paludisme ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q177",
+    "question": "Éducation sanitaire recommandée pour VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q178",
+    "question": "Mesures prioritaires de prévention de convulsions ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q179",
+    "question": "Devant hypotension et paludisme, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q180",
+    "question": "Éducation sanitaire recommandée pour pneumonie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q181",
+    "question": "Quels diagnostics différentiels devant érysipèle ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q182",
+    "question": "Comment classer les formes de convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q183",
+    "question": "Quels traitements recommandés dans sepsis ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q184",
+    "question": "Quels examens demander devant suspicion de paludisme ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q185",
+    "question": "Schéma thérapeutique de hypoglycémie chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q186",
+    "question": "Protocole de prise en charge de VIH pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q187",
+    "question": "Enfant 5 ans avec infection urinaire sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q188",
+    "question": "Comment reconnaître un anémie sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q189",
+    "question": "Comment réduire mortalité liée à hypoglycémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q190",
+    "question": "Femme enceinte avec suspicion de méningite — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q191",
+    "question": "Mesures prioritaires de prévention de infection urinaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q192",
+    "question": "Comment réduire mortalité liée à sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q193",
+    "question": "Protocole de prise en charge de sepsis pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q194",
+    "question": "Éducation sanitaire recommandée pour sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q195",
+    "question": "Quels traitements recommandés dans méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q196",
+    "question": "Quels traitements recommandés dans pneumonie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q197",
+    "question": "Comment confirmer un diagnostic de douleur ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q198",
+    "question": "Patient VIH avec drépanocytose et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q199",
+    "question": "Quels signes orientent vers paludisme sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q200",
+    "question": "Comment confirmer un diagnostic de anémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q201",
+    "question": "Patient âgé avec VIH et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q202",
+    "question": "Comment prévenir méningite en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q203",
+    "question": "Mesures prioritaires de prévention de douleur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q204",
+    "question": "Patient âgé avec convulsions et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q205",
+    "question": "Schéma thérapeutique de méningite chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q206",
+    "question": "Quelle stratégie communautaire contre VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q207",
+    "question": "Mesures prioritaires de prévention de sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q208",
+    "question": "Quels traitements recommandés dans drépanocytose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q209",
+    "question": "Comment classer les formes de méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q210",
+    "question": "Devant hypotension et drépanocytose, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q211",
+    "question": "Devant hypotension et infection urinaire, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q212",
+    "question": "Comment prévenir infection urinaire en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q213",
+    "question": "Comment confirmer un diagnostic de douleur ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q214",
+    "question": "Conduite standard devant hypoglycémie compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q215",
+    "question": "Devant hypotension et drépanocytose, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q216",
+    "question": "Quels signes orientent vers douleur sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q217",
+    "question": "Quels examens demander devant suspicion de méningite ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q218",
+    "question": "Mesures prioritaires de prévention de choc ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q219",
+    "question": "Protocole de remplissage dans hypoglycémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q220",
+    "question": "Comment reconnaître un méningite sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q221",
+    "question": "Mesures prioritaires de prévention de douleur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q222",
+    "question": "Comment prévenir traumatisme en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q223",
+    "question": "Devant drépanocytose avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q224",
+    "question": "Protocole de remplissage dans douleur ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q225",
+    "question": "Protocole de remplissage dans drépanocytose ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q226",
+    "question": "Devant drépanocytose avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q227",
+    "question": "Enfant 2 ans avec convulsions sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q228",
+    "question": "Devant hypotension et anémie, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q229",
+    "question": "Schéma thérapeutique de traumatisme chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q230",
+    "question": "Patient VIH avec paludisme et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q231",
+    "question": "Quels traitements recommandés dans convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q232",
+    "question": "Quels sont les signes de gravité dans déshydratation ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q233",
+    "question": "Devant hypotension et pneumonie, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q234",
+    "question": "Quels diagnostics différentiels devant convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q235",
+    "question": "Protocole de remplissage dans érysipèle ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q236",
+    "question": "Mesures prioritaires de prévention de déshydratation ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q237",
+    "question": "Comment réduire mortalité liée à paludisme ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q238",
+    "question": "Protocole de remplissage dans convulsions ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q239",
+    "question": "Quels diagnostics différentiels devant choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q240",
+    "question": "Schéma thérapeutique de hypoglycémie chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q241",
+    "question": "Schéma thérapeutique de sepsis chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q242",
+    "question": "Quels examens demander devant suspicion de drépanocytose ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q243",
+    "question": "Conduite standard devant convulsions compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q244",
+    "question": "Quels sont les signes de gravité dans érysipèle ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q245",
+    "question": "Comment confirmer un diagnostic de sepsis ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q246",
+    "question": "Patient VIH avec traumatisme et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q247",
+    "question": "Comment classer les formes de convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q248",
+    "question": "Quelle stratégie communautaire contre infection urinaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q249",
+    "question": "Comment confirmer un diagnostic de VIH ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q250",
+    "question": "Quels examens demander devant suspicion de anémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q251",
+    "question": "Mesures prioritaires de prévention de douleur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q252",
+    "question": "Protocole de remplissage dans infection urinaire ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q253",
+    "question": "Antibiothérapie empirique recommandée pour pneumonie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q254",
+    "question": "Comment classer les formes de méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q255",
+    "question": "Protocole de prise en charge de traumatisme pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q256",
+    "question": "Devant hypotension et traumatisme, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q257",
+    "question": "Quels diagnostics différentiels devant sepsis ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q258",
+    "question": "Patient âgé avec anémie et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q259",
+    "question": "Quels signes orientent vers méningite sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q260",
+    "question": "Mesures prioritaires de prévention de hypoglycémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q261",
+    "question": "Comment confirmer un diagnostic de pneumonie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q262",
+    "question": "Protocole de remplissage dans convulsions ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q263",
+    "question": "Conduite standard devant anémie compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q264",
+    "question": "Enfant 2 ans avec choc sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q265",
+    "question": "Quels signes orientent vers anémie sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q266",
+    "question": "Enfant 3 ans avec VIH sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q267",
+    "question": "Éducation sanitaire recommandée pour convulsions ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q268",
+    "question": "Comment réduire mortalité liée à convulsions ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q269",
+    "question": "Quelle stratégie communautaire contre sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q270",
+    "question": "Comment prévenir paludisme en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q271",
+    "question": "Comment reconnaître un sepsis sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q272",
+    "question": "Antibiothérapie empirique recommandée pour sepsis ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q273",
+    "question": "Comment classer les formes de hypoglycémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q274",
+    "question": "Patient VIH avec méningite et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q275",
+    "question": "Éducation sanitaire recommandée pour anémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q276",
+    "question": "Comment réduire mortalité liée à sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q277",
+    "question": "Femme enceinte avec suspicion de sepsis — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q278",
+    "question": "J'ai un patient adulte avec méningite et hypotension — quelle prise en charge ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q279",
+    "question": "Schéma thérapeutique de pneumonie chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q280",
+    "question": "Conduite standard devant pneumonie compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q281",
+    "question": "Comment confirmer un diagnostic de pneumonie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q282",
+    "question": "Comment prévenir pneumonie en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q283",
+    "question": "Mesures prioritaires de prévention de hypoglycémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q284",
+    "question": "Quels traitements recommandés dans choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q285",
+    "question": "Comment confirmer un diagnostic de hypoglycémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q286",
+    "question": "Antibiothérapie empirique recommandée pour érysipèle ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q287",
+    "question": "Devant anémie avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q288",
+    "question": "Quels examens demander devant suspicion de anémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q289",
+    "question": "Patient âgé avec pneumonie et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q290",
+    "question": "Femme enceinte avec suspicion de choc — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q291",
+    "question": "Antibiothérapie empirique recommandée pour pneumonie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q292",
+    "question": "Quelle stratégie communautaire contre infection urinaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q293",
+    "question": "Quels diagnostics différentiels devant drépanocytose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q294",
+    "question": "Conduite standard devant anémie compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q295",
+    "question": "Quels signes orientent vers drépanocytose sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q296",
+    "question": "Comment réduire mortalité liée à sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q297",
+    "question": "Quels diagnostics différentiels devant paludisme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q298",
+    "question": "Patient âgé avec déshydratation et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q299",
+    "question": "J'ai un patient adulte avec déshydratation et hypotension — quelle prise en charge ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q300",
+    "question": "Quels traitements recommandés dans choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q301",
+    "question": "Quels diagnostics différentiels devant douleur ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q302",
+    "question": "Quelle stratégie communautaire contre anémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q303",
+    "question": "Comment réduire mortalité liée à sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q304",
+    "question": "Devant hypotension et méningite, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q305",
+    "question": "Schéma thérapeutique de convulsions chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q306",
+    "question": "Quels signes orientent vers anémie sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q307",
+    "question": "Comment prévenir érysipèle en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q308",
+    "question": "Devant pneumonie avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q309",
+    "question": "Antibiothérapie empirique recommandée pour convulsions ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q310",
+    "question": "Protocole de remplissage dans anémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q311",
+    "question": "Comment classer les formes de déshydratation ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q312",
+    "question": "Comment prévenir infection urinaire en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q313",
+    "question": "Femme enceinte avec suspicion de choc — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q314",
+    "question": "Conduite standard devant pneumonie compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q315",
+    "question": "Devant hypotension et paludisme, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q316",
+    "question": "Protocole de remplissage dans déshydratation ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q317",
+    "question": "Enfant 8 ans avec choc sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q318",
+    "question": "Comment prévenir choc en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q319",
+    "question": "Protocole de prise en charge de hypoglycémie pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q320",
+    "question": "Quels sont les signes de gravité dans anémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q321",
+    "question": "Comment réduire mortalité liée à convulsions ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q322",
+    "question": "Quels diagnostics différentiels devant anémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q323",
+    "question": "Quels sont les signes de gravité dans pneumonie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q324",
+    "question": "Quels signes orientent vers méningite sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q325",
+    "question": "Comment réduire mortalité liée à érysipèle ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q326",
+    "question": "Quels traitements recommandés dans méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q327",
+    "question": "Conduite standard devant VIH compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q328",
+    "question": "Antibiothérapie empirique recommandée pour infection urinaire ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q329",
+    "question": "Comment confirmer un diagnostic de sepsis ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q330",
+    "question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q331",
+    "question": "Éducation sanitaire recommandée pour choc ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q332",
+    "question": "Enfant 6 ans avec méningite sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q333",
+    "question": "Quelle stratégie communautaire contre méningite ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q334",
+    "question": "Devant anémie avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q335",
+    "question": "Quels traitements recommandés dans sepsis ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q336",
+    "question": "Quelle stratégie communautaire contre infection urinaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q337",
+    "question": "Protocole de remplissage dans traumatisme ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q338",
+    "question": "Schéma thérapeutique de érysipèle chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q339",
+    "question": "Patient âgé avec douleur et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q340",
+    "question": "Protocole de prise en charge de paludisme pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q341",
+    "question": "Patient VIH avec pneumonie et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q342",
+    "question": "Devant déshydratation avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q343",
+    "question": "Quelle stratégie communautaire contre choc ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q344",
+    "question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q345",
+    "question": "Enfant 4 ans avec douleur sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q346",
+    "question": "Protocole de prise en charge de VIH pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q347",
+    "question": "Quels diagnostics différentiels devant déshydratation ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q348",
+    "question": "Éducation sanitaire recommandée pour VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q349",
+    "question": "Protocole de prise en charge de traumatisme pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q350",
+    "question": "Quels examens demander devant suspicion de déshydratation ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q351",
+    "question": "Quels sont les signes de gravité dans hypoglycémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q352",
+    "question": "Protocole de remplissage dans érysipèle ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q353",
+    "question": "Protocole de prise en charge de VIH pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q354",
+    "question": "Comment reconnaître un paludisme sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q355",
+    "question": "Comment réduire mortalité liée à méningite ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q356",
+    "question": "Quelle stratégie communautaire contre infection urinaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q357",
+    "question": "Comment prévenir déshydratation en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q358",
+    "question": "Conduite standard devant infection urinaire compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q359",
+    "question": "Antibiothérapie empirique recommandée pour anémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q360",
+    "question": "Comment prévenir déshydratation en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q361",
+    "question": "Devant traumatisme avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q362",
+    "question": "Patient VIH avec choc et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q363",
+    "question": "Quels examens demander devant suspicion de anémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q364",
+    "question": "Antibiothérapie empirique recommandée pour traumatisme ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q365",
+    "question": "Quels traitements recommandés dans sepsis ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q366",
+    "question": "Devant méningite avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q367",
+    "question": "Enfant 12 ans avec paludisme sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q368",
+    "question": "Comment prévenir infection urinaire en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q369",
+    "question": "Quels sont les signes de gravité dans paludisme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q370",
+    "question": "Devant hypotension et érysipèle, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q371",
+    "question": "Patient âgé avec drépanocytose et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q372",
+    "question": "Patient âgé avec érysipèle et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q373",
+    "question": "Quels sont les signes de gravité dans paludisme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q374",
+    "question": "Protocole de remplissage dans convulsions ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q375",
+    "question": "J'ai un patient adulte avec infection urinaire et hypotension — quelle prise en charge ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q376",
+    "question": "Éducation sanitaire recommandée pour infection urinaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q377",
+    "question": "Devant drépanocytose avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q378",
+    "question": "Antibiothérapie empirique recommandée pour paludisme ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q379",
+    "question": "Conduite standard devant convulsions compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q380",
+    "question": "Comment classer les formes de sepsis ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q381",
+    "question": "Quels traitements recommandés dans drépanocytose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q382",
+    "question": "Quels sont les signes de gravité dans anémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q383",
+    "question": "Quels sont les signes de gravité dans sepsis ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q384",
+    "question": "Conduite standard devant infection urinaire compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q385",
+    "question": "Antibiothérapie empirique recommandée pour sepsis ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q386",
+    "question": "Patient VIH avec drépanocytose et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q387",
+    "question": "Protocole de remplissage dans choc ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q388",
+    "question": "Protocole de remplissage dans déshydratation ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q389",
+    "question": "Mesures prioritaires de prévention de paludisme ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q390",
+    "question": "Quels signes orientent vers pneumonie sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q391",
+    "question": "Antibiothérapie empirique recommandée pour anémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q392",
+    "question": "Protocole de remplissage dans méningite ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q393",
+    "question": "Devant douleur avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q394",
+    "question": "Comment prévenir choc en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q395",
+    "question": "Quels examens demander devant suspicion de douleur ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q396",
+    "question": "Quels traitements recommandés dans drépanocytose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q397",
+    "question": "Quels diagnostics différentiels devant anémie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q398",
+    "question": "Quels signes orientent vers pneumonie sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q399",
+    "question": "Devant hypotension et douleur, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q400",
+    "question": "Comment réduire mortalité liée à déshydratation ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q401",
+    "question": "Protocole de prise en charge de érysipèle pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q402",
+    "question": "Femme enceinte avec suspicion de hypoglycémie — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q403",
+    "question": "Devant traumatisme avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q404",
+    "question": "Protocole de prise en charge de hypoglycémie pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q405",
+    "question": "Protocole de prise en charge de hypoglycémie pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q406",
+    "question": "Quels traitements recommandés dans drépanocytose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q407",
+    "question": "Comment confirmer un diagnostic de anémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q408",
+    "question": "Comment réduire mortalité liée à infection urinaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q409",
+    "question": "Comment classer les formes de VIH ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q410",
+    "question": "Enfant 10 ans avec convulsions sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q411",
+    "question": "Patient âgé avec douleur et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q412",
+    "question": "Quels examens demander devant suspicion de VIH ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q413",
+    "question": "Femme enceinte avec suspicion de anémie — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q414",
+    "question": "Éducation sanitaire recommandée pour choc ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q415",
+    "question": "Quels traitements recommandés dans douleur ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q416",
+    "question": "Éducation sanitaire recommandée pour douleur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q417",
+    "question": "Quels traitements recommandés dans VIH ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q418",
+    "question": "Patient âgé avec drépanocytose et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q419",
+    "question": "Antibiothérapie empirique recommandée pour déshydratation ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q420",
+    "question": "Schéma thérapeutique de infection urinaire chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q421",
+    "question": "Quels diagnostics différentiels devant érysipèle ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q422",
+    "question": "Schéma thérapeutique de pneumonie chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q423",
+    "question": "Comment reconnaître un pneumonie sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q424",
+    "question": "Comment réduire mortalité liée à hypoglycémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q425",
+    "question": "J'ai un patient adulte avec drépanocytose et hypotension — quelle prise en charge ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q426",
+    "question": "Éducation sanitaire recommandée pour paludisme ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q427",
+    "question": "Mesures prioritaires de prévention de érysipèle ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q428",
+    "question": "Protocole de remplissage dans érysipèle ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q429",
+    "question": "Devant paludisme avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q430",
+    "question": "Quels traitements recommandés dans méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q431",
+    "question": "Comment reconnaître un douleur sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q432",
+    "question": "Protocole de remplissage dans hypoglycémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q433",
+    "question": "Schéma thérapeutique de infection urinaire chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q434",
+    "question": "Quels diagnostics différentiels devant méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q435",
+    "question": "Quels sont les signes de gravité dans déshydratation ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q436",
+    "question": "Devant hypotension et drépanocytose, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q437",
+    "question": "Comment classer les formes de drépanocytose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q438",
+    "question": "Quels traitements recommandés dans VIH ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q439",
+    "question": "Devant hypotension et méningite, quelle urgence évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q440",
+    "question": "Femme enceinte avec suspicion de choc — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q441",
+    "question": "Quels sont les signes de gravité dans pneumonie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q442",
+    "question": "Protocole de remplissage dans méningite ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q443",
+    "question": "Mesures prioritaires de prévention de sepsis ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q444",
+    "question": "Protocole de remplissage dans hypoglycémie ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q445",
+    "question": "Patient âgé avec choc et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q446",
+    "question": "Quels diagnostics différentiels devant douleur ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q447",
+    "question": "Quels signes orientent vers infection urinaire sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q448",
+    "question": "Comment prévenir érysipèle en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q449",
+    "question": "Patient VIH avec choc et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q450",
+    "question": "Protocole de prise en charge de VIH pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q451",
+    "question": "Comment prévenir choc en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q452",
+    "question": "Femme enceinte avec suspicion de déshydratation — conduite à tenir ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q453",
+    "question": "Quels signes orientent vers déshydratation sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q454",
+    "question": "Antibiothérapie empirique recommandée pour traumatisme ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q455",
+    "question": "Quels signes orientent vers pneumonie sévère ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q456",
+    "question": "Éducation sanitaire recommandée pour drépanocytose ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q457",
+    "question": "Comment prévenir paludisme en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q458",
+    "question": "Protocole de remplissage dans érysipèle ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q459",
+    "question": "Conduite standard devant VIH compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_contrainte"
+  },
+  {
+    "id": "Q460",
+    "question": "Conduite standard devant érysipèle compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q461",
+    "question": "Enfant 12 ans avec pneumonie sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q462",
+    "question": "Quelle stratégie communautaire contre VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q463",
+    "question": "Enfant 1 ans avec pneumonie sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q464",
+    "question": "Quels examens demander devant suspicion de douleur ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q465",
+    "question": "Comment classer les formes de choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q466",
+    "question": "Patient âgé avec hypoglycémie et insuffisance rénale — adaptation thérapeutique ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q467",
+    "question": "Éducation sanitaire recommandée pour douleur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q468",
+    "question": "Conduite standard devant déshydratation compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q469",
+    "question": "Éducation sanitaire recommandée pour douleur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q470",
+    "question": "Comment classer les formes de convulsions ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q471",
+    "question": "Comment reconnaître un paludisme sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q472",
+    "question": "Conduite standard devant méningite compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q473",
+    "question": "Conduite standard devant anémie compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q474",
+    "question": "Quels examens demander devant suspicion de drépanocytose ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q475",
+    "question": "Patient VIH avec paludisme et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q476",
+    "question": "Protocole de prise en charge de hypoglycémie pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q477",
+    "question": "Comment réduire mortalité liée à paludisme ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q478",
+    "question": "Enfant 4 ans avec pneumonie sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q479",
+    "question": "Enfant 4 ans avec érysipèle sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q480",
+    "question": "Patient VIH avec anémie et allergie pénicilline — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q481",
+    "question": "J'ai un patient adulte avec érysipèle et hypotension — quelle prise en charge ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q482",
+    "question": "Quels traitements recommandés dans choc ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q483",
+    "question": "Schéma thérapeutique de douleur chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q484",
+    "question": "Comment prévenir convulsions en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q485",
+    "question": "Devant traumatisme avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "orientation_diagnostique"
+  },
+  {
+    "id": "Q486",
+    "question": "Devant déshydratation avec fièvre persistante, quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q487",
+    "question": "Schéma thérapeutique de pneumonie chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q488",
+    "question": "Conduite standard devant méningite compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q489",
+    "question": "Quels traitements recommandés dans drépanocytose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "adaptation_traitement"
+  },
+  {
+    "id": "Q490",
+    "question": "Quels diagnostics différentiels devant VIH ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "posologie"
+  },
+  {
+    "id": "Q491",
+    "question": "Quels examens demander devant suspicion de érysipèle ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q492",
+    "question": "Conduite standard devant VIH compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q493",
+    "question": "Quels traitements recommandés dans pneumonie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q494",
+    "question": "Schéma thérapeutique de anémie chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "classification_clinique"
+  },
+  {
+    "id": "Q495",
+    "question": "Comment reconnaître un méningite sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q496",
+    "question": "Protocole de remplissage dans choc ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prise_en_charge_urgence"
+  },
+  {
+    "id": "Q497",
+    "question": "Conduite standard devant paludisme compliqué ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "criteres_reference"
+  },
+  {
+    "id": "Q498",
+    "question": "Protocole de prise en charge de érysipèle pédiatrique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_antibiotique"
+  },
+  {
+    "id": "Q499",
+    "question": "Enfant 8 ans avec méningite sévère — quel traitement initial ?",
+    "mode_interrogation": "patient",
+    "type_question": "decision_transfusion"
+  },
+  {
+    "id": "Q500",
+    "question": "Comment prévenir traumatisme en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "decision_transfusion"
+  }
+]

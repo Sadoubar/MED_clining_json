@@ -1,0 +1,219 @@
+================================================================================
+AUDIT — 30 QUESTIONS CORRIGÉES (avant → après)
+================================================================================
+
+[Q03556] type: queue_reformatee
+  AVANT : Quels conseils donner à la famille concernant réhydratation orale ? chez un patient VIH
+  APRÈS : Quels conseils donner à la famille concernant réhydratation orale chez un patient VIH ?
+
+[Q01029] type: queue_reformatee
+  AVANT : Quels signes cliniques évoquent insuffisance cardiaque ? avec ressources limitées
+  APRÈS : Quels signes cliniques évoquent insuffisance cardiaque avec ressources limitées ?
+
+[Q00427] type: queue_reformatee
+  AVANT : Quel traitement recommander pour oxyurose ? en contexte humanitaire
+  APRÈS : Quel traitement recommander pour oxyurose en contexte humanitaire ?
+
+[Q04008] type: queue_reformatee
+  AVANT : Quel rôle joue la vaccination dans la prévention de réhydratation orale ? en zone rurale
+  APRÈS : Quel rôle joue la vaccination dans la prévention de réhydratation orale en zone rurale ?
+
+[Q02079] type: queue_reformatee
+  AVANT : Quand hospitaliser un patient atteint de choc septique ? en contexte humanitaire
+  APRÈS : Quand hospitaliser un patient atteint de choc septique en contexte humanitaire ?
+
+[Q01880] type: queue_reformatee
+  AVANT : Comment gérer infection respiratoire chez un patient hypertendu ? en contexte humanitaire
+  APRÈS : Comment gérer infection respiratoire chez un patient hypertendu en contexte humanitaire ?
+
+[Q01707] type: queue_reformatee
+  AVANT : Quels points clés retenir concernant dépistage TB ? avec ressources limitées
+  APRÈS : Quels points clés retenir concernant dépistage TB avec ressources limitées ?
+
+[Q01200] type: queue_reformatee
+  AVANT : Comment gérer choc septique chez un nourrisson ? pendant une épidémie
+  APRÈS : Comment gérer choc septique chez un nourrisson pendant une épidémie ?
+
+[Q03985] type: queue_reformatee
+  AVANT : Quel protocole appliquer pour réhydratation IV chez patient avec diarrhée aqueuse ? en dispensaire rural
+  APRÈS : Quel protocole appliquer pour réhydratation IV chez patient avec diarrhée aqueuse en dispensaire rural ?
+
+[Q01015] type: queue_reformatee
+  AVANT : Quels points clés retenir concernant convulsions ? en dispensaire rural
+  APRÈS : Quels points clés retenir concernant convulsions en dispensaire rural ?
+
+[Q03710] type: queue_reformatee
+  AVANT : Comment adapter le traitement de déshydratation aiguë en ressources limitées ? avec absence de laboratoire
+  APRÈS : Comment adapter le traitement de déshydratation aiguë en ressources limitées avec absence de laboratoire ?
+
+[Q04005] type: queue_reformatee
+  AVANT : Quel rôle joue la vaccination dans la prévention de déshydratation modérée ? pendant une épidémie
+  APRÈS : Quel rôle joue la vaccination dans la prévention de déshydratation modérée pendant une épidémie ?
+
+[Q04784] type: queue_reformatee
+  AVANT : Quels critères utiliser pour évaluer la déshydratation dans un cas de choléra pédiatrique ? pendant une épidémie
+  APRÈS : Quels critères utiliser pour évaluer la déshydratation dans un cas de choléra pédiatrique pendant une épidémie ?
+
+[Q03131] type: queue_reformatee
+  AVANT : Comment améliorer le dépistage de TB chez patient VIH ? en zone sub-saharienne francophone
+  APRÈS : Comment améliorer le dépistage de TB chez patient VIH en zone sub-saharienne francophone ?
+
+[Q00943] type: queue_reformatee
+  AVANT : Quels diagnostics différentiels évoquer devant SRO ? chez patient VIH
+  APRÈS : Quels diagnostics différentiels évoquer devant SRO chez patient VIH ?
+
+[Q03419] type: queue_reformatee
+  AVANT : Quand hospitaliser un patient atteint de diabète de type 2 ? pendant une épidémie
+  APRÈS : Quand hospitaliser un patient atteint de diabète de type 2 pendant une épidémie ?
+
+[Q02783] type: queue_reformatee
+  AVANT : Quel protocole appliquer pour TB pulmonaire chez femme enceinte ? en contexte humanitaire
+  APRÈS : Quel protocole appliquer pour TB pulmonaire chez femme enceinte en contexte humanitaire ?
+
+[Q00569] type: queue_reformatee
+  AVANT : Quels signes cliniques évoquent convulsions ? avec ressources limitées
+  APRÈS : Quels signes cliniques évoquent convulsions avec ressources limitées ?
+
+[Q00440] type: queue_reformatee
+  AVANT : Quelle stratégie communautaire contre méningite ? avec ressources limitées
+  APRÈS : Quelle stratégie communautaire contre méningite avec ressources limitées ?
+
+[Q00973] type: queue_reformatee
+  AVANT : Quels examens prioritaires demander devant CTC ? chez patient VIH
+  APRÈS : Quels examens prioritaires demander devant CTC chez patient VIH ?
+
+[Q01686] type: queue_reformatee
+  AVANT : Quels messages de prévention transmettre concernant SRO ? en dispensaire rural
+  APRÈS : Quels messages de prévention transmettre concernant SRO en dispensaire rural ?
+
+[Q01799] type: queue_reformatee
+  AVANT : Schéma standard recommandé pour diabète type 2 ? avec ressources limitées
+  APRÈS : Schéma standard recommandé pour diabète type 2 avec ressources limitées ?
+
+[Q03008] type: queue_reformatee
+  AVANT : Quels signes cliniques évoquent ulcère du pied diabétique ? chez un patient malnutri
+  APRÈS : Quels signes cliniques évoquent ulcère du pied diabétique chez un patient malnutri ?
+
+[Q03446] type: queue_reformatee
+  AVANT : Quel protocole appliquer pour infection tuberculeuse latente chez femme enceinte ? en dispensaire rural
+  APRÈS : Quel protocole appliquer pour infection tuberculeuse latente chez femme enceinte en dispensaire rural ?
+
+[Q00432] type: queue_reformatee
+  AVANT : Quel traitement recommander pour tuberculose ? pendant une épidémie
+  APRÈS : Quel traitement recommander pour tuberculose pendant une épidémie ?
+
+[Q03161] type: queue_reformatee
+  AVANT : Comment diagnostiquer un cas de tuberculose chez un patient hypertendu ? en contexte humanitaire
+  APRÈS : Comment diagnostiquer un cas de tuberculose chez un patient hypertendu en contexte humanitaire ?
+
+[Q01629] type: queue_reformatee
+  AVANT : Quels diagnostics différentiels évoquer devant TB-MDR ? en zone sub-saharienne francophone
+  APRÈS : Quels diagnostics différentiels évoquer devant TB-MDR en zone sub-saharienne francophone ?
+
+[Q03794] type: queue_reformatee
+  AVANT : Comment organiser la prévention de déshydratation modérée dans une communauté ? chez un enfant malnutri
+  APRÈS : Comment organiser la prévention de déshydratation modérée dans une communauté chez un enfant malnutri ?
+
+[Q03612] type: queue_reformatee
+  AVANT : Quels médicaments éviter chez un patient présentant douleur abdominale ? chez un patient VIH
+  APRÈS : Quels médicaments éviter chez un patient présentant douleur abdominale chez un patient VIH ?
+
+[Q03752] type: queue_reformatee
+  AVANT : Comment diagnostiquer un cas de septicémie chez un patient avec fièvre ? pendant une épidémie
+  APRÈS : Comment diagnostiquer un cas de septicémie chez un patient avec fièvre pendant une épidémie ?
+
+
+================================================================================
+AUDIT — 30 QUESTIONS REJETÉES
+================================================================================
+
+[Q04504] raison: structure_cassee: identifiant_suspect_284
+  Q: Quels sont les signes de gravité d'une méningite tuberculeuse si ressources limitées — option 284 ?
+
+[Q03888] raison: slot_incoherent: \bj['']ai un femme\b
+  Q: J'ai un femme enceinte avec adénopathies cervicales froides chroniques — penser à quelle TB ?
+
+[Q02395] raison: structure_cassee: identifiant_suspect_900
+  Q: Quels signes cliniques évoquent appendicite ? avec absence de laboratoire variante 900
+
+[Q04062] raison: slot_incoherent: \bcas de désinfection\b
+  Q: Quels critères utiliser pour évaluer la déshydratation dans un cas de désinfection au chlore ?
+
+[Q04657] raison: slot_incoherent: \bj['']ai un femme\b
+  Q: J'ai un femme enceinte avec suspicion de surveillance choléra en zone rurale — quels examens demander ?
+
+[Q02802] raison: structure_cassee: identifiant_suspect_221
+  Q: Quel protocole de suivi recommander après diagnostic de méningite tuberculeuse variante 221 ?
+
+[Q00205] raison: slot_incoherent: \bconcernant réhydratation iv\b
+  Q: Quels points clés retenir concernant réhydratation IV ?
+
+[Q05274] raison: slot_incoherent: \bj['']ai un femme\b
+  Q: J'ai un femme enceinte avec suspicion de surveillance choléra en zone rurale — quels examens demander ? en dispensaire rural
+
+[Q01891] raison: structure_cassee: identifiant_suspect_477
+  Q: Comment interpréter un résultat positif de Mal de Pott variante 477 ?
+
+[Q05063] raison: slot_incoherent: \bun cas de promotion\b
+  Q: Quels examens ou évaluations effectuer devant un cas de promotion de la santé ? avec pénurie de personnel
+
+[Q03891] raison: slot_incoherent: \bj['']ai un femme\b
+  Q: J'ai un femme enceinte contact proche d'un cas TB contagieux — faut-il traiter l'ITL ?
+
+[Q03299] raison: structure_cassee: identifiant_suspect_382
+  Q: Devant pyurie stérile persistante, quelle localisation TB rechercher si malnutrition — option 382 ?
+
+[Q01838] raison: structure_cassee: identifiant_suspect_802
+  Q: Comment confirmer un cas de TB-MDR avec moyens limités ? variante 802
+
+[Q02380] raison: structure_cassee: identifiant_suspect_979
+  Q: Quels médicaments éviter chez un patient présentant infection génitale ? variante 979
+
+[Q05298] raison: structure_cassee: identifiant_suspect_300
+  Q: Protocole de suivi clinique et bactériologique d'un patient sous traitement TB avec antécédent de traitement TB — option 300 ?
+
+[Q03249] raison: structure_cassee: identifiant_suspect_372
+  Q: Comment prévenir la transmission de TB chez VIH dans la famille variante 372 ?
+
+[Q01495] raison: structure_cassee: identifiant_suspect_365
+  Q: Quand référer un patient suspect de TB pulmonaire variante 365 ?
+
+[Q01471] raison: structure_cassee: identifiant_suspect_869
+  Q: Quand hospitaliser un patient atteint de douleur abdominale ? variante 869
+
+[Q03591] raison: slot_incoherent: \bun cas de prévention\b
+  Q: Quels examens ou évaluations effectuer devant un cas de prévention transmission ? variante 693
+
+[Q01485] raison: structure_cassee: identifiant_suspect_926
+  Q: Quand référer un patient atteint de choléra pédiatrique ? variante 926
+
+[Q03395] raison: structure_cassee: identifiant_suspect_357
+  Q: Protocole d'éducation thérapeutique pour améliorer l'observance TB en dispensaire rural — option 357 ?
+
+[Q03348] raison: slot_incoherent: \bj['']ai un femme\b
+  Q: J'ai un femme allaitante déjà traité TB, Xpert Ultra trace — comment interpréter ?
+
+[Q04775] raison: structure_cassee: identifiant_suspect_956
+  Q: Quels conseils donner à la famille concernant prévention du choléra ? avec pénurie de personnel variante 956
+
+[Q02665] raison: structure_cassee: identifiant_suspect_562
+  Q: Comment surveiller l’évolution de hypertension artérielle ? chez un patient VIH variante 562
+
+[Q00817] raison: structure_cassee: identifiant_suspect_818
+  Q: Quand référer un patient atteint de SRO ? variante 818
+
+[Q05183] raison: structure_cassee: identifiant_suspect_884
+  Q: Quel protocole recommander pour prise en charge communautaire en contexte humanitaire ? avec forte densité de population variante 884
+
+[Q04114] raison: structure_cassee: identifiant_suspect_468
+  Q: Quels sont les risques de complications associés à promotion de la santé ? variante 468
+
+[Q04471] raison: slot_incoherent: \bun cas de promotion\b
+  Q: Quels signes de gravité rechercher dans un cas de promotion de la santé ? variante 433
+
+[Q01632] raison: structure_cassee: identifiant_suspect_526
+  Q: Quels diagnostics différentiels évoquer devant Xpert MTB/RIF Ultra ? variante 526
+
+[Q03578] raison: structure_cassee: identifiant_suspect_744
+  Q: Quels examens demander devant un cas de diarrhée aiguë ? aux urgences variante 744
+

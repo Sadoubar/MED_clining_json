@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "Q001",
+    "question": "J'ai un patient de 45 ans, toux > 3 semaines, sueurs nocturnes, amaigrissement — quel bilan initial pour suspicion de TB ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q002",
+    "question": "Patient TB sous quadrithérapie depuis 2 mois, devient ictérique, transaminases x6 — quelle conduite ?",
+    "mode_interrogation": "patient",
+    "type_question": "effets_indesirables"
+  },
+  {
+    "id": "Q003",
+    "question": "Femme enceinte 24 SA, BAAR positif au crachat — quel schéma de traitement antituberculeux possible ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q004",
+    "question": "Patient TB+/VIH+ sous ARV récents devient fébrile avec adénopathies — comment gérer le risque d'IRIS ?",
+    "mode_interrogation": "patient",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q005",
+    "question": "Enfant 8 ans contact étroit avec adulte TB pulmonaire confirmée bacillifère — quelle attitude ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q006",
+    "question": "Patient TB-MR confirmé GeneXpert, comment initier le schéma court oral en CSPS rural ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q007",
+    "question": "Quels sont les signes d'appel d'une tuberculose extra-pulmonaire ganglionnaire chez l'adulte ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q008",
+    "question": "Comment fonctionne le GeneXpert MTB/RIF pour le diagnostic rapide de la TB ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q009",
+    "question": "Quelle est la durée standard du traitement TB pulmonaire sensible chez l'adulte ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q010",
+    "question": "Quels effets secondaires majeurs surveiller sous rifampicine + isoniazide en quadrithérapie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "effets_indesirables"
+  },
+  {
+    "id": "Q011",
+    "question": "Différence entre TB-MR et TB-UR en termes de définition et de schéma thérapeutique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q012",
+    "question": "Schéma thérapeutique 2RHZE/4RH chez adulte de 60 kg : posologie exacte par molécule ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q013",
+    "question": "Protocole de prise en charge d'une TB-MR selon les recommandations OMS 2025 ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q014",
+    "question": "Quand initier la prophylaxie INH chez un enfant contact < 5 ans ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q015",
+    "question": "Schéma de retraitement TB chez patient en rechute après cure complète documentée ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q016",
+    "question": "Conduite à tenir devant un échec thérapeutique à M5 du traitement TB (BAAR+) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q017",
+    "question": "Devant une toux chronique avec fébricule et perte de poids, quels diagnostics évoquer en zone TB endémique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q018",
+    "question": "Patient VIH+ avec adénopathies cervicales fistulisées — quels diagnostics et bilan ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q019",
+    "question": "Suspicion de méningite tuberculeuse chez enfant, quels arguments cliniques et paracliniques ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q020",
+    "question": "Épanchement pleural unilatéral chronique fébrile — comment confirmer une étiologie TB en l'absence de pleuroscopie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q021",
+    "question": "Mal de Pott suspecté chez adulte, comment confirmer en l'absence d'IRM disponible ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q022",
+    "question": "Comment organiser le dépistage actif de la TB en milieu rural enclavé ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q023",
+    "question": "Quelle stratégie pour améliorer l'observance du traitement TB long sur 6 mois ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q024",
+    "question": "Comment intégrer le dépistage TB-VIH dans les centres de santé périphériques ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q025",
+    "question": "Mesures de prévention de la transmission TB en hôpital de district sans chambre d'isolement ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q026",
+    "question": "Comment sensibiliser une communauté à la TB malgré la stigmatisation persistante ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q027",
+    "question": "Stratégie de recherche active des perdus de vue (PDV) du traitement TB ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q028",
+    "question": "Quels indicateurs de performance suivre dans un programme TB de district ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q029",
+    "question": "Comment décentraliser la prise en charge de la TB-MR au niveau périphérique ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q030",
+    "question": "Stratégie de réduction des délais diagnostiques de la TB en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q031",
+    "question": "Enfant 3 ans, fièvre 39,5°C, vomissements, TDR palu positif — quel traitement à domicile possible ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q032",
+    "question": "Femme enceinte T2, accès palustre simple confirmé — quel antipaludique autorisé ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q033",
+    "question": "Patient adulte, paludisme grave avec ictère et oligurie — conduite immédiate avant transfert ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q034",
+    "question": "Nourrisson 8 mois, 6 kg, palu grave confirmé — quelle dose d'artésunate IV ?",
+    "mode_interrogation": "patient",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q035",
+    "question": "Enfant 5 ans sous CTA J3, persistance fièvre à 38,7°C — échec thérapeutique ou autre cause ?",
+    "mode_interrogation": "patient",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q036",
+    "question": "Femme T1, accès palustre simple sans alternative à la quinine — schéma et précautions ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q037",
+    "question": "Quels sont les critères de gravité OMS du paludisme à P. falciparum chez l'adulte ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q038",
+    "question": "Mécanisme d'action des dérivés de l'artémisinine et résistance émergente ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q039",
+    "question": "Différence clinique paludisme P. falciparum vs P. vivax en pratique courante ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q040",
+    "question": "Pourquoi la chimioprophylaxie n'est-elle pas recommandée en zone hyperendémique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q041",
+    "question": "Quels sont les indicateurs OMS de surveillance de la résistance aux artémisinines ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q042",
+    "question": "Schéma CTA artéméther-luméfantrine chez adulte de 70 kg : prises sur 3 jours ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q043",
+    "question": "Protocole TPI au SP chez femme enceinte selon le trimestre ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q044",
+    "question": "Dose d'artésunate IV chez enfant > 20 kg en paludisme grave ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q045",
+    "question": "Schéma de relais oral après artésunate IV chez l'adulte avec parasitémie contrôlée ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q046",
+    "question": "Protocole CPS (chimioprévention saisonnière) chez enfant 3-59 mois en zone sahélienne ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q047",
+    "question": "Devant fièvre + ictère + urines foncées chez voyageur retour de brousse, quels diagnostics ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q048",
+    "question": "Convulsions fébriles chez enfant 18 mois en zone palustre — démarche diagnostique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q049",
+    "question": "TDR négatif mais forte suspicion clinique de palu — quelle conduite ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q050",
+    "question": "Splénomégalie chronique chez adulte zone d'endémie palustre — explorations utiles ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q051",
+    "question": "Anémie sévère chez enfant 4 ans, Hb 5 g/dL, zone d'endémie — bilan étiologique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q052",
+    "question": "Comment évaluer la couverture en MILDA dans un district sanitaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q053",
+    "question": "Stratégie de pulvérisation intra-domiciliaire (PID) en village rural ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q054",
+    "question": "Comment former les ASC à la PEC à domicile du palu simple chez l'enfant (PECADOM) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q055",
+    "question": "Stratégie d'élimination du paludisme dans un district à faible transmission ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q056",
+    "question": "Quelle place du vaccin RTS,S/AS01 dans le PEV national ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q057",
+    "question": "Comment gérer une rupture de stock de TDR et CTA au niveau CSPS ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q058",
+    "question": "Mesures larvicides en zone urbaine et péri-urbaine inondable ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q059",
+    "question": "Comment renforcer la surveillance entomologique en district ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q060",
+    "question": "Stratégie de communication CCC palu en saison des pluies ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q061",
+    "question": "Patiente 28 ans test VIH+ découverte fortuite, CD4 inconnus — quel bilan initial avant TARV ?",
+    "mode_interrogation": "patient",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q062",
+    "question": "Patient VIH+ sous TLD depuis 1 an, échec virologique CV > 1000 cp/mL — conduite ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q063",
+    "question": "Femme enceinte VIH+ découverte à 32 SA jamais traitée — quelle PTME initier ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q064",
+    "question": "Nourrisson 6 semaines, mère VIH+ sous ARV — quel test virologique et quelle prophylaxie ?",
+    "mode_interrogation": "patient",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q065",
+    "question": "Patient VIH+ avec toux + fièvre persistante > 2 semaines, CD4 = 80 — diagnostics à évoquer ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q066",
+    "question": "Patient VIH+ découvert en stade IV, candidose œsophagienne et amaigrissement — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q067",
+    "question": "Quels sont les stades cliniques OMS de l'infection à VIH chez l'adulte ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q068",
+    "question": "Mécanisme d'action du dolutégravir (DTG) et avantages en 1re ligne ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q069",
+    "question": "Différence entre CV indétectable et restauration immunologique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q070",
+    "question": "Quels effets indésirables surveiller sous ténofovir disoproxil (TDF) ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "effets_indesirables"
+  },
+  {
+    "id": "Q071",
+    "question": "Comment interpréter une charge virale à M6 de TARV ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "surveillance_suivi"
+  },
+  {
+    "id": "Q072",
+    "question": "Schéma TARV de 1re ligne adulte selon OMS 2025 ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q073",
+    "question": "Protocole PEP (prophylaxie post-exposition) après AES percutané ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q074",
+    "question": "Posologie cotrimoxazole prophylactique chez adulte VIH+ symptomatique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q075",
+    "question": "Schéma PrEP orale chez population à haut risque (TDF/FTC) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q076",
+    "question": "Conduite face à un échec de 2e ligne avant passage à 3e ligne ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q077",
+    "question": "Devant amaigrissement + diarrhée chronique + candidose buccale, quels diagnostics ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q078",
+    "question": "Adénopathies généralisées chez adulte jeune sans contexte, démarche diagnostique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q079",
+    "question": "Céphalées chroniques chez VIH+ sévèrement immunodéprimé — diagnostics et explorations ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q080",
+    "question": "Diarrhée chronique chez VIH+, quel bilan étiologique en CHC ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q081",
+    "question": "Toux + dyspnée d'effort progressive chez VIH+ — quels diagnostics évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q082",
+    "question": "Comment organiser le dépistage VIH \"porte d'entrée\" en consultation externe ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q083",
+    "question": "Stratégie d'index testing en zone à prévalence élevée ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q084",
+    "question": "Comment améliorer le maintien dans les soins (rétention) des PVVIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q085",
+    "question": "Quels indicateurs 95-95-95 et comment les mesurer en district ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q086",
+    "question": "Stratégies communautaires de réduction de la stigmatisation VIH ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q087",
+    "question": "Comment décentraliser la dispensation des ARV en zone éloignée (CAG, DSDM) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q088",
+    "question": "Stratégie d'éTME (élimination transmission mère-enfant) en triple combinaison ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q089",
+    "question": "Comment intégrer le dépistage VIH au PEV et à la PCN ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q090",
+    "question": "Quelle stratégie pour atteindre les populations clés (HSH, PS, UDI) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q091",
+    "question": "Enfant 18 mois, P/T < -3 z-score, sans œdème, appétit conservé — quelle PEC ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q092",
+    "question": "Enfant 2 ans avec œdèmes bilatéraux et PB 110 mm — quelle classification et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q093",
+    "question": "MAS avec complications (anorexie + fièvre) chez enfant 14 mois — quelle PEC initiale en URENI ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q094",
+    "question": "Nourrisson 6 mois, allaitement maternel exclusif difficile, P/A faible — quelle conduite ?",
+    "mode_interrogation": "patient",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q095",
+    "question": "Enfant MAS sous F-75 J3, vomissements persistants — conduite ?",
+    "mode_interrogation": "patient",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q096",
+    "question": "Quels sont les critères OMS de définition de la MAS chez l'enfant 6-59 mois ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q097",
+    "question": "Différence physiopathologique entre marasme et kwashiorkor ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q098",
+    "question": "Pourquoi le syndrome de renutrition inappropriée est-il dangereux ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q099",
+    "question": "Quel rôle de la vitamine A dans la PEC de la MAS chez l'enfant ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q100",
+    "question": "Mécanisme de l'œdème dans le kwashiorkor ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q101",
+    "question": "Schéma de PEC MAS sans complication en ambulatoire (PCMA / URENAS) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q102",
+    "question": "Protocole F-75 puis F-100 en URENI : calcul des volumes selon poids ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q103",
+    "question": "Posologie ATPE (Plumpy'Nut) chez enfant 7 kg MAS sans complication ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q104",
+    "question": "Schéma de récupération nutritionnelle MAM chez enfant 6-59 mois ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q105",
+    "question": "Quels critères de sortie de PCMA selon OMS ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "surveillance_suivi"
+  },
+  {
+    "id": "Q106",
+    "question": "Stagnation pondérale chez enfant 9 mois, quelles causes évoquer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q107",
+    "question": "Diarrhée + œdèmes chez enfant 2 ans — démarche diagnostique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q108",
+    "question": "Comment organiser le dépistage communautaire MAS par mesure PB ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q109",
+    "question": "Stratégie de fortification alimentaire à base communautaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q110",
+    "question": "Comment intégrer la PCMA dans les soins de santé primaires ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q111",
+    "question": "Enfant 14 mois, diarrhée aqueuse depuis 3 jours, pli cutané paresseux, yeux enfoncés — plan de PEC ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q112",
+    "question": "Nourrisson 4 mois déshydraté, vomit la SRO — quelle alternative ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q113",
+    "question": "Adulte avec selles riziformes profuses, suspicion choléra — CAT en attendant transfert ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q114",
+    "question": "Enfant 3 ans diarrhée sanglante + fièvre — quelle ATB en empirique ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q115",
+    "question": "Diarrhée chronique chez VIH+ adulte, perte de poids — bilan et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q116",
+    "question": "Quels sont les 4 plans OMS de PEC de la déshydratation chez l'enfant ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q117",
+    "question": "Pourquoi le zinc est-il recommandé en complément de la SRO chez l'enfant ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q118",
+    "question": "Composition d'une SRO à osmolarité réduite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q119",
+    "question": "Différence diarrhée invasive vs sécrétoire en pratique clinique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q120",
+    "question": "Quel rôle des probiotiques dans la diarrhée aiguë de l'enfant ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q121",
+    "question": "Plan B OMS : volume de SRO chez enfant 10 kg déshydraté modéré ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q122",
+    "question": "Plan C OMS : protocole de réhydratation IV chez enfant en choc hypovolémique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q123",
+    "question": "Schéma ATB devant suspicion de shigellose chez enfant ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q124",
+    "question": "Posologie zinc oral chez enfant 6 mois - 5 ans en diarrhée aiguë ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q125",
+    "question": "Protocole prise en charge choléra en CTC (centre de traitement choléra) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q126",
+    "question": "Selles glaireuses sanglantes + ténesme chez enfant — quels diagnostics ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q127",
+    "question": "Diarrhée chronique + amaigrissement chez adulte, démarche diagnostique sans coloscopie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q128",
+    "question": "Stratégie de prévention du choléra dans un camp de déplacés ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q129",
+    "question": "Comment promouvoir l'usage SRO + zinc en communauté ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q130",
+    "question": "Mesures de salubrité face à une épidémie de diarrhée aqueuse ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q131",
+    "question": "Enfant 18 mois, fièvre + tachypnée 55/min + tirage sous-costal — quelle PEC selon PCIME ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q132",
+    "question": "Nourrisson 5 mois, geignement + cyanose péribuccale — CAT immédiate ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q133",
+    "question": "Adulte 50 ans, fièvre + expectoration purulente + douleur thoracique — bilan et ATB ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q134",
+    "question": "Patient âgé sous IEC, toux sèche persistante — quelle CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "effets_indesirables"
+  },
+  {
+    "id": "Q135",
+    "question": "Enfant 3 ans avec sibilants + dyspnée fébrile — bronchiolite ou crise d'asthme ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q136",
+    "question": "Critères OMS de pneumonie sévère chez l'enfant < 5 ans ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q137",
+    "question": "Différence entre toux + rhume vs pneumonie selon PCIME ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q138",
+    "question": "Pourquoi l'amoxicilline reste-t-elle le 1er choix dans la pneumonie communautaire ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q139",
+    "question": "Mécanisme du tirage sous-costal comme signe de gravité ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q140",
+    "question": "Différence pneumonie franche lobaire vs broncho-pneumopathie sur la radio ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q141",
+    "question": "Schéma amoxicilline orale chez enfant 12 kg pneumonie non sévère ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q142",
+    "question": "Protocole oxygénothérapie chez enfant pneumonie sévère en zone rurale sans concentrateur ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q143",
+    "question": "Posologie amoxicilline-acide clavulanique adulte pneumonie communautaire ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q144",
+    "question": "Schéma de PEC d'une exacerbation d'asthme modérée en CSPS ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q145",
+    "question": "Toux fébrile avec sibilants chez enfant 8 mois — diagnostics évoqués ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q146",
+    "question": "Dyspnée chronique chez adulte fumeur, démarche en l'absence d'EFR ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q147",
+    "question": "Toux chronique non productive chez adulte, étiologies à explorer ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q148",
+    "question": "Hémoptysie chez patient zone d'endémie TB — démarche diagnostique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q149",
+    "question": "Comment réduire la pollution intérieure (feu de bois) en milieu rural ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q150",
+    "question": "Vaccination antipneumococcique : place dans le PEV chez l'enfant ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q151",
+    "question": "Primigeste 18 ans, 36 SA, TA 160/110, protéinurie 3+ — CAT en CHC rural ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q152",
+    "question": "Femme 38 SA, métrorragies indolores, abdomen souple — diagnostic à évoquer ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q153",
+    "question": "Hémorragie de la délivrance, utérus mou — gestes d'urgence ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q154",
+    "question": "Femme en travail, dilatation stagnante à 4 cm depuis 4h — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q155",
+    "question": "Patiente enceinte 24 SA, fièvre + frissons + dysurie — quels ATB autorisés ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q156",
+    "question": "Multipare 32 SA avec contractions et col modifié — protocole tocolyse possible ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q157",
+    "question": "Femme post-partum J5, fièvre + utérus douloureux — diagnostic et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q158",
+    "question": "Patiente 28 SA présentation transverse persistante — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_reference"
+  },
+  {
+    "id": "Q159",
+    "question": "Quels sont les signes de pré-éclampsie sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q160",
+    "question": "Quelle est la physiopathologie de l'éclampsie chez la femme enceinte au 3e trimestre ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q161",
+    "question": "Mécanisme de l'hémorragie du post-partum par atonie utérine ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q162",
+    "question": "Pourquoi le sulfate de magnésium reste le 1er choix dans l'éclampsie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q163",
+    "question": "Étapes de la GATPA (gestion active 3e période) selon OMS ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q164",
+    "question": "Schéma sulfate de magnésium IV/IM dans l'éclampsie : dose de charge et entretien ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q165",
+    "question": "Protocole de PEC HPP : démarche 4 T (Tonus, Tissu, Trauma, Thrombine) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q166",
+    "question": "Schéma ocytocine 10 UI IM systématique en GATPA ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q167",
+    "question": "Conduite à tenir devant une menace d'accouchement prématuré à 30 SA ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q168",
+    "question": "Protocole césarienne d'urgence pour souffrance fœtale aiguë en milieu rural ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q169",
+    "question": "Schéma misoprostol PPH si ocytocine indisponible ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q170",
+    "question": "Métrorragies du 3e trimestre, diagnostics différentiels ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q171",
+    "question": "Douleur abdominale + ATCD IST chez femme 25 ans non enceinte — démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q172",
+    "question": "Aménorrhée secondaire chez femme 30 ans, démarche en l'absence de β-HCG ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q173",
+    "question": "Hémorragie génitale chez femme 50 ans ménopausée — conduite ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q174",
+    "question": "Douleurs pelviennes chroniques chez femme jeune, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q175",
+    "question": "Comment améliorer la couverture en CPN4+ en zone rurale enclavée ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q176",
+    "question": "Stratégie de réduction de la mortalité maternelle par hémorragie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q177",
+    "question": "Comment former les matrones traditionnelles à la référence rapide ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q178",
+    "question": "Quelle place du misoprostol communautaire en prévention HPP ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q179",
+    "question": "Comment organiser le système de référence obstétricale en zone éloignée ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "orientation_reference"
+  },
+  {
+    "id": "Q180",
+    "question": "Stratégie de surveillance maternelle des décès et riposte (SMDR) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q181",
+    "question": "Nouveau-né J0, ne crie pas, hypotonique, FC 70/min — étapes de réanimation ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q182",
+    "question": "Nouveau-né J2 ictère cutanéo-muqueux, bilirubine non dosable — CAT en CSPS ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q183",
+    "question": "Prématuré 1500 g J1, gémit, dyspnéique — diagnostic et CAT en zone sans CPAP ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q184",
+    "question": "Nouveau-né J5 fébrile, refus de tétée, fontanelle bombée — quels diagnostics ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q185",
+    "question": "Bébé 3 jours avec omphalite suintante et fièvre — ATB et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q186",
+    "question": "Nouveau-né J0 mère diabétique mal équilibrée — risques et surveillance ?",
+    "mode_interrogation": "patient",
+    "type_question": "surveillance_suivi"
+  },
+  {
+    "id": "Q187",
+    "question": "Critères de classification PCIME du nourrisson < 2 mois (signes de danger) ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q188",
+    "question": "Quels signes de danger chez le nouveau-né selon OMS ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q189",
+    "question": "Pourquoi le contact peau-à-peau (Méthode Kangourou) est-il efficace ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q190",
+    "question": "Mécanisme de l'ictère néonatal physiologique vs pathologique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q191",
+    "question": "Particularités de l'infection bactérienne néonatale précoce vs tardive ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q192",
+    "question": "Schéma ATB ampicilline + gentamicine sepsis néonatal : posologies ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q193",
+    "question": "Protocole de réanimation néonatale OMS (sac-masque, FR cible) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q194",
+    "question": "Schéma de PEC du nouveau-né de mère VIH+ (NVP, AZT, suivi PCR) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q195",
+    "question": "Conduite face à un nouveau-né de mère syphilis non traitée ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q196",
+    "question": "Protocole alimentation du nouveau-né de petit poids de naissance (PPN) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q197",
+    "question": "Convulsions néonatales, démarche diagnostique en zone rurale ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q198",
+    "question": "Détresse respiratoire à H4 d'un nouveau-né à terme — diagnostics ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q199",
+    "question": "Refus de tétée chez nouveau-né J3, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q200",
+    "question": "Distension abdominale + vomissements bilieux chez nouveau-né J2 ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q201",
+    "question": "Comment promouvoir l'allaitement maternel exclusif les 6 premiers mois en milieu rural ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q202",
+    "question": "Stratégie Méthode Kangourou en CHC sans couveuse ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q203",
+    "question": "Comment réduire la mortalité néonatale précoce dans un district ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q204",
+    "question": "Stratégie de soins essentiels néonatals (SEN) au niveau communautaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q205",
+    "question": "Comment former les sages-femmes à la réanimation néonatale (HBB) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q206",
+    "question": "Enfant 9 mois jamais vacciné — comment rattraper le PEV ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q207",
+    "question": "Enfant fébrile 38,8°C jour J de RR (rougeole-rubéole) — reporter ou vacciner ?",
+    "mode_interrogation": "patient",
+    "type_question": "contre_indication"
+  },
+  {
+    "id": "Q208",
+    "question": "Femme enceinte 28 SA, statut tétanos inconnu — schéma de rattrapage ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q209",
+    "question": "Patient mordu par chien errant à J1 — schéma post-exposition rage ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q210",
+    "question": "Enfant exposé à cas de rougeole sans vaccination — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q211",
+    "question": "Quels antigènes du PEV de base OMS chez l'enfant < 1 an ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q212",
+    "question": "Différence vaccin vivant atténué vs inactivé en pratique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q213",
+    "question": "Pourquoi la chaîne du froid est-elle critique en vaccination ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q214",
+    "question": "Quels effets indésirables surveiller après vaccination DTC-Hib-HepB ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "effets_indesirables"
+  },
+  {
+    "id": "Q215",
+    "question": "Mécanisme de l'immunité de groupe (herd immunity) ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q216",
+    "question": "Schéma de vaccination rougeole + RR selon PEV ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q217",
+    "question": "Protocole vaccin VPI + VPO selon PEV national ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q218",
+    "question": "Schéma de rattrapage HPV chez adolescente 12 ans ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q219",
+    "question": "Schéma vaccin antiamaril à partir de 9 mois et catch-up adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q220",
+    "question": "Protocole vaccination COVID-19 chez femme enceinte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q221",
+    "question": "Stratégie atteinte des enfants zéro dose (ZD) en zone enclavée ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q222",
+    "question": "Comment gérer une rupture de stock vaccinale au niveau CSPS ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q223",
+    "question": "Comment lever les réticences vaccinales en communauté ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q224",
+    "question": "Stratégie de campagne de vaccination de masse contre la rougeole ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q225",
+    "question": "Quels indicateurs PEV suivre au niveau district ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q226",
+    "question": "Adulte mordu par serpent (probable vipère) jambe œdémateuse saignant — CAT immédiate ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q227",
+    "question": "Enfant piqué par scorpion noir, sueurs + tachycardie — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q228",
+    "question": "Morsure de chien sans signe de rage, plaie profonde — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q229",
+    "question": "Piqûres d'abeilles multiples chez adulte allergique — gestes immédiats ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q230",
+    "question": "Morsure de chauve-souris pendant le sommeil — risque rage et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q231",
+    "question": "Signes d'envenimation vipérine vs élapidienne ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q232",
+    "question": "Mécanisme d'action des hémotoxines de Echis ocellatus ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q233",
+    "question": "Pourquoi le garrot est-il contre-indiqué dans morsure de serpent ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "contre_indication"
+  },
+  {
+    "id": "Q234",
+    "question": "Schéma sérum antivenimeux polyvalent FAV-Afrique (Inoserp Panafricain) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q235",
+    "question": "Protocole rage post-exposition catégorie III selon OMS ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q236",
+    "question": "Schéma sérothérapie tétanique + VAT en morsure animale ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q237",
+    "question": "Œdème + douleur + saignement diffus après morsure — quelle famille de serpent ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q238",
+    "question": "Paralysie progressive ascendante après morsure — quel mécanisme ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q239",
+    "question": "Comment équiper les CSPS en sérum antivenimeux ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q240",
+    "question": "Stratégie de réduction des morsures de serpent en zone rizicole ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q241",
+    "question": "Plaie du bras profonde par machette, hémorragie active — gestes d'urgence ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q242",
+    "question": "Brûlure 2e degré 15% surface corporelle chez adulte — PEC initiale ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q243",
+    "question": "Traumatisme crânien avec PCI brève, GCS 14 — surveillance ou évacuation ?",
+    "mode_interrogation": "patient",
+    "type_question": "orientation_reference"
+  },
+  {
+    "id": "Q244",
+    "question": "Plaie souillée terre + statut vaccinal tétanos inconnu — prophylaxie ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q245",
+    "question": "Fracture ouverte tibia stade Gustilo II — CAT avant transfert ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q246",
+    "question": "Classification de Gustilo des fractures ouvertes ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q247",
+    "question": "Quels signes cliniques d'une infection de plaie ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q248",
+    "question": "Mécanisme de la cicatrisation par 1re vs 2e intention ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q249",
+    "question": "Schéma sérothérapie + vaccin tétanique selon plaie et statut vaccinal ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q250",
+    "question": "Protocole pansement humide pour ulcère chronique du pied ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q251",
+    "question": "Schéma ATB antibioprophylaxie en plaie souillée ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q252",
+    "question": "Plaie ne cicatrisant pas après 6 semaines chez diabétique, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q253",
+    "question": "Ulcère chronique de jambe chez adulte, étiologies ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q254",
+    "question": "Prévention des AVP en zone rurale (motos sans casque) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q255",
+    "question": "Stratégie premiers secours communautaires (formation ASC) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q256",
+    "question": "Enfant 6 ans, lésions vésiculeuses prurigineuses des mains et pieds — diagnostic ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q257",
+    "question": "Femme avec macules hypochromiques du tronc et bras, indolores — diagnostics à évoquer ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q258",
+    "question": "Enfant gale prurigineuse de toute la famille — schéma de PEC ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q259",
+    "question": "Adulte VIH+ avec dermatose squameuse extensive — diagnostics ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q260",
+    "question": "Lésion ulcérée indolore du pied évoluant depuis 3 mois — quel diagnostic évoquer ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q261",
+    "question": "Différence clinique entre lèpre tuberculoïde et lépromateuse ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q262",
+    "question": "Quels sont les critères OMS de classification de la lèpre ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q263",
+    "question": "Physiopathologie de l'ulcère de Buruli ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q264",
+    "question": "Schéma PCT (polychimiothérapie) pauci vs multibacillaire ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q265",
+    "question": "Schéma traitement gale par benzoate de benzyle 10% ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q266",
+    "question": "Protocole de PEC ulcère de Buruli (rifampicine + clarithromycine) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q267",
+    "question": "Prurit chronique sans lésion visible — démarche étiologique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q268",
+    "question": "Macule achromique anesthésique chez enfant — diagnostic ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q269",
+    "question": "Comment organiser le dépistage actif de la lèpre en zone d'endémie ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q270",
+    "question": "Stratégie de réduction de la stigmatisation des maladies cutanées chroniques ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q271",
+    "question": "Homme 25 ans, écoulement urétral purulent + brûlures mictionnelles — quel ATB en syndromique ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q272",
+    "question": "Femme 22 ans, leucorrhées + douleurs pelviennes, partenaire connu — schéma syndromique ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q273",
+    "question": "Homme avec ulcération génitale indolore propre — diagnostics à évoquer ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q274",
+    "question": "Femme enceinte syphilis VDRL+ à 16 SA — quelle PEC ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q275",
+    "question": "Couple discordant VIH demandant PrEP — schéma ?",
+    "mode_interrogation": "patient",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q276",
+    "question": "Adolescent 17 ans avec balanite + écoulement — démarche ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q277",
+    "question": "Quels syndromes OMS de PEC syndromique des IST ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q278",
+    "question": "Différence chancre dur vs chancre mou cliniquement ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q279",
+    "question": "Pourquoi traiter le ou les partenaires en cas d'IST ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q280",
+    "question": "Mécanisme physiopathologique du VPH et cancer du col ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q281",
+    "question": "Schéma syndromique écoulement urétral OMS 2024 ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q282",
+    "question": "Schéma syndromique douleur pelvienne basse OMS 2024 ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q283",
+    "question": "Schéma de benzathine-pénicilline G en IM chez l'adulte pour syphilis primaire confirmée ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q284",
+    "question": "Schéma syndromique OMS de PEC d'une ulcération génitale chez l'adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q285",
+    "question": "Adénopathie inguinale + fièvre chez jeune adulte, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q286",
+    "question": "Verrues génitales chez femme, démarche et PEC ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q287",
+    "question": "Stratégies de promotion du préservatif chez les jeunes ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q288",
+    "question": "Comment intégrer dépistage IST + VIH chez populations clés ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q289",
+    "question": "Stratégie de dépistage cancer du col par IVA en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q290",
+    "question": "Comment promouvoir la vaccination HPV chez les adolescentes ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q291",
+    "question": "Adulte 55 ans découverte HTA 170/100, asymptomatique — bilan initial et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q292",
+    "question": "Patient diabétique type 2 sous metformine, HbA1c 9,5% — ajustement ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q293",
+    "question": "Patient HTA sous monothérapie thiazidique, TA 155/95 — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q294",
+    "question": "Diabétique type 2 avec ulcère plantaire infecté — PEC ?",
+    "mode_interrogation": "patient",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q295",
+    "question": "Patiente enceinte 30 SA, HTA chronique connue — adapter le traitement ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q296",
+    "question": "Patient découverte glycémie à jeun 2,8 g/L sans cétose — initier quel traitement ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q297",
+    "question": "Patient HTA + IRC stade 3 — quelle classe d'antihypertenseur privilégier ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q298",
+    "question": "Quels sont les critères diagnostiques OMS du diabète ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q299",
+    "question": "Mécanisme d'action de la metformine ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q300",
+    "question": "Différence HTA essentielle vs secondaire en pratique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q301",
+    "question": "Cibles tensionnelles selon profil de risque CV ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "surveillance_suivi"
+  },
+  {
+    "id": "Q302",
+    "question": "Pourquoi le contrôle glycémique strict est-il important à long terme ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q303",
+    "question": "Schéma de 1re ligne HTA selon OMS HEARTS ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q304",
+    "question": "Protocole initiation insuline NPH chez diabétique type 2 ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q305",
+    "question": "Schéma de PEC d'une crise hypertensive sans signes de gravité ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q306",
+    "question": "Protocole de PEC d'une acidocétose diabétique en zone rurale ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q307",
+    "question": "Schéma insulinothérapie diabète type 1 (basal-bolus) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q308",
+    "question": "Découverte protéinurie chez HTA chronique, quels diagnostics ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q309",
+    "question": "Hypoglycémie répétée chez diabétique sous insuline, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q310",
+    "question": "HTA résistante chez adulte de 60 ans — démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q311",
+    "question": "Comment organiser le dépistage HTA en consultation de routine ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q312",
+    "question": "Stratégie de réduction du sel au niveau communautaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q313",
+    "question": "Comment intégrer la PEC du diabète dans les SSP (PEN) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q314",
+    "question": "Stratégie d'éducation thérapeutique du patient diabétique ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q315",
+    "question": "Comment dépister la rétinopathie diabétique en zone rurale ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q316",
+    "question": "Enfant 2 ans, Hb 6 g/dL, pâleur cutanéo-muqueuse, splénomégalie — démarche ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q317",
+    "question": "Drépanocytaire SS 8 ans en crise vaso-occlusive douloureuse — PEC ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q318",
+    "question": "Femme enceinte 28 SA, Hb 8 g/dL — supplémentation et bilan ?",
+    "mode_interrogation": "patient",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q319",
+    "question": "Drépanocytaire enfant 5 ans avec fièvre — quels diagnostics à évoquer ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q320",
+    "question": "Anémie ferriprive sévère chez femme 35 ans avec ménorragies — bilan et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q321",
+    "question": "Quels sont les principaux génotypes drépanocytaires symptomatiques ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q322",
+    "question": "Mécanisme de la séquestration splénique chez le drépanocytaire ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q323",
+    "question": "Pourquoi l'hydroxyurée est-elle indiquée chez le drépanocytaire ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q324",
+    "question": "Schéma supplémentation fer + acide folique chez femme enceinte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q325",
+    "question": "Protocole PEC crise vaso-occlusive simple en CSPS ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q326",
+    "question": "Schéma prophylaxie pénicilline V chez drépanocytaire enfant < 5 ans ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q327",
+    "question": "Anémie microcytaire chez adulte, démarche étiologique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q328",
+    "question": "Pâleur + ictère + splénomégalie chez enfant, diagnostics ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q329",
+    "question": "Comment organiser le dépistage néonatal de la drépanocytose ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q330",
+    "question": "Stratégie de supplémentation en fer chez enfants 6-23 mois ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q331",
+    "question": "Adulte fébrile + raideur de nuque + purpura extensif — gestes immédiats ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q332",
+    "question": "Enfant 18 mois, fièvre + somnolence + fontanelle bombée — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q333",
+    "question": "PL chez adulte montre LCR trouble — quel ATB en empirique ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q334",
+    "question": "Adulte VIH+ céphalées chroniques + LCR clair lymphocytaire — diagnostics ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q335",
+    "question": "Patient sous ATB méningite à 48h, persistance fièvre — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q336",
+    "question": "Adulte avec coma fébrile + signes méningés discrets — démarche ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q337",
+    "question": "Quels signes cliniques de méningite chez nourrisson < 2 ans ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q338",
+    "question": "Différence LCR bactérienne vs virale vs tuberculeuse ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q339",
+    "question": "Mécanisme physiopathologique du purpura fulminans dans la méningococcémie sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q340",
+    "question": "Pourquoi la PL est-elle urgente avant ATB en méningite ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q341",
+    "question": "Schéma ceftriaxone IV méningite bactérienne enfant ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q342",
+    "question": "Protocole de PEC d'un purpura fulminans (méningocoque) en CHC ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q343",
+    "question": "Schéma corticoïdes (dexaméthasone) dans méningite bactérienne enfant ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q344",
+    "question": "Schéma chimioprophylaxie contacts méningite à méningocoque ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q345",
+    "question": "Céphalées + fièvre + signes méningés sans purpura — démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q346",
+    "question": "Coma fébrile chez adulte zone d'endémie palu, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q347",
+    "question": "Convulsions fébriles répétées chez enfant 4 ans — démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q348",
+    "question": "Stratégie de vaccination antiméningocoque dans la ceinture africaine ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q349",
+    "question": "Comment détecter précocement une épidémie de méningite (seuil épidémique) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q350",
+    "question": "Stratégie de riposte vaccinale en cas d'épidémie de méningite ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q351",
+    "question": "Adulte fièvre prolongée + dissociation pouls-température + diarrhée — diagnostic ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q352",
+    "question": "Suspicion fièvre typhoïde, test Widal douteux — quels ATB en empirique ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q353",
+    "question": "Adulte selles riziformes profuses, déshydratation sévère — protocole CTC ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q354",
+    "question": "Patient typhoïde sous ATB depuis 5j, douleur abdominale aiguë — complication ?",
+    "mode_interrogation": "patient",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q355",
+    "question": "Femme enceinte fièvre typhoïde confirmée — quels ATB autorisés ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q356",
+    "question": "Mécanisme physiopathologique de la perforation typhique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q357",
+    "question": "Pourquoi la résistance aux fluoroquinolones est-elle préoccupante ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q358",
+    "question": "Mécanisme de la déshydratation cholérique (toxine CT) ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q359",
+    "question": "Schéma azithromycine fièvre typhoïde adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q360",
+    "question": "Protocole doxycycline dose unique choléra adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q361",
+    "question": "Protocole CTC : organisation et flux des patients ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q362",
+    "question": "Fièvre prolongée + douleurs abdominales chez voyageur, étiologies ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q363",
+    "question": "Diarrhée aiguë avec déshydratation rapide, démarche en épidémie ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q364",
+    "question": "Stratégie vaccination cholérique orale (OCV) en zone à risque ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q365",
+    "question": "Mesures EAH pour rompre la chaîne de transmission fièvre typhoïde ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q366",
+    "question": "Enfant 10 ans, hématurie macroscopique terminale, zone rizicole — diagnostic ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q367",
+    "question": "Adulte avec hépato-splénomégalie chronique + ascite — quelle parasitose évoquer ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q368",
+    "question": "Enfant 7 ans, douleurs abdominales chroniques + retard staturo-pondéral — parasitoses à évoquer ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q369",
+    "question": "Patient avec œdèmes scrotaux récurrents, zone d'endémie — quelle filaire ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q370",
+    "question": "Adulte revenant de pêche, fièvre + urticaire + éosinophilie — diagnostics ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q371",
+    "question": "Cycle biologique de Schistosoma haematobium ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q372",
+    "question": "Mécanisme de la pathogénie de l'ascaridiose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q373",
+    "question": "Pourquoi l'éosinophilie oriente vers une helminthose ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "bilan_examen"
+  },
+  {
+    "id": "Q374",
+    "question": "Schéma praziquantel dose unique chez enfant et adulte pour bilharziose urinaire à S. haematobium ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q375",
+    "question": "Protocole de déparasitage systématique chez enfant 12-59 mois ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q376",
+    "question": "Schéma albendazole ascaridiose et trichocéphalose ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q377",
+    "question": "Hématurie + protéinurie chez enfant zone d'endémie, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q378",
+    "question": "Diarrhée chronique + amaigrissement chez adulte zone tropicale, étiologies parasitaires ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q379",
+    "question": "Stratégie déparasitage de masse OMS chez enfants d'âge scolaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q380",
+    "question": "Mesures de réduction de la transmission bilharziose en zone irriguée ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q381",
+    "question": "Adulte zone forestière, prurit chronique + nodules sous-cutanés — diagnostic ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q382",
+    "question": "Patient avec baisse de la vision + lésions cutanées dépigmentées — diagnostics ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q383",
+    "question": "Adulte avec éléphantiasis du membre inférieur — diagnostic et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q384",
+    "question": "Découverte microfilarémie chez adulte asymptomatique — traitement ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q385",
+    "question": "Cycle biologique d'Onchocerca volvulus et rôle vecteur de la simulie en Afrique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q386",
+    "question": "Pourquoi l'ivermectine est-elle efficace mais pas curative ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q387",
+    "question": "Schéma TIDC (traitement à l'ivermectine sous directives communautaires) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q388",
+    "question": "Protocole DEC + albendazole dans filariose lymphatique ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q389",
+    "question": "Stratégie d'élimination onchocercose par TIDC en Afrique de l'Ouest ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q390",
+    "question": "Comment évaluer l'arrêt du TIDC dans un district (seuils OMS) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q391",
+    "question": "Adulte fièvre + ictère + hémorragies gingivales — diagnostic à évoquer en zone fièvre jaune ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q392",
+    "question": "Suspicion dengue chez adulte, signes d'alerte présents — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q393",
+    "question": "Femme enceinte fièvre + éruption + arthralgies — diagnostics arboviraux ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q394",
+    "question": "Patient dengue J5 avec hématémèse — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q395",
+    "question": "Quels sont les critères OMS de dengue sévère ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q396",
+    "question": "Pourquoi le paracétamol est-il préféré aux AINS en dengue ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "contre_indication"
+  },
+  {
+    "id": "Q397",
+    "question": "Protocole de remplissage dans dengue sévère ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q398",
+    "question": "Fièvre + arthralgies + éruption maculo-papuleuse, diagnostics arboviraux ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q399",
+    "question": "Stratégie vaccination antiamarile dans la ceinture africaine ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q400",
+    "question": "Mesures anti-vectorielles Aedes en zone urbaine ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q401",
+    "question": "Adulte 70 kg avec angine + exsudat blanchâtre + adénopathies — Test rapide ou ATB d'emblée ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q402",
+    "question": "Cystite aiguë non compliquée chez femme jeune — quel ATB en 1re intention ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q403",
+    "question": "Otite moyenne aiguë chez enfant 3 ans — quand initier amoxicilline ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q404",
+    "question": "Patient allergique pénicilline, pneumonie communautaire — alternative ATB ?",
+    "mode_interrogation": "patient",
+    "type_question": "contre_indication"
+  },
+  {
+    "id": "Q405",
+    "question": "Patient sous amoxicilline depuis 5j, persistance fièvre — changement ATB ?",
+    "mode_interrogation": "patient",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q406",
+    "question": "Principes de prescription d'ATB selon classification OMS AWaRe ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q407",
+    "question": "Différence ATB bactéricide vs bactériostatique en pratique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q408",
+    "question": "Mécanisme de résistance aux bêta-lactamines (BLSE) ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q409",
+    "question": "Pourquoi limiter les ATB à spectre large en 1re intention ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q410",
+    "question": "Posologie amoxicilline chez enfant 15 kg pour infection pulmonaire ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q411",
+    "question": "Schéma ceftriaxone IM/IV en CHC pour infection sévère ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q412",
+    "question": "Schéma cotrimoxazole chez enfant pour infection urinaire ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q413",
+    "question": "Fièvre + frissons + lombalgie chez femme adulte, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q414",
+    "question": "Comment lutter contre l'antibiorésistance au niveau CSPS ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q415",
+    "question": "Stratégie de bon usage des ATB en milieu rural (stewardship) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q416",
+    "question": "Patient 30 ans avec idées suicidaires exprimées clairement — CAT immédiate ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q417",
+    "question": "Femme 25 ans en post-partum, pleurs + insomnie + culpabilité — diagnostic ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q418",
+    "question": "Adulte agité, hallucinations, errance — CAT en CSPS ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q419",
+    "question": "Adolescent 16 ans avec consommation cannabis quotidienne — démarche ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q420",
+    "question": "Patient épileptique connu, 3 crises en 24h — état de mal ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q421",
+    "question": "Critères diagnostiques DSM-5 de l'épisode dépressif majeur ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q422",
+    "question": "Différence dépression et trouble de l'adaptation ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q423",
+    "question": "Mécanisme d'action des ISRS dans la dépression ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q424",
+    "question": "Schéma amitriptyline en dépression chez adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q425",
+    "question": "Protocole d'urgence devant crise psychotique aiguë (sédation) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q426",
+    "question": "Schéma carbamazépine chez épileptique adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q427",
+    "question": "Insomnie chronique chez adulte, démarche étiologique ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q428",
+    "question": "Agitation aiguë chez personne âgée, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q429",
+    "question": "Stratégie mhGAP intégration santé mentale aux SSP ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q430",
+    "question": "Comment réduire la stigmatisation des troubles mentaux en communauté ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q431",
+    "question": "Jeune femme 22 ans demande contraception, P0G0, tabagisme — quelle méthode privilégier ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q432",
+    "question": "Femme 35 ans, 4 enfants, demande LARC — options possibles ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q433",
+    "question": "Femme post-IVG demande contraception — quand initier et quelle méthode ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q434",
+    "question": "Patiente allaitante J45 post-partum demande contraception — choix ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_complexe"
+  },
+  {
+    "id": "Q435",
+    "question": "Femme sous DIU cuivre depuis 2 ans, douleurs pelviennes — démarche ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q436",
+    "question": "Critères OMS d'éligibilité médicale à la contraception ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q437",
+    "question": "Mécanisme d'action du DIU cuivre vs hormonal ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q438",
+    "question": "Différence efficacité use-typique vs efficacité idéale ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q439",
+    "question": "Schéma méthode injectable trimestrielle (DMPA) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q440",
+    "question": "Protocole pose implant Implanon NXT ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q441",
+    "question": "Schéma contraception d'urgence orale (lévonorgestrel, UPA) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q442",
+    "question": "Saignements anormaux sous contraceptif oral, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q443",
+    "question": "Comment promouvoir la contraception en milieu rural conservateur ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q444",
+    "question": "Stratégie task-shifting pose implant aux infirmiers ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q445",
+    "question": "Comment intégrer la planification familiale en post-partum (PFPP) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q446",
+    "question": "Enfant 4 ans suspicion de corps étranger inhalé avec stridor — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q447",
+    "question": "Nourrisson 8 mois fébrile + convulsions tonico-cloniques — gestes immédiats ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q448",
+    "question": "Enfant 3 ans choc avec extrémités froides, FC 180 — démarche ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q449",
+    "question": "Enfant 5 ans intoxication kérosène ingéré — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q450",
+    "question": "Enfant 2 ans diarrhée aiguë + déshydratation sévère — plan C ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q451",
+    "question": "Critères PCIME signes généraux de danger chez l'enfant ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q452",
+    "question": "Différence convulsion fébrile simple vs complexe ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q453",
+    "question": "Mécanisme du choc hypovolémique chez nourrisson ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q454",
+    "question": "Schéma diazépam intra-rectal en convulsion enfant ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q455",
+    "question": "Protocole remplissage SSI 20 mL/kg en choc chez l'enfant ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q456",
+    "question": "Schéma paracétamol enfant fièvre selon poids ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q457",
+    "question": "Vomissements répétés chez enfant 18 mois, étiologies ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q458",
+    "question": "Douleur abdominale aiguë chez enfant 7 ans, démarche ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q459",
+    "question": "Comment réduire la mortalité infantile par stratégie PCIME ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q460",
+    "question": "Stratégie de PEC à domicile par ASC (iCCM) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q461",
+    "question": "Famille avec diarrhées récurrentes, accès eau de puits non protégé — conseils pratiques ?",
+    "mode_interrogation": "patient",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q462",
+    "question": "Quels sont les 5 moments OMS de lavage des mains ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q463",
+    "question": "Pourquoi la potabilisation par chloration est-elle efficace ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q464",
+    "question": "Différence eau potable vs eau salubre ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q465",
+    "question": "Protocole chloration de l'eau au domicile (SWS) ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q466",
+    "question": "Schéma SODIS (désinfection solaire) pour eau de boisson ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q467",
+    "question": "Stratégie ATPC (assainissement total piloté par la communauté) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q468",
+    "question": "Comment promouvoir le lavage des mains en milieu scolaire ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "education_patient"
+  },
+  {
+    "id": "Q469",
+    "question": "Mesures EAH d'urgence dans un camp de réfugiés ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "mesure_communautaire"
+  },
+  {
+    "id": "Q470",
+    "question": "Comment évaluer l'accès à l'eau potable au niveau district (JMP) ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "epidemiologie"
+  },
+  {
+    "id": "Q471",
+    "question": "Enfant 3 ans ayant ingéré des comprimés inconnus de la grand-mère — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q472",
+    "question": "Adulte ingestion produit phytosanitaire (paraquat) — antidote et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q473",
+    "question": "Patient ivresse aiguë + agitation + hypoglycémie — démarche ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q474",
+    "question": "Adulte ingestion volontaire OH + paracétamol — bilan et CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q475",
+    "question": "Enfant intoxication par ingestion de kérosène — CAT (gestes contre-indiqués) ?",
+    "mode_interrogation": "patient",
+    "type_question": "contre_indication"
+  },
+  {
+    "id": "Q476",
+    "question": "Antidote du paracétamol et seuil de toxicité hépatique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q477",
+    "question": "Mécanisme de l'intoxication aux organophosphorés (OP) ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q478",
+    "question": "Schéma atropine + pralidoxime intoxication OP ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "posologie_dose"
+  },
+  {
+    "id": "Q479",
+    "question": "Protocole décontamination digestive : indications et limites ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q480",
+    "question": "Coma toxique d'origine indéterminée, démarche en CHC ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q481",
+    "question": "Stratégie prévention intoxications pédiatriques au domicile ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q482",
+    "question": "Comment réduire les intoxications par pesticides agricoles ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "prevention"
+  },
+  {
+    "id": "Q483",
+    "question": "Adulte 60 ans douleur thoracique constrictive irradiant bras gauche — CAT en CSPS ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q484",
+    "question": "Patient dyspnée + œdèmes MI bilatéraux + crépitants bilatéraux — diagnostic ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q485",
+    "question": "Femme enceinte 32 SA palpitations + dyspnée — démarche ?",
+    "mode_interrogation": "patient",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q486",
+    "question": "Patient ICC sous furosémide, prise de poids + œdèmes — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "complication"
+  },
+  {
+    "id": "Q487",
+    "question": "Adulte avec FA paroxystique rapide bien tolérée — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "choix_therapeutique_simple"
+  },
+  {
+    "id": "Q488",
+    "question": "Quels critères Framingham d'insuffisance cardiaque ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q489",
+    "question": "Différence IC à FEVG préservée vs altérée ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q490",
+    "question": "Mécanisme physiopathologique de l'OAP cardiogénique ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "physiopathologie"
+  },
+  {
+    "id": "Q491",
+    "question": "Schéma IEC + bêta-bloquant ICC adulte ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  },
+  {
+    "id": "Q492",
+    "question": "Protocole de PEC OAP cardiogénique en CHC ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q493",
+    "question": "Douleur thoracique aiguë chez adulte, démarche en l'absence d'ECG ?",
+    "mode_interrogation": "diagnostique",
+    "type_question": "demarche_diagnostique"
+  },
+  {
+    "id": "Q494",
+    "question": "Stratégie dépistage cardiopathie rhumatismale chez enfants scolaires ?",
+    "mode_interrogation": "santé_publique",
+    "type_question": "depistage"
+  },
+  {
+    "id": "Q495",
+    "question": "Patient diabétique âgé avec urée 1,8 g/L et créat 25 mg/L — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "urgence_immediate"
+  },
+  {
+    "id": "Q496",
+    "question": "Adulte œdèmes généralisés + protéinurie massive — diagnostic ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q497",
+    "question": "Patient sous AINS chronique, IRA récente — CAT ?",
+    "mode_interrogation": "patient",
+    "type_question": "effets_indesirables"
+  },
+  {
+    "id": "Q498",
+    "question": "Enfant 8 ans œdèmes palpébraux + HTA + hématurie — diagnostic ?",
+    "mode_interrogation": "patient",
+    "type_question": "diagnostic_differentiel"
+  },
+  {
+    "id": "Q499",
+    "question": "Classification KDIGO de l'insuffisance rénale aiguë ?",
+    "mode_interrogation": "pédagogique",
+    "type_question": "definition_classification"
+  },
+  {
+    "id": "Q500",
+    "question": "Schéma de PEC syndrome néphrotique pur de l'enfant ?",
+    "mode_interrogation": "protocolaire",
+    "type_question": "protocole_clinique"
+  }
+]
